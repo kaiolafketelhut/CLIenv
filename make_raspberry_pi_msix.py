@@ -7,6 +7,7 @@ import zlib
 import subprocess
 import sys
 import shutil
+import glob
 
 CODE = "RaspberryPi9NZWGD297FZW"
 
@@ -128,18 +129,19 @@ def pack_msix(arch="x64"):
     msix_name = f"raspberry_pi_{arch}.msix"
     makeappx = shutil.which("makeappx")
     if not makeappx:
-        for p in [r"C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\makeappx.exe",
-                  r"C:\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x64\makeappx.exe"]:
-            if os.path.exists(p):
-                makeappx = p
-                break
+        matches = glob.glob(r"C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe")
+        if matches:
+            matches.sort()
+            makeappx = matches[-1]
     if makeappx:
-        cmd = [makeappx, "pack", "/d", layout_dir, "/p", msix_name, "/ov"]
+        if os.path.exists(msix_name):
+            os.remove(msix_name)
+        cmd = [makeappx, "pack", "/v", "/h", "SHA256", "/d", layout_dir, "/p", msix_name, "/ov"]
         print(f"Running: {' '.join(cmd)}")
         subprocess.run(cmd, check=True)
-        print(f"[OK] Generated {msix_name}")
+        print(f"[OK] Generated valid MSIX {msix_name}")
     else:
-        print("[INFO] makeappx not found. Creating zip fallback as .msix")
+        print("[WARNING] makeappx.exe not found on non-Windows host. Generating zip fallback as .msix")
         zip_base = msix_name.replace(".msix", "")
         zip_file = zip_base + ".zip"
         if os.path.exists(zip_file):
