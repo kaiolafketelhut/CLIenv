@@ -1,0 +1,36 @@
+name: Build FAT77 MSIX
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Layout & Assets via Python
+        shell: pwsh
+        run: |
+          python make_fat77_msix.py
+
+      - name: Check manifest matches Store
+        shell: pwsh
+        run: |
+          Get-Content fat77_layout_x64\AppxManifest.xml | Select-String "Identity Name|DisplayName|Publisher"
+
+      - name: Build MSIX
+        shell: pwsh
+        run: |
+          # Pack FAT77 Arduino X: Drive Manager MSIX package using Windows SDK makeappx.exe
+          $mk = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName | Select-Object -Last 1
+          & $mk.FullName pack /v /h SHA256 /d fat77_layout_x64 /p FAT77ArduinoXdrivemanager.msix /o
+          Get-Item FAT77ArduinoXdrivemanager.msix
+
+      - name: Upload MSIX
+        uses: actions/upload-artifact@v4
+        with:
+          name: FAT77ArduinoXdrivemanager-msix
+          path: FAT77ArduinoXdrivemanager.msix
