@@ -140,8 +140,14 @@ def pack_msix(arch="x64"):
         print(f"[OK] Generated {msix_name}")
     else:
         print("[INFO] makeappx not found. Creating zip fallback as .msix")
-        shutil.make_archive(msix_name.replace(".msix", ""), 'zip', layout_dir)
-        os.rename(msix_name.replace(".msix", "") + ".zip", msix_name)
+        zip_base = msix_name.replace(".msix", "")
+        zip_file = zip_base + ".zip"
+        if os.path.exists(zip_file):
+            os.remove(zip_file)
+        if os.path.exists(msix_name):
+            os.remove(msix_name)
+        shutil.make_archive(zip_base, 'zip', layout_dir)
+        os.rename(zip_file, msix_name)
         print(f"[OK] Generated fallback {msix_name}")
 
 if __name__ == "__main__":
