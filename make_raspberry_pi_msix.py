@@ -117,6 +117,9 @@ cmd.exe /k
       </Extensions>
     </Application>
   </Applications>
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
 </Package>
 """
     (layout_dir / "AppxManifest.xml").write_text(manifest_content, encoding="utf-8")
