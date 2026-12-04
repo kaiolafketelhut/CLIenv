@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap rescap">
+  <Identity Name="KaiOlafKetelhut.RaspberryPi" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>'Raspberry Pi'</DisplayName>
+    <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.22621.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+  <Applications>
+    <Application Id="RaspberryPiApp" Executable="ERP.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="'Raspberry Pi'"
+        Description="Raspberry Pi ERP Suite &amp; MOSFETQ DOS Image Container Runtime (X64) (Store ID: 9NZWGD297FZW)"
+        BackgroundColor="#111827"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultFileAssociation Name="mosfetqDosImage" ContentType="application/vnd.x-mosfetq-dos-image" />
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="mosfetqDosImage">
+            <uap:SupportedFileTypes>
+              <uap:FileType>.ximg</uap:FileType>
+              <uap:FileType>.bin</uap:FileType>
+            </uap:SupportedFileTypes>
+            <uap:Logo>Assets\FileAssociationLogo.png</uap:Logo>
+            <uap:DisplayName>MOSFETQ DOS Image &amp; XIMG Container</uap:DisplayName>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+</Package>

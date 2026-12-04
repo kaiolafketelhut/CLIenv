@@ -1,0 +1,38 @@
+name: Raspberry Pi MSIX Build & Package
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-raspberry-pi-msix:
+    name: Build Raspberry Pi MSIX & ERP Suite
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: Generate Layouts & Pack MSIX
+      run: |
+        python make_raspberry_pi_msix.py --pack
+      shell: pwsh
+
+    - name: Verify Generated MSIX Packages
+      run: |
+        Get-ChildItem "raspberry_pi_*.msix" | Format-Table Name, Length, LastWriteTime
+      shell: pwsh
+
+    - name: Upload MSIX Artifacts
+      uses: actions/upload-artifact@v4
+      with:
+        name: RaspberryPi-MSIX-Packages
+        path: raspberry_pi_*.msix
