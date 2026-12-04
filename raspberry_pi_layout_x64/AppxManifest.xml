@@ -25,7 +25,7 @@
         Square44x44Logo="Assets\Square44x44Logo.png" />
       <Extensions>
         <uap:Extension Category="windows.fileTypeAssociation">
-          <uap:FileTypeAssociation Name="mosfetqDosImage">
+          <uap:FileTypeAssociation Name="mosfetqdosimage">
             <uap:SupportedFileTypes>
               <uap:FileType>.ximg</uap:FileType>
               <uap:FileType>.bin</uap:FileType>
