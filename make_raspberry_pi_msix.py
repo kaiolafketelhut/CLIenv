@@ -136,7 +136,7 @@ def pack_msix(arch="x64"):
     if makeappx:
         if os.path.exists(msix_name):
             os.remove(msix_name)
-        cmd = [makeappx, "pack", "/v", "/h", "SHA256", "/d", layout_dir, "/p", msix_name, "/ov"]
+        cmd = [makeappx, "pack", "/v", "/h", "SHA256", "/d", layout_dir, "/p", msix_name, "/o"]
         print(f"Running: {' '.join(cmd)}")
         subprocess.run(cmd, check=True)
         print(f"[OK] Generated valid MSIX {msix_name}")
