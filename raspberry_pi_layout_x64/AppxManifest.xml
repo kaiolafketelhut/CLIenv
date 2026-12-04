@@ -3,6 +3,7 @@
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
+  <!-- Product Identity: KaiOlafKetelhut.RaspberryPi (Store ID: 9NZWGD297FZW) -->
   <Identity Name="KaiOlafKetelhut.RaspberryPi" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>'Raspberry Pi'</DisplayName>
@@ -16,10 +17,11 @@
     <Resource Language="en-us" />
   </Resources>
   <Applications>
+    <!-- Full Trust Win32 Desktop Application Runtime for Raspberry Pi ERP & DOS Image Containers -->
     <Application Id="RaspberryPiApp" Executable="ERP.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="'Raspberry Pi'"
-        Description="Raspberry Pi ERP Suite &amp; MOSFETQ DOS Image Container Runtime (X64) (Store ID: 9NZWGD297FZW)"
+        Description="Raspberry Pi ERP Suite &amp; MOSFETQ DOS Image Container Runtime (X64) [Store ID: 9NZWGD297FZW] - Full Trust Win32 Execution Environment"
         BackgroundColor="#111827"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png" />
@@ -38,6 +40,7 @@
     </Application>
   </Applications>
   <Capabilities>
+    <!-- runFullTrust capability required for Win32 desktop application running ERP.exe and file system handlers -->
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
 </Package>

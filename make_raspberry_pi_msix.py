@@ -77,12 +77,13 @@ cmd.exe /k
         if os.path.exists(script):
             shutil.copy(script, layout_dir / script)
 
-    # 3. Write AppxManifest.xml with exact Store DisplayName 'Raspberry Pi' and file type association for application/vnd.x-mosfetq-dos-image
+    # 3. Write AppxManifest.xml with exact Store DisplayName 'Raspberry Pi', file type associations, and full-trust capability remarks
     manifest_content = f"""<?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
+  <!-- Product Identity: KaiOlafKetelhut.RaspberryPi (Store ID: 9NZWGD297FZW) -->
   <Identity Name="KaiOlafKetelhut.RaspberryPi" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="{arch}" />
   <Properties>
     <DisplayName>'Raspberry Pi'</DisplayName>
@@ -96,10 +97,11 @@ cmd.exe /k
     <Resource Language="en-us" />
   </Resources>
   <Applications>
+    <!-- Full Trust Win32 Desktop Application Runtime for Raspberry Pi ERP & DOS Image Containers -->
     <Application Id="RaspberryPiApp" Executable="ERP.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="'Raspberry Pi'"
-        Description="Raspberry Pi ERP Suite &amp; MOSFETQ DOS Image Container Runtime ({arch.upper()}) (Store ID: 9NZWGD297FZW)"
+        Description="Raspberry Pi ERP Suite &amp; MOSFETQ DOS Image Container Runtime ({arch.upper()}) [Store ID: 9NZWGD297FZW] - Full Trust Win32 Execution Environment"
         BackgroundColor="#111827"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png" />
@@ -118,6 +120,7 @@ cmd.exe /k
     </Application>
   </Applications>
   <Capabilities>
+    <!-- runFullTrust capability required for Win32 desktop application running ERP.exe and file system handlers -->
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
 </Package>
