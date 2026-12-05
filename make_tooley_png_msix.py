@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""make_tooley_png_msix.py - Generate layout, assets, AppxManifest.xml with DisplayName 'TooleyPNG' for Store ID 9NC2L13L85ND, pack MSIX using Windows SDK makeappx.exe."""
+"""make_tooley_png_msix.py - Generate layout, assets, AppxManifest.xml with DisplayName 'Tooley PNG' for Store ID 9NC2L13L85ND, pack MSIX using Windows SDK makeappx.exe."""
 import os
 import pathlib
 import struct
@@ -45,16 +45,16 @@ def create_layout(arch="x64"):
 
     # 2. Write launcher batch script
     launcher_bat = f"""@echo off
-TITLE TooleyPNG - Content to PNG Generator ({arch}) [Store ID: 9NC2L13L85ND]
+TITLE Tooley PNG - Content to PNG Generator ({arch}) [Store ID: 9NC2L13L85ND]
 echo ======================================================================
-echo TooleyPNG - Generate PNG Files from Presented Content [{arch.upper()}]
+echo Tooley PNG - Generate PNG Files from Presented Content [{arch.upper()}]
 echo Store ID: 9NC2L13L85ND ^| Publisher: Kai Olaf Ketelhut
 echo ======================================================================
 echo Workspace: %CD%
 if not "%~1"=="" (
     echo [INFO] Processing input content payload: %1
 ) else (
-    echo [INFO] No input payload supplied. Launching TooleyPNG interactive console.
+    echo [INFO] No input payload supplied. Launching Tooley PNG interactive console.
 )
 echo.
 cmd.exe /k
@@ -69,7 +69,7 @@ cmd.exe /k
     else:
         exe_dest.write_bytes(b"MZ\x90\x00" + b"\x00" * 100)
 
-    # 3. Write AppxManifest.xml with exact Store DisplayName 'TooleyPNG' and Identity Name 'KaiOlafKetelhut.TooleyPNG'
+    # 3. Write AppxManifest.xml with exact Store DisplayName 'Tooley PNG' and Identity Name 'KaiOlafKetelhut.TooleyPNG'
     manifest_content = f"""<?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
@@ -78,7 +78,7 @@ cmd.exe /k
   <!-- Product Identity: KaiOlafKetelhut.TooleyPNG (Store ID: 9NC2L13L85ND) -->
   <Identity Name="KaiOlafKetelhut.TooleyPNG" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="{arch}" />
   <Properties>
-    <DisplayName>TooleyPNG</DisplayName>
+    <DisplayName>Tooley PNG</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
     <Logo>Assets\\StoreLogo.png</Logo>
   </Properties>
@@ -89,11 +89,11 @@ cmd.exe /k
     <Resource Language="en-us" />
   </Resources>
   <Applications>
-    <!-- Full Trust Win32 Desktop Application Runtime for TooleyPNG Content-to-Image Generation -->
+    <!-- Full Trust Win32 Desktop Application Runtime for Tooley PNG Content-to-Image Generation -->
     <Application Id="TooleyPNGApp" Executable="TooleyPNGManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="TooleyPNG"
-        Description="TooleyPNG - Generate PNG Files from Presented Content ({arch.upper()}) [Store ID: 9NC2L13L85ND]"
+        DisplayName="Tooley PNG"
+        Description="Tooley PNG - Generate PNG Files from Presented Content ({arch.upper()}) [Store ID: 9NC2L13L85ND]"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
@@ -109,7 +109,7 @@ cmd.exe /k
               <uap:FileType>.html</uap:FileType>
             </uap:SupportedFileTypes>
             <uap:Logo>Assets\\FileAssociationLogo.png</uap:Logo>
-            <uap:DisplayName>TooleyPNG Content Payload</uap:DisplayName>
+            <uap:DisplayName>Tooley PNG Content Payload</uap:DisplayName>
           </uap:FileTypeAssociation>
         </uap:Extension>
       </Extensions>
@@ -122,7 +122,7 @@ cmd.exe /k
 </Package>
 """
     (layout_dir / "AppxManifest.xml").write_text(manifest_content, encoding="utf-8")
-    print(f"[OK] Created TooleyPNG layout for {arch} at {layout_dir}")
+    print(f"[OK] Created Tooley PNG layout for {arch} at {layout_dir}")
 
 def pack_msix(arch="x64"):
     layout_dir = f"tooley_png_layout_{arch}"

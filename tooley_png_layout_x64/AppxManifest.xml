@@ -6,7 +6,7 @@
   <!-- Product Identity: KaiOlafKetelhut.TooleyPNG (Store ID: 9NC2L13L85ND) -->
   <Identity Name="KaiOlafKetelhut.TooleyPNG" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x64" />
   <Properties>
-    <DisplayName>TooleyPNG</DisplayName>
+    <DisplayName>Tooley PNG</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -17,11 +17,11 @@
     <Resource Language="en-us" />
   </Resources>
   <Applications>
-    <!-- Full Trust Win32 Desktop Application Runtime for TooleyPNG Content-to-Image Generation -->
+    <!-- Full Trust Win32 Desktop Application Runtime for Tooley PNG Content-to-Image Generation -->
     <Application Id="TooleyPNGApp" Executable="TooleyPNGManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="TooleyPNG"
-        Description="TooleyPNG - Generate PNG Files from Presented Content (X64) [Store ID: 9NC2L13L85ND]"
+        DisplayName="Tooley PNG"
+        Description="Tooley PNG - Generate PNG Files from Presented Content (X64) [Store ID: 9NC2L13L85ND]"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">
@@ -37,7 +37,7 @@
               <uap:FileType>.html</uap:FileType>
             </uap:SupportedFileTypes>
             <uap:Logo>Assets\FileAssociationLogo.png</uap:Logo>
-            <uap:DisplayName>TooleyPNG Content Payload</uap:DisplayName>
+            <uap:DisplayName>Tooley PNG Content Payload</uap:DisplayName>
           </uap:FileTypeAssociation>
         </uap:Extension>
       </Extensions>
