@@ -29,7 +29,7 @@ jobs:
         run: |
           $mk = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName | Select-Object -Last 1
           New-Item tartan\out -ItemType Directory -Force | Out-Null
-          & $mk.FullName pack /d tartan\pkg /p tartan\out\TartanSettMaker.msix /nologo
+          & $mk.FullName pack /o /d tartan\pkg /p tartan\out\TartanSettMaker.msix
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - uses: actions/upload-artifact@v4
         with:
