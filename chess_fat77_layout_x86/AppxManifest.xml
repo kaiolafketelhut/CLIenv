@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap rescap">
+  <!-- Product Identity: KaiOlafKetelhut.ChessFAT77 (Store ID: 9PK4XRGJ4VLS) -->
+  <Identity Name="KaiOlafKetelhut.ChessFAT77" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x86" />
+  <Properties>
+    <DisplayName>Chess FAT77</DisplayName>
+    <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.22621.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+  <Applications>
+    <!-- Full Trust Win32 Desktop Application Runtime for Chess FAT77 DIY Chess Programming Kit -->
+    <Application Id="ChessFAT77App" Executable="ChessFAT77Manager.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="Chess FAT77"
+        Description="Chess FAT77 DIY Chess Programming Kit (X86) [Store ID: 9PK4XRGJ4VLS] - Arduino X: Drive Manager &amp; Chess Engine IDE"
+        BackgroundColor="#0f172a"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" />
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="chessfat77file">
+            <uap:SupportedFileTypes>
+              <uap:FileType>.chess</uap:FileType>
+              <uap:FileType>.pgn</uap:FileType>
+              <uap:FileType>.fen</uap:FileType>
+              <uap:FileType>.fat</uap:FileType>
+              <uap:FileType>.ino</uap:FileType>
+            </uap:SupportedFileTypes>
+            <uap:Logo>Assets\FileAssociationLogo.png</uap:Logo>
+            <uap:DisplayName>Chess FAT77 Game / Firmware File</uap:DisplayName>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <!-- runFullTrust capability required for Win32 desktop application running ChessFAT77Manager.exe and subst X: drive mapping -->
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

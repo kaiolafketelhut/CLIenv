@@ -1,0 +1,20 @@
+@echo off
+TITLE Chess FAT77 - DIY Chess Programming Kit (x86) [Store ID: 9PK4XRGJ4VLS]
+echo ======================================================================
+echo Chess FAT77 DIY Chess Programming Kit & X: Drive Manager [X86]
+echo Store ID: 9PK4XRGJ4VLS ^| Publisher: Kai Olaf Ketelhut
+echo ======================================================================
+echo Workspace: %CD%
+echo Mounting Arduino FAT77 filesystem to X: drive for chess engine firmware...
+if exist X:\ (
+    echo [INFO] X: drive is active and accessible.
+) else (
+    echo [INFO] Mapping X: drive container for Chess FAT77 storage...
+    subst X: .
+)
+echo.
+if not "%~1"=="" (
+    echo [INFO] Loading chess game / FEN / PGN payload: %1
+)
+echo.
+cmd.exe /k
