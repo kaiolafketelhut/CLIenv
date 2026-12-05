@@ -1,0 +1,37 @@
+name: Build Tartan MSIX
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tartan/**', '.github/workflows/build-tartan-msix.yml']
+jobs:
+  msix:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Publish host app
+        shell: pwsh
+        run: >
+          dotnet publish tartan/host/TartanHost.csproj -c Release -r win-x64 --self-contained true
+          -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
+          -p:EnableCompressionInSingleFile=true -o tartan/pkg
+      - name: Assemble package folder
+        shell: pwsh
+        run: |
+          Copy-Item tartan\www tartan\pkg\www -Recurse
+          Copy-Item tartan\Assets tartan\pkg\Assets -Recurse
+          Copy-Item tartan\AppxManifest.xml tartan\pkg\
+          Remove-Item tartan\pkg\*.pdb -ErrorAction SilentlyContinue
+      - name: Pack MSIX
+        shell: pwsh
+        run: |
+          $mk = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName | Select-Object -Last 1
+          New-Item tartan\out -ItemType Directory -Force | Out-Null
+          & $mk.FullName pack /d tartan\pkg /p tartan\out\TartanSettMaker.msix /nologo
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TartanSettMaker-msix
+          path: tartan/out/TartanSettMaker.msix
