@@ -1,0 +1,12 @@
+{
+  "project": "oeneyeOS QEMU Clone Hypervisor",
+  "store_id": "9P5RS550FW4L",
+  "identity": "KaiOlafKetelhut.oeneyeOS",
+  "publisher": "CN=88544420-228E-4D31-8839-1D4CADF99C43",
+  "architecture": ["x64", "x86"],
+  "entry_point": "qemu_emulator.py",
+  "supported_extensions": [".img", ".qcow2", ".iso", ".bin"],
+  "vcpus": 4,
+  "ram_mb": 4096,
+  "status": "ready"
+}
