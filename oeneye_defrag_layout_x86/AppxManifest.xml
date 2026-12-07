@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap rescap">
+  <!-- Product Identity: KaiOlafKetelhut.OENEYEdefrag (Store ID: 9PB13BMNJ52H) -->
+  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x86" />
+  <Properties>
+    <DisplayName>OENEYEdefrag</DisplayName>
+    <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.22621.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+  <Applications>
+    <!-- Full Trust Win32 Desktop Application Runtime for OENEYEdefrag Graphene Fixpoint -->
+    <Application Id="OeneyeDefragApp" Executable="OeneyeDefragManager.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="OENEYEdefrag"
+        Description="OENEYEdefrag - Graphene Fixpoint Model (X86) [Store ID: 9PB13BMNJ52H] - 9Px Quadruple Fixpoint Calculation Engine"
+        BackgroundColor="#0f172a"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" />
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="graphenejob">
+            <uap:SupportedFileTypes>
+              <uap:FileType>.graphene</uap:FileType>
+              <uap:FileType>.9px</uap:FileType>
+              <uap:FileType>.fix</uap:FileType>
+              <uap:FileType>.defrag</uap:FileType>
+            </uap:SupportedFileTypes>
+            <uap:Logo>Assets\FileAssociationLogo.png</uap:Logo>
+            <uap:DisplayName>OENEYEdefrag Graphene / 9Px Model File</uap:DisplayName>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <!-- runFullTrust capability required for Win32 desktop application running OeneyeDefragManager.exe -->
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

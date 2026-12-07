@@ -1,0 +1,6 @@
+[SignatureDescriptor]
+Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43"
+PublisherDisplayName="Kai Olaf Ketelhut"
+Algorithm=SHA256withRSA
+Timestamp=2026-12-07T00:00:00Z
+Container=PKCS7/CMS
