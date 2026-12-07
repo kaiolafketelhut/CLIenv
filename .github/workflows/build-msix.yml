@@ -1,0 +1,32 @@
+name: Build Tartan Sett Maker MSIX
+on:
+  push:
+    paths: ['tartan/**', '.github/workflows/build-msix.yml']
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: tartan
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Publish host exe
+        run: dotnet publish TartanHost.csproj -c Release -o publish
+      - name: Assemble package folder
+        run: |
+          Copy-Item publish/TartanHost.exe package/ -Force
+          Get-ChildItem publish -Filter *.dll | Copy-Item -Destination package/ -Force
+      - name: Pack MSIX
+        run: |
+          $sdk = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.*\x64\makeappx.exe" |
+                 Sort-Object FullName -Descending | Select-Object -First 1
+          & $sdk.FullName pack /d package /p TartanSettMaker.msix /o
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TartanSettMaker-msix
+          path: tartan/TartanSettMaker.msix
