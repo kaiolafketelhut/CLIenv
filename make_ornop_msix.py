@@ -151,7 +151,6 @@ cmd.exe /k
               <uap:FileType>.p7x</uap:FileType>
               <uap:FileType>.msix</uap:FileType>
               <uap:FileType>.appx</uap:FileType>
-              <uap:FileType>.cer</uap:FileType>
             </uap:SupportedFileTypes>
             <uap:Logo>Assets\\FileAssociationLogo.png</uap:Logo>
             <uap:DisplayName>ORNOP Signature / Package File</uap:DisplayName>
