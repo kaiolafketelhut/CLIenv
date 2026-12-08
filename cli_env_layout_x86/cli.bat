@@ -1,5 +1,5 @@
 @echo off
-TITLE CLIenv — Gemini CLI Environment (x86 - 64-bit Boot Box Runner) [Store ID: 9NBNTWPZQF7R]
+TITLE CLIenv — 64-bit Boot Box Launcher (x86) [Store ID: 9NBNTWPZQF7R]
 echo ========================================================
 echo CLIenv 64-bit Boot Box Launcher [X86 Runtime]
 echo Store ID: 9NBNTWPZQF7R ^| Publisher: Kai Olaf Ketelhut

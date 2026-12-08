@@ -5,7 +5,7 @@
          IgnorableNamespaces="uap rescap">
   <Identity Name="KaiOlafKetelhut.CLIenv" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x64" />
   <Properties>
-    <DisplayName>CLIenv — Gemini CLI (X64 Boot Box)</DisplayName>
+    <DisplayName>CLIenv</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -16,10 +16,10 @@
     <Resource Language="en-us" />
   </Resources>
   <Applications>
-    <Application Id="CLIenvApp" Executable="cli.bat" EntryPoint="Windows.FullTrustApplication">
+    <Application Id="CLIenvApp" Executable="cli.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="CLIenv — Gemini CLI (X64 Boot Box)"
-        Description="Interactive 64-bit Boot Box for 32/64-bit CLI Apps (Store ID: 9NBNTWPZQF7R)"
+        DisplayName="CLIenv"
+        Description="Interactive 64-bit Boot Box for 32/64-bit CLI Apps (X64) (Store ID: 9NBNTWPZQF7R)"
         BackgroundColor="#090d16"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png" />
