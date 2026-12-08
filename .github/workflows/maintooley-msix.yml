@@ -1,0 +1,37 @@
+name: Build MAINTooley MSIX
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate MAINTooley Layout & Assets via Python
+        shell: pwsh
+        run: |
+          python make_maintooley_msix.py
+
+      - name: Check manifest matches Store ID 9MT0RRH1S6N9
+        shell: pwsh
+        run: |
+          Get-Content maintooley_layout_x64\AppxManifest.xml | Select-String "Identity Name|DisplayName|Publisher"
+
+      - name: Build MSIX Packages
+        shell: pwsh
+        run: |
+          # Pack MAINTooley MSIX packages using Windows SDK makeappx.exe
+          $mk = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName | Select-Object -Last 1
+          & $mk.FullName pack /v /h SHA256 /d maintooley_layout_x64 /p maintooley_x64.msix /o
+          & $mk.FullName pack /v /h SHA256 /d maintooley_layout_x86 /p maintooley_x86.msix /o
+          Get-Item maintooley_x64.msix, maintooley_x86.msix
+
+      - name: Upload MSIX Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: MAINTooley-MSIX-Packages
+          path: maintooley_*.msix
