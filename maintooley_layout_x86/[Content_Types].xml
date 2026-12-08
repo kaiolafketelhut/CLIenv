@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+  <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+  <Default Extension="xml" ContentType="application/xml"/>
+  <Default Extension="png" ContentType="image/png"/>
+  <Default Extension="bat" ContentType="text/plain"/>
+  <Default Extension="py" ContentType="text/plain"/>
+  <Default Extension="exe" ContentType="application/x-msdownload"/>
+</Types>
