@@ -40,7 +40,7 @@ def create_screenshot(output_path="htmlhrefcomposer_store_screenshot.png"):
     draw.rounded_rectangle([20, 12, 60, 52], radius=10, fill="#1f2937", outline="#f97316", width=2)
     draw.text((28, 20), "<a>", fill="#ffffff", font=font_small)
 
-    draw.text((75, 14), "HTML Href Composer", fill="#ffffff", font=font_large)
+    draw.text((75, 14), "#html href composer", fill="#ffffff", font=font_large)
     draw.text((260, 17), "Full Trust Win32 Runtime", fill="#fb923c", font=font_small)
     draw.text((450, 17), "Store ID: 9NWDNXL8SBVG", fill="#34d399", font=font_small)
     draw.text((75, 38), "Link & Anchor Composition Engine • Author: atzek@mishua • File Association: .html, .href", fill="#9ca3af", font=font_small)
@@ -107,7 +107,7 @@ def create_screenshot(output_path="htmlhrefcomposer_store_screenshot.png"):
     meta_lines = [
         ("Store ID:", "9NWDNXL8SBVG"),
         ("Identity Name:", "KaiOlafKetelhut.htmlhrefcomposer"),
-        ("Display Name:", "HTML Href Composer"),
+        ("Display Name:", "#html href composer"),
         ("Package Family (PFN):", "KaiOlafKetelhut.htmlhrefcomposer_qj63ffjeq4c9p"),
         ("Package SID:", "S-1-15-2-730442924-..."),
         ("Author / Contact:", "atzek@mishua"),
