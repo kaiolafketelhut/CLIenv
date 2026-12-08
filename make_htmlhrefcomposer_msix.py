@@ -105,7 +105,7 @@ cmd.exe /k
   <!-- Product Identity: KaiOlafKetelhut.htmlhrefcomposer (Store ID: 9NWDNXL8SBVG) -->
   <Identity Name="KaiOlafKetelhut.htmlhrefcomposer" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="{arch}" />
   <Properties>
-    <DisplayName>HTML Href Composer</DisplayName>
+    <DisplayName>#html href composer</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
     <Logo>Assets\\StoreLogo.png</Logo>
   </Properties>
@@ -119,8 +119,8 @@ cmd.exe /k
     <!-- Full Trust Win32 Desktop Application Runtime for HTML Href Composer -->
     <Application Id="HtmlHrefComposerApp" Executable="HtmlHrefComposerManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="HTML Href Composer"
-        Description="HTML Href Composer - Link &amp; Anchor Composition Tool ({arch.upper()}) [Store ID: 9NWDNXL8SBVG]"
+        DisplayName="#html href composer"
+        Description="#html href composer - Link &amp; Anchor Composition Tool ({arch.upper()}) [Store ID: 9NWDNXL8SBVG]"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
