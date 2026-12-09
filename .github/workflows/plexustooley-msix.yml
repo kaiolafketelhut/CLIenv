@@ -1,0 +1,36 @@
+name: Build Plexus Tooley MSIX
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Plexus Tooley Layout & Assets via Python
+        shell: pwsh
+        run: |
+          python make_plexustooley_msix.py
+
+      - name: Check manifest matches Store ID 9NN3TH47X53R
+        shell: pwsh
+        run: |
+          Get-Content plexustooley_layout_x64\AppxManifest.xml | Select-String "Identity Name|DisplayName|Publisher"
+
+      - name: Build MSIX Packages
+        shell: pwsh
+        run: |
+          $mk = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName | Select-Object -Last 1
+          & $mk.FullName pack /v /h SHA256 /d plexustooley_layout_x64 /p plexustooley_x64.msix /o
+          & $mk.FullName pack /v /h SHA256 /d plexustooley_layout_x86 /p plexustooley_x86.msix /o
+          Get-Item plexustooley_x64.msix, plexustooley_x86.msix
+
+      - name: Upload MSIX Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: Plexus-Tooley-MSIX-Packages
+          path: plexustooley_*.msix
