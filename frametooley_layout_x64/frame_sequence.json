@@ -1,0 +1,13 @@
+{
+  "manager": "Frame Tooley",
+  "version": "1.0.0",
+  "sequence_name": "RenderSequence_v1",
+  "resolution": "3840x2160",
+  "framerate": 24.0,
+  "supported_formats": [
+    "png",
+    "exr",
+    "tiff",
+    "jpg"
+  ]
+}
