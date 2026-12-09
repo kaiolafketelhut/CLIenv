@@ -1,0 +1,11 @@
+{
+  "manager": "fily Tooley",
+  "version": "1.0.0",
+  "root": "/root",
+  "indexed_categories": [
+    "documents",
+    "archives",
+    "scripts",
+    "assets"
+  ]
+}
