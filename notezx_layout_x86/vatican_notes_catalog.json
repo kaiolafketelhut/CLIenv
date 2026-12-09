@@ -1,0 +1,25 @@
+{
+  "archive": "Vatican Apostolic Archive - Musical Notes Collection",
+  "version": "1.0.0",
+  "mount_point": "X:\\VaticanArchives\\MusicalNotes",
+  "items": [
+    {
+      "id": "VAT-MUS-001",
+      "title": "Misszale Gregoriana Codex I",
+      "century": "XV",
+      "format": "pdf/mei"
+    },
+    {
+      "id": "VAT-MUS-002",
+      "title": "Polyphonic Motets of the Sistine Chapel",
+      "century": "XVI",
+      "format": "mei/xml"
+    },
+    {
+      "id": "VAT-MUS-003",
+      "title": "Palestrina Liturgical Manuscripts",
+      "century": "XVI",
+      "format": "mei"
+    }
+  ]
+}
