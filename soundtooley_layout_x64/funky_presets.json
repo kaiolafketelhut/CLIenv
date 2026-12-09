@@ -1,0 +1,12 @@
+{
+  "engine": "Sound Tooley",
+  "tagline": "Sound engine, get funky",
+  "version": "1.0.0",
+  "groove": "Funky Bassline 120 BPM",
+  "synth_presets": [
+    "Funky Moog",
+    "Slap Bass",
+    "Electric Clavinet",
+    "Brass Stab"
+  ]
+}
