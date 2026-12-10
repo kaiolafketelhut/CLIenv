@@ -4,7 +4,7 @@
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
   <!-- Product Identity: KaiOlafKetelhut.ChessFAT77 (Store ID: 9PK4XRGJ4VLS) -->
-  <Identity Name="KaiOlafKetelhut.ChessFAT77" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="x86" />
+  <Identity Name="KaiOlafKetelhut.ChessFAT77" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="2.0.0.0" ProcessorArchitecture="x86" />
   <Properties>
     <DisplayName>Chess FAT77</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
@@ -17,11 +17,11 @@
     <Resource Language="en-us" />
   </Resources>
   <Applications>
-    <!-- Full Trust Win32 Desktop Application Runtime for Chess FAT77 DIY Chess Programming Kit -->
+    <!-- Full Trust Win32 Desktop Application Runtime for Chess FAT77 -->
     <Application Id="ChessFAT77App" Executable="ChessFAT77Manager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="Chess FAT77"
-        Description="Chess FAT77 DIY Chess Programming Kit (X86) [Store ID: 9PK4XRGJ4VLS] - Arduino X: Drive Manager &amp; Chess Engine IDE"
+        Description="Chess FAT77 is a specialized DIY chess programming kit and Arduino X: Drive Manager featuring local host UI starting point definition by 0x2350 prompt, PGN/FEN parsing, and embedded chess firmware development workflows. [X86] (Store ID: 9PK4XRGJ4VLS)"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">
@@ -45,7 +45,7 @@
     </Application>
   </Applications>
   <Capabilities>
-    <!-- runFullTrust capability required for Win32 desktop application running ChessFAT77Manager.exe and subst X: drive mapping -->
+    <!-- runFullTrust capability required for Win32 desktop application running ChessFAT77Manager.exe -->
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
 </Package>
