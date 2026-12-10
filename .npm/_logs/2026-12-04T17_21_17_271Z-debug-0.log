@@ -1,0 +1,147 @@
+0 verbose cli /opt/node/bin/node /opt/node/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:/opt/node/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/.npmrc
+5 silly config load:file:/opt/node/etc/npmrc
+6 verbose title npm install @google/gemini-cli@0.72.0
+7 verbose argv "install" "--global" "@google/gemini-cli@0.72.0"
+8 verbose logfile logs-max:10 dir:/root/.npm/_logs/2026-12-04T17_21_17_271Z-
+9 verbose logfile /root/.npm/_logs/2026-12-04T17_21_17_271Z-debug-0.log
+10 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest @google/gemini-cli@0.72.0
+14 silly packumentCache full:https://registry.npmjs.org/@google%2fgemini-cli cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/@google%2fgemini-cli 642ms (cache miss)
+16 silly packumentCache full:https://registry.npmjs.org/@google%2fgemini-cli set size:undefined disposed:false
+17 silly placeDep ROOT @google/gemini-cli@0.72.0 OK for:  want: 0.72.0
+18 silly fetch manifest node-pty@1.0.0
+19 silly packumentCache full:https://registry.npmjs.org/node-pty cache-miss
+20 silly fetch manifest @github/keytar@7.10.6
+21 silly packumentCache full:https://registry.npmjs.org/@github%2fkeytar cache-miss
+22 silly fetch manifest @lydell/node-pty@1.1.0
+23 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty cache-miss
+24 silly fetch manifest @lydell/node-pty-linux-x64@1.1.0
+25 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 cache-miss
+26 silly fetch manifest @lydell/node-pty-win32-x64@1.1.0
+27 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 cache-miss
+28 silly fetch manifest @lydell/node-pty-darwin-x64@1.1.0
+29 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-x64 cache-miss
+30 silly fetch manifest @lydell/node-pty-win32-arm64@1.1.0
+31 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty 291ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty set size:undefined disposed:false
+34 silly fetch manifest @lydell/node-pty-darwin-arm64@1.1.0
+35 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@github%2fkeytar 301ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@github%2fkeytar set size:undefined disposed:false
+38 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 297ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 set size:undefined disposed:false
+40 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 302ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 set size:undefined disposed:false
+42 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-darwin-x64 306ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-x64 set size:undefined disposed:false
+44 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 311ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 set size:undefined disposed:false
+46 http fetch GET 200 https://registry.npmjs.org/node-pty 356ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/node-pty set size:undefined disposed:false
+48 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 97ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 set size:undefined disposed:false
+50 silly placeDep node_modules/@google/gemini-cli @github/keytar@7.10.6 OK for: @google/gemini-cli@0.72.0 want: 7.10.6
+51 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty@1.1.0 OK for: @google/gemini-cli@0.72.0 want: 1.1.0
+52 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-darwin-arm64@1.1.0 OK for: @google/gemini-cli@0.72.0 want: 1.1.0
+53 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-darwin-x64@1.1.0 OK for: @google/gemini-cli@0.72.0 want: 1.1.0
+54 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-linux-x64@1.1.0 OK for: @google/gemini-cli@0.72.0 want: 1.1.0
+55 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-win32-arm64@1.1.0 OK for: @google/gemini-cli@0.72.0 want: 1.1.0
+56 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-win32-x64@1.1.0 OK for: @google/gemini-cli@0.72.0 want: 1.1.0
+57 silly placeDep node_modules/@google/gemini-cli node-pty@1.0.0 OK for: @google/gemini-cli@0.72.0 want: 1.0.0
+58 silly fetch manifest node-addon-api@^8.3.0
+59 silly packumentCache full:https://registry.npmjs.org/node-addon-api cache-miss
+60 silly fetch manifest @lydell/node-pty-linux-arm64@1.1.0
+61 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 cache-miss
+62 silly fetch manifest nan@^2.17.0
+63 silly packumentCache full:https://registry.npmjs.org/nan cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 84ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 set size:undefined disposed:false
+66 http fetch GET 200 https://registry.npmjs.org/nan 106ms (cache miss)
+67 silly packumentCache full:https://registry.npmjs.org/nan set size:undefined disposed:false
+68 http fetch GET 200 https://registry.npmjs.org/node-addon-api 301ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/node-addon-api set size:undefined disposed:false
+70 silly placeDep node_modules/@google/gemini-cli node-addon-api@8.9.2 OK for: @github/keytar@7.10.6 want: ^8.3.0
+71 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-linux-arm64@1.1.0 OK for: @lydell/node-pty@1.1.0 want: 1.1.0
+72 silly placeDep node_modules/@google/gemini-cli nan@2.30.0 OK for: node-pty@1.0.0 want: ^2.17.0
+73 silly reify mark retired [
+73 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli',
+73 silly reify   '/opt/node/bin/gemini'
+73 silly reify ]
+74 silly reify moves {
+74 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli': '/opt/node/lib/node_modules/@google/.gemini-cli-osuLTxPj',
+74 silly reify   '/opt/node/bin/gemini': '/opt/node/bin/.gemini-mpeccnYD'
+74 silly reify }
+75 verbose reify failed optional dependency /opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-win32-x64
+76 silly reify mark deleted [
+76 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-win32-x64'
+76 silly reify ]
+77 verbose reify failed optional dependency /opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-win32-arm64
+78 silly reify mark deleted [
+78 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-win32-arm64'
+78 silly reify ]
+79 verbose reify failed optional dependency /opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-linux-x64
+80 silly reify mark deleted [
+80 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-linux-x64'
+80 silly reify ]
+81 verbose reify failed optional dependency /opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-darwin-x64
+82 silly reify mark deleted [
+82 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-darwin-x64'
+82 silly reify ]
+83 verbose reify failed optional dependency /opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-darwin-arm64
+84 silly reify mark deleted [
+84 silly reify   '/opt/node/lib/node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-darwin-arm64'
+84 silly reify ]
+85 http cache @lydell/node-pty@https://registry.npmjs.org/@lydell/node-pty/-/node-pty-1.1.0.tgz 0ms (cache hit)
+86 http cache @google/gemini-cli@https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.72.0.tgz 1ms (cache hit)
+87 http cache node-pty@https://registry.npmjs.org/node-pty/-/node-pty-1.0.0.tgz 0ms (cache hit)
+88 http cache node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-8.9.2.tgz 0ms (cache hit)
+89 http cache @lydell/node-pty-linux-arm64@https://registry.npmjs.org/@lydell/node-pty-linux-arm64/-/node-pty-linux-arm64-1.1.0.tgz 0ms (cache hit)
+90 http cache @github/keytar@https://registry.npmjs.org/@github/keytar/-/keytar-7.10.6.tgz 0ms (cache hit)
+91 http cache nan@https://registry.npmjs.org/nan/-/nan-2.30.0.tgz 0ms (cache hit)
+92 silly tarball no local data for @lydell/node-pty@https://registry.npmjs.org/@lydell/node-pty/-/node-pty-1.1.0.tgz. Extracting by manifest.
+93 silly tarball no local data for @google/gemini-cli@https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.72.0.tgz. Extracting by manifest.
+94 silly tarball no local data for node-pty@https://registry.npmjs.org/node-pty/-/node-pty-1.0.0.tgz. Extracting by manifest.
+95 silly tarball no local data for node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-8.9.2.tgz. Extracting by manifest.
+96 silly tarball no local data for @lydell/node-pty-linux-arm64@https://registry.npmjs.org/@lydell/node-pty-linux-arm64/-/node-pty-linux-arm64-1.1.0.tgz. Extracting by manifest.
+97 silly tarball no local data for @github/keytar@https://registry.npmjs.org/@github/keytar/-/keytar-7.10.6.tgz. Extracting by manifest.
+98 silly tarball no local data for nan@https://registry.npmjs.org/nan/-/nan-2.30.0.tgz. Extracting by manifest.
+99 http fetch GET 200 https://registry.npmjs.org/@lydell/node-pty-linux-arm64/-/node-pty-linux-arm64-1.1.0.tgz 688ms (cache miss)
+100 http fetch GET 200 https://registry.npmjs.org/node-addon-api/-/node-addon-api-8.9.2.tgz 1044ms (cache miss)
+101 http fetch GET 200 https://registry.npmjs.org/@lydell/node-pty/-/node-pty-1.1.0.tgz 1155ms (cache miss)
+102 http fetch GET 200 https://registry.npmjs.org/nan/-/nan-2.30.0.tgz 1596ms (cache miss)
+103 http fetch GET 200 https://registry.npmjs.org/@github/keytar/-/keytar-7.10.6.tgz 2165ms (cache miss)
+104 warn deprecated @github/keytar@7.10.6: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+105 http fetch GET 200 https://registry.npmjs.org/node-pty/-/node-pty-1.0.0.tgz 3440ms (cache miss)
+106 http fetch GET 200 https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.72.0.tgz 10624ms (cache miss)
+107 info run @github/keytar@7.10.6 install node_modules/@google/gemini-cli/node_modules/@github/keytar node script/install.js || npm run build
+108 info run node-pty@1.0.0 install node_modules/@google/gemini-cli/node_modules/node-pty node-gyp rebuild
+109 info run @github/keytar@7.10.6 install { code: 0, signal: null }
+110 info run node-pty@1.0.0 install { code: 0, signal: null }
+111 info run node-pty@1.0.0 postinstall node_modules/@google/gemini-cli/node_modules/node-pty node scripts/post-install.js
+112 info run node-pty@1.0.0 postinstall { code: 0, signal: null }
+113 silly CHANGE node_modules/@google/gemini-cli
+114 silly ADD
+115 silly ADD
+116 silly ADD
+117 silly ADD
+118 silly ADD
+119 silly CHANGE node_modules/@google/gemini-cli/node_modules/@lydell/node-pty
+120 silly CHANGE node_modules/@google/gemini-cli/node_modules/@lydell/node-pty-linux-arm64
+121 silly CHANGE node_modules/@google/gemini-cli/node_modules/@github/keytar
+122 silly CHANGE node_modules/@google/gemini-cli/node_modules/node-pty
+123 silly CHANGE node_modules/@google/gemini-cli/node_modules/node-addon-api
+124 silly CHANGE node_modules/@google/gemini-cli/node_modules/nan
+125 verbose cwd /root
+126 verbose os Linux 6.17.0-PRoot-Distro
+127 verbose node v22.20.0
+128 verbose npm  v10.9.3
+129 verbose exit 0
+130 info ok

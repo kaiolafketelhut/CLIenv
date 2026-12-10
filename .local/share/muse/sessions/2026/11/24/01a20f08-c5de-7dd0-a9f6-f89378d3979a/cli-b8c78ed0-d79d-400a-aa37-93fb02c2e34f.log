@@ -1,0 +1,37 @@
+2026-11-24T19:30:06.894776Z INFO tbh.local.host L167 event="session.bind" host="cli" mode="tui"
+2026-11-24T19:30:06.895156Z INFO tbh.local.security L13 event="credential.status" provider="meta" source="unavailable" available=false login_present=false masks_login=false duration_ms=0
+2026-11-24T19:30:06.900295Z INFO tbh.local.catalog L39 event="model_catalog.cache_load" state="missing" row_count=0 duration_ms=4
+2026-11-24T19:30:06.900652Z INFO tbh.local.catalog L58 event="model_catalog.normalize" outcome="failed" reason="empty_visible" source="bundled" examined_rows=0 output_rows=0 ignored_hidden_rows=0 conflicts=0 rejected_rows=0 duration_ms=0
+2026-11-24T19:30:06.900740Z INFO tbh.local.catalog L58 event="model_catalog.normalize" outcome="failed" reason="empty_visible" source="bundled" examined_rows=0 output_rows=0 ignored_hidden_rows=0 conflicts=0 rejected_rows=0 duration_ms=0
+2026-11-24T19:30:06.900780Z INFO tbh.local.catalog L22 event="model_catalog.compose" outcome="bundled_fallback" source="bundled" bundled_rows=0 network_rows=0 config_rows=0 accepted_config_rows=0 rejected_config_rows=0 conflicts=0 output_rows=0 duration_ms=0
+2026-11-24T19:30:07.077653Z INFO tbh.local.security L20 event="endpoint_transport.resolve" outcome="selected" transport="default" auth="bearer" api_key_present=true reason="none" duration_ms=0
+2026-11-24T19:30:08.615492Z INFO tbh.local.provider L55 event="provider_transport.build" provider="meta" outcome="ready" reason="none" endpoint="default" search_endpoint="inherited" transport="direct" auth="bearer" api_key_present=false token_source_present=true duration_us=1536726
+2026-11-24T19:30:08.619004Z INFO tbh.local.catalog L25 event="run_preset.resolve" outcome="ready" reason="none" selected=false provider_source="none" model_source="none" agent_profile_source="none" duration_ms=0
+2026-11-24T19:30:11.261704Z INFO tbh.local.catalog L122 event="plugin_capability_snapshot.compose" outcome="ready" reason="none" installed_admitted=true bundled_plugins=12 installed_plugins=0 marketplace_plugins=0 plugin_ids=17 skills=28 hooks=0 mcp_servers=0 commands=1 reminders=6 developer_prompts=11 diagnostics=0 rejected=0 conflicts=0 omitted=0 foreign_artifacts=0 duration_ms=2641
+2026-11-24T19:30:11.270360Z WARN tbh.local.security L106 event="sandbox.store_alias_scan" outcome="store_skipped" error=mount 17102 of /root/.config/muse is not in /proc/self/mountinfo
+2026-11-24T19:30:11.286678Z INFO tbh.local.catalog L51 event="rules.context_load" outcome="empty" reason="none" sources=0 user_sources=0 project_sources=0 foreign_sources=0 skipped_oversize=0 skipped_untrusted=0 authorization_blocks=0 rendered_bytes=0 duration_ms=2
+2026-11-24T19:30:18.296473Z INFO tbh.local.catalog L37 event="skills.catalog_load" outcome="ready" reason="none" skills=0 user_skills=0 project_skills=0 diagnostics=0 invalid=0 untrusted=0 shadowed=0 marker_invalid=0 duration_ms=3
+2026-11-24T19:30:18.325804Z INFO tbh.local.hook L48 event="hook.admission" outcome="empty" handlers=0 runnable=0 inactive=0 diagnostics=0 advisories=0 duration_ms=0
+2026-11-24T19:30:18.344764Z INFO tbh.local.session L60 event="session.log.replay" session_id="5a17ab0f-5546-43b8-b310-af928f376e9a" replay_mode="origin" outcome="completed" reason="origin_replayed" record_count=0 source_complete=true duration_ms=0
+2026-11-24T19:30:18.344867Z INFO tbh.local.session L86 event="session.log.checkpoint" session_id="5a17ab0f-5546-43b8-b310-af928f376e9a" outcome="skipped" reason="not_selected" record_count=0 source_complete=true
+2026-11-24T19:30:18.345054Z INFO tbh.local.session L37 event="session.log.runtime_open" session_id="5a17ab0f-5546-43b8-b310-af928f376e9a" replay_mode="origin" outcome="ready" reason="opened" duration_ms=0
+2026-11-24T19:30:18.379011Z INFO tbh.local.security L25 event="approval_reviewer.resolve" outcome="enabled" reason="none" duration_ms=35
+2026-11-24T19:30:18.395323Z INFO tbh.local.session L60 event="session.log.replay" session_id="01a20f08-c5de-7dd0-a9f6-f89378d3979a" replay_mode="origin" outcome="completed" reason="origin_replayed" record_count=2 source_complete=true duration_ms=0
+2026-11-24T19:30:18.395486Z INFO tbh.local.session L86 event="session.log.checkpoint" session_id="01a20f08-c5de-7dd0-a9f6-f89378d3979a" outcome="skipped" reason="not_selected" record_count=2 source_complete=true
+2026-11-24T19:30:18.395628Z INFO tbh.local.session L37 event="session.log.runtime_open" session_id="01a20f08-c5de-7dd0-a9f6-f89378d3979a" replay_mode="origin" outcome="ready" reason="opened" duration_ms=0
+2026-11-24T19:30:18.473698Z INFO tbh.local.catalog L32 event="named_workflow.catalog_load" outcome="empty" reason="none" entries=0 project_entries=0 user_entries=0 diagnostics=0 shadowed=0 near_miss=0 oversize=0 invalid_name=0 not_file=0 untrusted=0 unreadable=0 duration_ms=1
+2026-11-24T19:30:18.474357Z INFO tbh.local.security L221 event="security_mode.resolve" outcome="selected" approval="normal" sandbox="normal" effective_mode="normal"
+2026-11-24T19:30:18.851853Z INFO tbh.local.security L13 event="credential.status" provider="meta" source="unavailable" available=false login_present=false masks_login=false duration_ms=0
+2026-11-24T19:30:20.303405Z INFO tbh.local.provider L55 event="provider_transport.build" provider="meta" outcome="ready" reason="none" endpoint="default" search_endpoint="inherited" transport="direct" auth="bearer" api_key_present=false token_source_present=true duration_us=1447794
+2026-11-24T19:30:20.308671Z INFO tbh.local.catalog L51 event="rules.context_load" outcome="empty" reason="none" sources=0 user_sources=0 project_sources=0 foreign_sources=0 skipped_oversize=0 skipped_untrusted=0 authorization_blocks=0 rendered_bytes=0 duration_ms=3
+2026-11-24T19:30:20.309000Z INFO tbh.local.session L111 event="session.operation" operation="create" outcome="ready" reason="startup_completed" source_session_id="none" target_session_id="01a20f08-c5de-7dd0-a9f6-f89378d3979a"
+2026-11-24T19:30:24.570304Z INFO tbh.local.startup L198 event="startup.phase" phase="terminal_probe" start_ms=54 end_ms=156 duration_ms=102
+2026-11-24T19:30:24.570795Z INFO tbh.local.startup L198 event="startup.phase" phase="session_open" start_ms=44183 end_ms=44183 duration_ms=0
+2026-11-24T19:30:24.570873Z INFO tbh.local.startup L198 event="startup.phase" phase="runtime_init" start_ms=44186 end_ms=56143 duration_ms=11957
+2026-11-24T19:30:24.570927Z INFO tbh.local.startup L198 event="startup.phase" phase="first_frame" start_ms=61858 end_ms=61861 duration_ms=3
+2026-11-24T19:30:24.570948Z INFO tbh.local.startup L198 event="startup.phase" phase="input_ready" start_ms=0 end_ms=61861 duration_ms=61861
+2026-11-24T19:36:35.179376Z INFO tbh.local.config L196 event="settings.load" source="user_settings" outcome="absent"
+2026-11-24T19:36:35.179943Z INFO tbh.local.config L196 event="settings.load" source="user_settings" outcome="absent"
+2026-11-24T19:36:35.182688Z INFO tbh.local.config L196 event="settings.load" source="user_settings" outcome="absent"
+2026-11-24T19:36:35.726180Z INFO tbh.local.config L196 event="settings.load" source="user_settings" outcome="absent"
+2026-11-24T19:36:35.726911Z INFO tbh.local.config L196 event="settings.load" source="user_settings" outcome="absent"

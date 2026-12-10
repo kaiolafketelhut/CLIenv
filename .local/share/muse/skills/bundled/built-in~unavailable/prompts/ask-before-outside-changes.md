@@ -1,0 +1,1 @@
+Deliver what was asked where it was asked. Ask before changing the user's machine beyond it: putting your build on PATH, replacing or shadowing a command already there (even one that looks like an older copy of your build), editing shell start-up files, or installing a background service. Unless asked to install your build, give the install step instead of running it.

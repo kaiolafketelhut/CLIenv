@@ -1,0 +1,66 @@
+name: Build FakzuManager MSIXBundle
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup D Compiler (LDC2)
+        uses: dlang-community/setup-dlang@v1
+        with:
+          compiler: ldc2-latest
+
+      - name: Compile D Binaries & Stage Layouts
+        run: |
+          $newVersion = "1.0.${{ github.run_number }}.0"
+          Write-Host "Building FakzuManager v$newVersion"
+
+          New-Item -ItemType Directory -Force -Path build\x64\Assets, build\x86\Assets, build\packages
+
+          # Compile x64 and x86 native Windows executables with LDC2 if main.d exists, else fallback
+          if (Test-Path "main.d") {
+              ldc2 -O2 -release --mtriple=x86_64-pc-windows-msvc main.d -of=build\x64\FakzuManager.exe
+              ldc2 -O2 -release --mtriple=i686-pc-windows-msvc main.d -of=build\x86\FakzuManager.exe
+          } else {
+              Write-Host "[WARNING] main.d not found. Creating placeholder FakzuManager.exe"
+              Copy-Item "fakzu_layout_x64\FakzuManager.exe" "build\x64\FakzuManager.exe" -ErrorAction SilentlyContinue
+              Copy-Item "fakzu_layout_x86\FakzuManager.exe" "build\x86\FakzuManager.exe" -ErrorAction SilentlyContinue
+          }
+
+          # Copy shared scripts, manifest, and visual assets
+          foreach ($arch in @("x64", "x86")) {
+            if (Test-Path "fakzu_layout_$arch\AppxManifest.xml") {
+                Copy-Item "fakzu_layout_$arch\AppxManifest.xml" -Destination "build\$arch\"
+            }
+            if (Test-Path "fakzu_layout_$arch\Assets") {
+                Copy-Item "fakzu_layout_$arch\Assets\*" -Destination "build\$arch\Assets\" -Recurse -Force
+            }
+
+            if (Test-Path "build\$arch\AppxManifest.xml") {
+                (Get-Content "build\$arch\AppxManifest.xml") `
+                  -replace 'Version="[^"]+"', "Version=`"$newVersion`"" `
+                  -replace 'ProcessorArchitecture="[^"]+"', "ProcessorArchitecture=`"$arch`"" |
+                  Set-Content "build\$arch\AppxManifest.xml"
+            }
+          }
+
+      - name: Pack MSIX & Create MSIXBundle
+        run: |
+          $sdk = (Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\10.*" | Sort-Object Name -Descending | Select-Object -First 1).FullName
+          & "$sdk\x64\makeappx.exe" pack /d build\x64 /p build\packages\fakzu_x64.msix /o
+          & "$sdk\x64\makeappx.exe" pack /d build\x86 /p build\packages\fakzu_x86.msix /o
+          & "$sdk\x64\makeappx.exe" bundle /d build\packages /p build\FakzuManager.msixbundle /o
+
+      - name: Upload FakzuManager MSIXBundle Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FakzuManager-msixbundle-v1.0.${{ github.run_number }}
+          path: build\FakzuManager.msixbundle

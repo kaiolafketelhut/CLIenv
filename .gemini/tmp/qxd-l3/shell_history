@@ -1,0 +1,12 @@
+git -C /root/qxd-l3 add sandbox/zero_flow.qxd test_qxd_eval.py && git -C /root/qxd-l3 commit -m "test(qxd-l3): add zero_flow fixture and unit test" && git -C /root/qxd-l3 status -sb
+git -C /root/qxd-l3 push origin main && git -C ~/potential-octo-garbanzo pull --rebase origin main
+gh auth setup-git && git -C /root/qxd-l3 push origin main && git -C ~/potential-octo-garbanzo pull --rebase origin main
+tok="${GH_TOKEN:-${GITHUB_TOKEN:-}}"; [ -n "$tok" ] && git -C /root/qxd-l3 -c "credential.helper=" -c "url.https://x-access-token:${tok}@github.com/.insteadOf=https://github.com/" push origin main && git -C ~/potential-octo-garbanzo pull --rebase origin main || { gh auth status; git -C /root/qxd-l3 remote -v; }
+tok="$(gh auth token)" && git -C /root/qxd-l3 -c "credential.helper=" -c "url.https://x-access-token:${tok}@github.com/.insteadOf=https://github.com/" push origin main && git -C ~/potential-octo-garbanzo pull --rebase origin main
+git -C /root/qxd-l3 status -sb && git -C ~/potential-octo-garbanzo status -sb && python3 -m unittest discover -s ~/potential-octo-garbanzo -v
+curl -sIL https://kaiolafketelhut.github.io/index.html/ | grep -iE '^(HTTP/|location:)' && curl -sL https://kaiolafketelhut.github.io/index.html/ | grep -io '<title>[^<]*</title>'
+git -C ~/potential-octo-garbanzo log -n 3 --oneline && git -C ~/potential-octo-garbanzo show --stat b272072
+git -C ~/potential-octo-garbanzo show b272072
+cat ~/potential-octo-garbanzo/sandbox/zero_flow.qxd
+what you think
+??

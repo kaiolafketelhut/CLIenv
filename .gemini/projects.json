@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "/tmp": "tmp",
+    "/root/qxd-l3": "qxd-l3",
+    "/root": "root"
+  }
+}

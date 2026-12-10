@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""make_htmlhrefcomposer_screenshot.py - Generate high-resolution PNG store screenshot for HTML Href Composer."""
+"""make_htmlhrefcomposer_screenshot.py - Generate high-resolution PNG store screenshot for Pascal href composer (HTML) DIY."""
 from PIL import Image, ImageDraw, ImageFont
 import pathlib
 
@@ -41,42 +41,42 @@ def create_screenshot(output_path="htmlhrefcomposer_store_screenshot.png"):
     draw.text((28, 20), "<a>", fill="#ffffff", font=font_small)
 
     draw.text((75, 14), "#html href composer", fill="#ffffff", font=font_large)
-    draw.text((260, 17), "Full Trust Win32 Runtime", fill="#fb923c", font=font_small)
-    draw.text((450, 17), "Store ID: 9NWDNXL8SBVG", fill="#34d399", font=font_small)
-    draw.text((75, 38), "Link & Anchor Composition Engine • Author: atzek@mishua • File Association: .html, .href", fill="#9ca3af", font=font_small)
+    draw.text((260, 17), "Pascal href composer (HTML) DIY", fill="#fb923c", font=font_small)
+    draw.text((540, 17), "Store ID: 9NWDNXL8SBVG", fill="#34d399", font=font_small)
+    draw.text((75, 38), "Pascal Link & Anchor DIY Engine • Author: atzek@mishua • Association: .html, .href", fill="#9ca3af", font=font_small)
     draw.text((1050, 22), "Publisher: Kai Olaf Ketelhut", fill="#34d399", font=font_small)
 
     # 2. Left Column: Composition Engine & Console
     draw.rounded_rectangle([20, 85, 750, 380], radius=12, fill="#111827", outline="#1f2937", width=1)
     draw.rectangle([20, 85, 750, 125], fill="#1f2937")
     draw.ellipse([35, 102, 45, 112], fill="#f97316")
-    draw.text((55, 100), "HTML Anchor & Link Composition Spec", fill="#ffffff", font=font_medium)
+    draw.text((55, 100), "Pascal Href Composer (HTML) DIY Spec", fill="#ffffff", font=font_medium)
 
     draw.rounded_rectangle([40, 145, 370, 240], radius=8, fill="#1f2937", outline="#374151", width=1)
     draw.text((60, 160), "Contact / Author", fill="#9ca3af", font=font_small)
     draw.text((60, 190), "atzek@mishua", fill="#38bdf8", font=font_medium)
 
     draw.rounded_rectangle([390, 145, 730, 240], radius=8, fill="#1f2937", outline="#374151", width=1)
-    draw.text((410, 160), "Composition Engine", fill="#9ca3af", font=font_small)
-    draw.text((410, 190), "Python / Win32 FullTrust", fill="#fb923c", font=font_medium)
+    draw.text((410, 160), "Architecture", fill="#9ca3af", font=font_small)
+    draw.text((410, 190), "Pascal / Win32 FullTrust DIY", fill="#fb923c", font=font_medium)
 
-    draw.text((40, 275), "Status: Initialized & Ready (Active Link Extraction)", fill="#34d399", font=font_small)
-    draw.text((40, 305), "Automated hyperlink composition across workspace document payloads.", fill="#9ca3af", font=font_small)
+    draw.text((40, 275), "Status: Initialized & Ready (Pascal Anchor Generation)", fill="#34d399", font=font_small)
+    draw.text((40, 305), "DIY hyperlink parsing and composition engine for HTML documents.", fill="#9ca3af", font=font_small)
 
     # Left Column: Composer Console Output
     draw.rounded_rectangle([20, 400, 750, 748], radius=12, fill="#111827", outline="#1f2937", width=1)
     draw.rectangle([20, 400, 750, 440], fill="#1f2937")
     draw.ellipse([35, 417, 45, 427], fill="#38bdf8")
-    draw.text((55, 415), "HTML Href Composer Console & Output Log", fill="#ffffff", font=font_medium)
+    draw.text((55, 415), "Pascal Href Composer Console & Output Log", fill="#ffffff", font=font_medium)
 
     shell_text = """> composer.bat ./index.html
 ==========================================================
- HTML Href Composer - Link & Anchor Composition Engine
+ Pascal href composer (HTML) DIY - Engine & Runtime
  Store ID: 9NWDNXL8SBVG | Author: atzek@mishua
 ==========================================================
-[INFO] Composing HTML href payload for: /root/index.html
-[COMPOSE] Extracted 24 reference links from index.html
-[SUCCESS] Anchor links validated and composed successfully."""
+[INFO] Composing Pascal HTML href payload for: /root/index.html
+[COMPOSE] Extracted 24 anchor reference links from index.html
+[SUCCESS] Pascal Href Composer DIY executed successfully."""
     draw.multiline_text((35, 460), shell_text, fill="#fb923c", font=font_mono, spacing=6)
 
     # Right Column: Supported Formats & Metadata

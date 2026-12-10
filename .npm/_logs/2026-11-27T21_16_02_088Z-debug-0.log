@@ -1,0 +1,39 @@
+0 verbose cli /opt/node/bin/node /opt/node/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:/opt/node/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/precomputer/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/root/precomputer/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--prefix" "precomputer"
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2026-11-27T21_16_02_088Z-
+10 verbose logfile /root/.npm/_logs/2026-11-27T21_16_02_088Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 verbose stack Error: Could not read package.json: Error: ENOENT: no such file or directory, open '/root/precomputer/package.json'
+15 verbose stack     at async open (node:internal/fs/promises:641:25)
+15 verbose stack     at async readFile (node:internal/fs/promises:1245:14)
+15 verbose stack     at async read (/opt/node/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/read-package.js:9:18)
+15 verbose stack     at async PackageJson.load (/opt/node/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/index.js:132:31)
+15 verbose stack     at async PackageJson.normalize (/opt/node/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/index.js:118:5)
+15 verbose stack     at async runScript (/opt/node/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/run-script.js:11:28)
+15 verbose stack     at async Install.exec (/opt/node/lib/node_modules/npm/lib/commands/install.js:163:9)
+15 verbose stack     at async Npm.exec (/opt/node/lib/node_modules/npm/lib/npm.js:207:9)
+15 verbose stack     at async module.exports (/opt/node/lib/node_modules/npm/lib/cli/entry.js:74:5)
+16 error code ENOENT
+17 error syscall open
+18 error path /root/precomputer/package.json
+19 error errno -2
+20 error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/root/precomputer/package.json'
+21 error enoent This is related to npm not being able to find a file.
+21 error enoent
+22 verbose cwd /root
+23 verbose os Linux 6.17.0-PRoot-Distro
+24 verbose node v22.20.0
+25 verbose npm  v10.9.3
+26 verbose exit -2
+27 verbose code -2
+28 error A complete log of this run can be found in: /root/.npm/_logs/2026-11-27T21_16_02_088Z-debug-0.log

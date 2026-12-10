@@ -1,0 +1,1344 @@
+<untrusted_context>
+Output: total 1059064
+drwxrws--- 67 10183 1023   233472 Nov 30 21:19  .
+drwxrws--- 20 1023  1023     3452 Nov 24 15:05  ..
+-rw-rw----  1 10183 1023       32 Mar 31  2025  .exmu-cfg1.data
+-rw-rw----  1 10183 1023    15286 Jun 11  2025  .tistore
+-rw-rw----  1 10183 1023    18946 Jun 27 13:36  0.7nm_Integration_Erratum.pdf
+-rwxrwx---  1 10183 1023  1013528 Dec  5  2024  00185.pdf
+-rwxrwx---  1 10183 1023   710207 Jan 17  2025  0020446415.pdf
+-rwxrwx---  1 10183 1023    96598 Dec  9  2024  01-Bitkom.pdf
+-rwxrwx---  1 10183 1023   220740 Nov 22  2024  06_DA.pdf
+-rwxrwx---  1 10183 1023    53944 Oct  7  2024  0a40533e-2b72-4d6c-b197-b53e34920e4a.pdf
+-rw-rw----  1 10183 1023   106258 Jan 15  2026  1-1.pdf
+-rwxrwx---  1 10183 1023   164406 Sep 27  2024  1-Diplom-Aufnahmeschreiben-Ketelhut-Kai-Olaf.pdf
+-rwxrwx---  1 10183 1023   106258 Aug 28  2025  1.pdf
+-rwxrwx---  1 10183 1023   760277 Apr 27  2026  1000009569.jpg
+-rw-rw----  1 10183 1023     8625 Sep  5  2025 '111_FB_9_Bewerbungsprofil_W1-TT-W2_Entrepreneurship_u._Wirtschaftsinformatik (1) (1).docx'
+-rwxrwx---  1 10183 1023    18796 Sep  5  2025 '111_FB_9_Bewerbungsprofil_W1-TT-W2_Entrepreneurship_u._Wirtschaftsinformatik (1).docx'
+-rwxrwx---  1 10183 1023    18796 Sep  5  2025  111_FB_9_Bewerbungsprofil_W1-TT-W2_Entrepreneurship_u._Wirtschaftsinformatik.docx
+-rwxrwx---  1 10183 1023     2662 Sep 23 06:59  1253481547_marcxml.mrcx
+-rwxrwx---  1 10183 1023  1325463 Jan 30  2025  16-Lara-das-gelbe-Marienkafermadchen_compressed.pdf
+-rw-rw----  1 10183 1023   639149 Oct 10 11:30  1774291927443.png
+-rw-rw----  1 10183 1023   398740 Oct 10 11:30  1779037353871.png
+-rw-rw----  1 10183 1023   398740 Oct 10 11:30  1779037364276.png
+-rw-rw----  1 10183 1023   398740 Oct 10 11:30  1779038161127.png
+-rw-rw----  1 10183 1023  1762303 Oct 10 11:30  1779038723729.png
+-rw-rw----  1 10183 1023   171375 Oct 10 11:30  1779039536339.png
+-rw-rw----  1 10183 1023   171375 Oct 10 11:30  1779039689841.png
+-rw-rw----  1 10183 1023  1837175 Oct 10 11:30  1784810536793.png
+-rw-rw----  1 10183 1023  1800587 Oct 10 11:30  1784810546327.png
+-rw-rw----  1 10183 1023  2532039 Oct 10 11:30  1784810608602.png
+-rw-rw----  1 10183 1023  2413621 Oct 10 11:30  1784816306663.png
+-rw-rw----  1 10183 1023  1761946 Oct 10 11:30  1784816965689.png
+-rw-rw----  1 10183 1023  1379127 Oct 10 11:30  1784816974984.png
+-rw-rw----  1 10183 1023  2413621 Oct 10 11:30  1784816994923.png
+-rw-rw----  1 10183 1023   916503 Oct 10 11:30  1789571854667.png
+-rwxrwx---  1 10183 1023   157620 Nov 27 12:00  1795780709080.png
+-rw-rw----  1 10183 1023  3567167 Jul 22 10:46  1Dragon.docx
+-rwxrwx---  1 10183 1023  1186691 Jun 25  2025 '2017 Complete Incident Log (PDF).pdf'
+-rwxrwx---  1 10183 1023   156016 May  4  2025 '2018-02-06-100322 (1).jpg'
+-rw-rw----  1 10183 1023   156016 Oct  9  2024  2018-02-06-100322.jpg
+-rwxrwx---  1 10183 1023    52790 Nov  4  2024 '2018-07-06-185025 (1).jpg'
+-rwxrwx---  1 10183 1023    52790 Nov  4  2024 '2018-07-06-185025 (2).jpg'
+-rwxrwx---  1 10183 1023    52790 Nov  4  2024 '2018-07-06-185025 (3).jpg'
+-rwxrwx---  1 10183 1023     6639 May  4  2025 '2018-07-06-185025 (4).jpg'
+-rwxrwx---  1 10183 1023    52790 Nov  4  2024  2018-07-06-185025.jpg
+-rwxrwx---  1 10183 1023     5247 Nov  4  2024  2018-07-06-185025~2.jpg
+-rwxrwx---  1 10183 1023    92660 May  4  2025 '2018-09-16-105134 (1).jpg'
+-rwxrwx---  1 10183 1023    92660 May  4  2025  2018-09-16-105134.jpg
+-rwxrwx---  1 10183 1023    81241 Aug 10 07:46 '2018-09-16-105228 (1).jpg'
+-rwxrwx---  1 10183 1023    81241 May  4  2025  2018-09-16-105228.jpg
+-rwxrwx---  1 10183 1023   109229 May  4  2025 '2018-09-26-141431 (1).jpg'
+-rwxrwx---  1 10183 1023   109229 May  4  2025 '2018-09-26-141431 (2).jpg'
+-rw-rw----  1 10183 1023   109229 Oct  8  2024  2018-09-26-141431.jpg
+-rwxrwx---  1 10183 1023  4209273 Aug 10 07:46 '20181018_163736 (1).jpg'
+-rwxrwx---  1 10183 1023  4209273 May  4  2025  20181018_163736.jpg
+-rwxrwx---  1 10183 1023  4026264 Aug 10 07:46 '20181018_164349 (1).jpg'
+-rwxrwx---  1 10183 1023  4026264 May  4  2025  20181018_164349.jpg
+-rwxrwx---  1 10183 1023  2945599 Jan  9  2026 '20201121_102436 (1).jpg'
+-rwxrwx---  1 10183 1023  2945599 Jan  9  2026  20201121_102436.jpg
+-rwxrwx---  1 10183 1023    96489 Dec 20  2024  202412190300230754_000001.pdf
+-rwxrwx---  1 10183 1023    53145 Dec 20  2024  202412190300230754_000002.pdf
+-rwxrwx---  1 10183 1023   191671 Mar 22  2025  2025-02635.pdf
+-rwxrwx---  1 10183 1023   527117 May 10  2025 '2025-05-09 out-of-cycle-monitoring-procedures-call-for-comment-combined.pdf'
+-rw-rw----  1 10183 1023    66877 Nov 17  2025  2025-11-17_15-57-26_bunq-statement.pdf
+-rwxrwx---  1 10183 1023    96750 Jan  3  2025  202501020300233793_000001.pdf
+-rwxrwx---  1 10183 1023    53208 Jan  3  2025  202501020300233793_000002.pdf
+-rwxrwx---  1 10183 1023    19177 Nov 20  2025  20250238563.pdf
+-rwxrwx---  1 10183 1023   306442 Oct  9  2024  2025_ISI_Application_For_Admission_Japanese_20241001.xlsx
+-rw-rw----  1 10183 1023    54907 Jan 27  2026  2026-01-27_13-32-42_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    54907 Jan 27  2026  2026-01-27_13-52-03_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    54906 Jan 29  2026  2026-01-29_21-47-48_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    55549 Feb  3  2026  2026-02-01_08-51-02_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    55530 Feb 23  2026  2026-02-23_11-49-19_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    55633 Apr  2  2026  2026-04-02_13-01-34_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    55514 Jul 20 16:35  2026-07-20_18-35-20_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    72053 Aug 20 10:13  2026-08-20_12-12-28_bunq-statement.pdf
+-rw-rw----  1 10183 1023    56826 Sep 16 10:28  2026-09-16_12-27-44_bunq-statement.pdf
+-rw-rw----  1 10183 1023    55482 Oct  5 15:26  2026-10-05_17-26-36_bunq_transaction_details.pdf
+-rw-rw----  1 10183 1023    55528 Nov 22 09:52  2026-11-22_10-52-00_bunq_transaction_details.pdf
+-rwxrwx---  1 10183 1023   319321 Mar  2  2026  20260209130648129.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 19:04  21479450
+-rwxrwx---  1 10183 1023      362 Aug 24 16:30  21479450.bib
+-rwxrwx---  1 10183 1023       51 Aug 24 16:30  21479450.geojson
+-rwxrwx---  1 10183 1023    20024 Aug 24 16:30  21479450.json
+-rwxrwx---  1 10183 1023     1260 Aug 24 16:29 '21479450.json (1).jsonld'
+-rwxrwx---  1 10183 1023     2173 Aug 24 16:29  21479450.json.jsonld
+-rwxrwx---  1 10183 1023      371 Aug 24 16:26  21479450.yaml
+-rwxrwx---  1 10183 1023    12084 Sep 28 23:08  21679833.json
+-rwxrwx---  1 10183 1023   324758 Jun 26 18:13  220627_vhs_ts_flyer_telc_arab.pdf
+-rwxrwx---  1 10183 1023    46395 Sep 28 22:46  22752826.json
+-rwxrwx---  1 10183 1023    23331 Sep 28 19:39 '22845198 (1).json'
+-rwxrwx---  1 10183 1023    23315 Sep 19 13:02  22845198.json
+-rwxrwx---  1 10183 1023    19902 Sep 28 19:41  22849006.json
+-rwxrwx---  1 10183 1023     9333 Sep 28 19:42  22860089.json
+-rwxrwx---  1 10183 1023    20453 Sep 29 09:50 '22868923 (1).json'
+-rwxrwx---  1 10183 1023    20453 Sep 28 19:47  22868923.json
+-rwxrwx---  1 10183 1023    10116 Sep 26 07:59  22911730.json
+-rwxrwx---  1 10183 1023    20637 Sep 29 09:49  22947846.json
+-rwxrwx---  1 10183 1023    59830 Sep 26 07:23  22958760.json
+-rwxrwx---  1 10183 1023     9382 Sep 26 07:33  22973347.json
+-rwxrwx---  1 10183 1023    13218 Sep 26 07:43  22973669.json
+-rwxrwx---  1 10183 1023    15887 Sep 26 09:58  22975278.json
+-rwxrwx---  1 10183 1023    19561 Sep 26 13:21  22978006.json
+-rwxrwx---  1 10183 1023    16491 Sep 28 19:53 '22982413 (1).json'
+-rwxrwx---  1 10183 1023    16474 Sep 26 20:13  22982413.json
+-rwxrwx---  1 10183 1023    17428 Sep 26 21:32  22983037.json
+-rwxrwx---  1 10183 1023    19364 Sep 27 07:32  22990646.json
+-rwxrwx---  1 10183 1023    21145 Sep 27 07:35  22990889.json
+-rwxrwx---  1 10183 1023    37571 Sep 27 10:22  22995027.json
+-rwxrwx---  1 10183 1023    38991 Sep 27 10:35  22995216.json
+-rwxrwx---  1 10183 1023    11879 Sep 28 10:52  23012770.json
+-rwxrwx---  1 10183 1023    33634 Sep 28 19:49  23013409.json
+-rwxrwx---  1 10183 1023     8593 Sep 28 20:18  23023356.json
+-rwxrwx---  1 10183 1023     8069 Sep 28 23:20  23025868.json
+-rwxrwx---  1 10183 1023    10224 Sep 28 23:46  23026079.json
+-rwxrwx---  1 10183 1023    57392 Feb 10  2025  2303805-REM2403452.PDF
+-rwxrwx---  1 10183 1023    17319 Sep 30 21:29  23049717.json
+-rwxrwx---  1 10183 1023    10915 Sep 30 01:24  23049731.json
+-rwxrwx---  1 10183 1023    52678 Oct  9 20:10  23109776.json
+-rwxrwx---  1 10183 1023    16311 Oct  4 18:04  23142654.json
+-rwxrwx---  1 10183 1023    25392 Oct  4 23:00  23146940.json
+-rwxrwx---  1 10183 1023    10148 Oct 13 07:23  23334792.json
+-rwxrwx---  1 10183 1023    14573 Oct 13 21:48  23351757.json
+-rwxrwx---  1 10183 1023    16049 Oct 15 16:57  23401307.json
+-rwxrwx---  1 10183 1023    17570 Oct 17 05:58 '23401392 (1).json'
+-rwxrwx---  1 10183 1023    17194 Oct 15 16:59  23401392.json
+-rwxrwx---  1 10183 1023    41320 Oct 21 18:41  23541759.json
+-rwxrwx---  1 10183 1023    42508 Oct 21 21:05  23545616.json
+-rw-rw----  1 10183 1023   237341 Sep 28  2024 '242147(1).pdf'
+-rwxrwx---  1 10183 1023   237341 Sep 28  2024  242147.pdf
+-rwxrwx---  1 10183 1023    19568 Nov 20 15:40  24400807.json
+-rwxrwx---  1 10183 1023   139192 Mar 23  2026  24981-F-1_20260323125513.pdf
+-rwxrwx---  1 10183 1023     8120 Jun  2  2025  279cf3e2-0fe9-47d5-9d2e-fa862de802c7-Screenshot20230824at8.42.33PM.webp
+-rwxrwx---  1 10183 1023  1452823 Nov 28  2025  36883-26a359-28-NOV-2025.pdf
+-rwxrwx---  1 10183 1023    61413 Sep 27  2024  408-Zusammenfassung-Anmeldung.pdf
+-rwxrwx---  1 10183 1023  2618648 Dec  3  2024  55K3926001.pdf
+-rw-rw----  1 10183 1023    72971 Nov  3 14:40  609bf614-fb98-4816-ab26-bb7f23107cb5.pdf
+-rw-rw----  1 10183 1023   124730 Feb 16  2026  69931c078519877821668961.pdf
+-rw-rw----  1 10183 1023   122411 Feb 16  2026  6993224866b0d8adebf6f3e8.pdf
+-rw-rw----  1 10183 1023    26613 Apr 30  2026  6vVnfgzAahhu9X4SYhpCN.pdf
+-rwxrwx---  1 10183 1023     3171 Apr 10  2025  8221911DFF68739DBB8FB273F557113D54360F54.key
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  86
+-rwxrwx---  1 10183 1023   541196 Jun 20  2025  9781451948431-back-1.pdf
+-rwxrwx---  1 10183 1023    19743 Nov 26  2024 '9a- List of Social Security Numbers for Each State Extra Handout.pdf'
+-rw-rw----  1 10183 1023  1049461 Feb  6  2026  AAAI86-029.pdf
+-rwxrwx---  1 10183 1023     2247 Mar 26  2026 'API (1).pdf'
+-rwxrwx---  1 10183 1023     2681 Sep 19 12:18 'API (10).pdf'
+-rwxrwx---  1 10183 1023     2681 Sep 26 17:18 'API (11).pdf'
+-rwxrwx---  1 10183 1023     2231 Oct  5 21:32 'API (12).pdf'
+-rwxrwx---  1 10183 1023     4184 Oct  8 18:17 'API (13).pdf'
+-rwxrwx---  1 10183 1023     2326 Apr  7  2026 'API (2).pdf'
+-rwxrwx---  1 10183 1023     2304 Apr 11  2026 'API (3).pdf'
+-rwxrwx---  1 10183 1023     2326 Apr 17  2026 'API (4).pdf'
+-rwxrwx---  1 10183 1023     2261 Apr 26  2026 'API (5).pdf'
+-rwxrwx---  1 10183 1023     2705 Apr 28  2026 'API (6).pdf'
+-rwxrwx---  1 10183 1023     2302 May 22  2026 'API (7).pdf'
+-rwxrwx---  1 10183 1023     2269 Jun  4 21:00 'API (8).pdf'
+-rwxrwx---  1 10183 1023     2241 Sep 17 16:22 'API (9).pdf'
+-rw-rw----  1 10183 1023     2268 Mar 16  2026 'API(1).pdf'
+-rwxrwx---  1 10183 1023     2268 Mar 16  2026  API.pdf
+-rw-rw----  1 10183 1023   204549 Nov  7 11:24 'ASU SCALE Conference Submission Cover Letter(1).pdf'
+-rwxrwx---  1 10183 1023   204549 Nov  7 11:24 'ASU SCALE Conference Submission Cover Letter.pdf'
+-rw-rw----  1 10183 1023   195428 Sep  9 15:02 'Abtretungserkl'$'\303\244''rung_1622052_84805092-1.pdf'
+-rwxrwx---  1 10183 1023    29205 Aug 30 21:30 'Academic_Theory_Suite_V-Level (1).pdf'
+-rw-rw----  1 10183 1023    29205 Apr 30  2026  Academic_Theory_Suite_V-Level.pdf
+-rw-rw----  1 10183 1023    26935 May  1  2026  Academic_White_Paper_V-Level_Final.pdf
+drwxrws---  2 10183 1023     3452 Oct 17  2025 'Adobe Acrobat'
+-rwxrwx---  1 10183 1023    35007 May 28  2025  Alumni-Bescheinigung_dt_final.pdf
+-rwxrwx---  1 10183 1023   140413 Nov 25  2024  Anlage3_010705_54.pdf
+-rw-rw----  1 10183 1023   357206 Mar  3  2026  Anlage_1_Fachgruppencodes_20190304_clean.pdf
+-rw-rw----  1 10183 1023  5019454 Aug 28  2025  Anlagen1.pdf
+-rwxrwx---  1 10183 1023   418936 Dec  9  2024  Anmeldeformular_Masterstudiengaenge.pdf
+-rw-rw----  1 10183 1023    23397 Mar 21  2026  Anschreiben.pdf
+-rwxrwx---  1 10183 1023   254678 Mar  2  2026  Antrag-Eintragung_in_Arztregister.pdf
+-rwxrwx---  1 10183 1023   344112 Mar  2  2026 'Antrag-Eintragung_in_Psychotherapeutenregister (1).pdf'
+-rwxrwx---  1 10183 1023   344112 Mar  2  2026  Antrag-Eintragung_in_Psychotherapeutenregister.pdf
+-rwxrwx---  1 10183 1023   155253 Dec  7  2024  Antrag-PO-Wechsel.pdf
+-rwxrwx---  1 10183 1023  2334147 Oct 10  2024  Anz_4_1412_24_eng._final_Prof.__Angewandte__Theorie_Tanz__Choreographie__Performance_ohne_Link.pdf
+-rw-rw----  1 10183 1023   145775 Oct 22 16:40 'App MOSFETQ.pdf'
+-rw-rw----  1 10183 1023   194279 Dec 22  2025 'Application-Form-for-Fujitsu-QS-Challenge-2025-26_EN(1).pdf'
+-rw-rw----  1 10183 1023   193628 Mar 11  2026 'Application-Form-for-Fujitsu-QS-Challenge-2025-26_EN(2).pdf'
+-rw-rw----  1 10183 1023   193628 Dec 22  2025  Application-Form-for-Fujitsu-QS-Challenge-2025-26_EN.pdf
+-rwxrwx---  1 10183 1023    12232 Dec 29  2025  Application_KETELHUT_Kai.pdf
+-rw-rw----  1 10183 1023    83885 Dec 20  2024 'Application_form_JGUOL_MBA_0204 Kai.pdf'
+-rwxrwx---  1 10183 1023   232378 Nov 28 21:06  Apps-and-Games-Acquisitions.pdf
+-rwxrwx---  1 10183 1023   895789 Jul 16 11:29 'Architectural Systemics Presentation (1).pdf'
+-rwxrwx---  1 10183 1023   979928 Jul 16 09:12 'Architectural Systemics Presentation.pdf'
+-rw-rw----  1 10183 1023    22145 Jul 16 18:12  Architectural_Systemics_Speech.pdf
+-rw-rw----  1 10183 1023    17620 Sep  5 15:32  Archive_2000_DDC_Directive.pdf
+drwxrws---  2 10183 1023     8192 Oct 17 18:31  Archives
+-rwxrwx---  1 10183 1023   377279 Nov 21  2024  Arztnummern_Richtlinie.pdf
+-rwxrwx---  1 10183 1023   331626 Jan  8  2025  Ausschreibung-Anmeldung_DVag_01_03_2025.pdf
+-rwxrwx---  1 10183 1023   140792 Nov 11  2025  Ausschreibungstext_W2_Professur_Lehre.pdf
+-rwxrwx---  1 10183 1023   158882 Apr 24  2025  BRN3C2AF4209128_022363.pdf
+-rwxrwx---  1 10183 1023 17552358 Dec  7  2024  B_0018_GOLDSTEIN_FINDLEY_PSYCHOLOGICAL_OPERATIONS.pdf
+-rwxrwx---  1 10183 1023  7231955 Dec  8  2024 'Berkeley ADI Brochure-Espa'$'\303\261''ol_ VF.pdf'
+-rwxrwx---  1 10183 1023   112293 Nov  2  2024 'Bewerberprofil W2_TMGS.pdf'
+-rwxrwx---  1 10183 1023    39742 Feb  2  2026  Bewerbungsbogen-W3_PH_LB_01_2025.docx
+-rw-rw----  1 10183 1023    35668 May 13  2026  Biophysics_Operator_Grammar_v1.pdf
+-rwxrwx---  1 10183 1023 11959167 Jul 10  2025  BitChat-1.0.2-bitchatapk.com_.apk
+-rwxrwx---  1 10183 1023 10025205 Dec 13  2024 'Brochure_Online MBA Business Analytics.pdf'
+-rwxrwx---  1 10183 1023  2543269 Dec 13  2024  Brochure_Online_MBA_Business_Analytics_updated.pdf
+-rw-rw----  1 10183 1023    15697 Aug 20 19:34  Budget_Justification_LQC.pdf
+-rw-rw----  1 10183 1023    26950 Sep 15 15:01 'C - From C $00 to C by $50-1.pdf'
+-rw-rw----  1 10183 1023    18854 Sep 15 15:00 'C - From C $00 to C by $50.pdf'
+-rw-rw----  1 10183 1023  3406719 Aug 30  2025  CAD-tipping-point-DraftSight-eBook_DE.pdf
+-rwxrwx---  1 10183 1023   708271 Mar 10  2025  CDOC-105hdoc310.pdf
+-rwxrwx---  1 10183 1023 45826056 Feb 10  2025  CETPM-Programm-2021.pdf
+-rwxrwx---  1 10183 1023   294405 May 17  2026 'CHECK-IN Lebenslauf.pdf'
+-rw-rw----  1 10183 1023       62 Oct  5 00:17  CHECKSUM.txt
+-rw-rw----  1 10183 1023        0 Oct  9 19:34  CHECKSUMS_qrOENEYE.txt
+-rw-rw----  1 10183 1023     1500 Oct  8 19:53  CLEVJHON_logo.pdf
+-rw-rw----  1 10183 1023     9092 Oct  8 19:53  CLEVJHON_logo.svg
+-rw-rw----  1 10183 1023    59407 Oct  8 19:55  CLEVJHON_logo_dotted.pdf
+-rw-rw----  1 10183 1023    65352 Oct  8 19:55  CLEVJHON_logo_dotted.svg
+drwxrws---  2 10183 1023     3452 Nov 28 21:35  CLIenv-MSIX-Packages
+-rwxrwx---  1 10183 1023     4869 Nov 28 21:40 'CLIenv-MSIX-Packages (1).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 00:58 'CLIenv-MSIX-Packages (2)'
+-rwxrwx---  1 10183 1023     5291 Nov 30 00:58 'CLIenv-MSIX-Packages (2).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 01:03 'CLIenv-MSIX-Packages (3)'
+-rwxrwx---  1 10183 1023     6983 Nov 30 01:03 'CLIenv-MSIX-Packages (3).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 01:07 'CLIenv-MSIX-Packages (4)'
+-rwxrwx---  1 10183 1023     6430 Nov 30 01:07 'CLIenv-MSIX-Packages (4).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 01:12 'CLIenv-MSIX-Packages (5)'
+-rwxrwx---  1 10183 1023     6427 Nov 30 01:12 'CLIenv-MSIX-Packages (5).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 01:19 'CLIenv-MSIX-Packages (6)'
+-rwxrwx---  1 10183 1023   331654 Nov 30 01:19 'CLIenv-MSIX-Packages (6).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 01:27 'CLIenv-MSIX-Packages (7)'
+-rwxrwx---  1 10183 1023   331572 Nov 30 01:27 'CLIenv-MSIX-Packages (7).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 14:21 'CLIenv-MSIX-Packages (8)'
+-rwxrwx---  1 10183 1023   331528 Nov 30 14:21 'CLIenv-MSIX-Packages (8).zip'
+drwxrws---  2 10183 1023     3452 Nov 30 21:19 'CLIenv-MSIX-Packages (9)'
+-rwxrwx---  1 10183 1023   331534 Nov 30 21:19 'CLIenv-MSIX-Packages (9).zip'
+-rwxrwx---  1 10183 1023     4866 Nov 28 21:35  CLIenv-MSIX-Packages.zip
+drwxrws---  2 10183 1023     3452 Nov 30 01:36  CLIenv-store-assets-png
+-rwxrwx---  1 10183 1023  1568666 Nov 30 01:36  CLIenv-store-assets-png.zip
+-rwxrwx---  1 10183 1023   543198 Dec  4  2024 'Checklist of Required Documents  Seconded Officials.pdf'
+-rwxrwx---  1 10183 1023   193401 Dec  4  2024 'Checklist of Required Documents Information.pdf'
+-rw-rw----  1 10183 1023    52640 May 22  2026  Codex_Genesis_0D_Collapse.pdf
+-rw-rw----  1 10183 1023    47257 May 22  2026  Codex_Genesis_Field_Unification.pdf
+-rw-rw----  1 10183 1023    36398 May 22  2026  Codex_Genesis_Infinite_Column.pdf
+-rw-rw----  1 10183 1023    47631 May 22  2026  Codex_Genesis_Operator_Expansion.pdf
+-rw-rw----  1 10183 1023    38212 May 22  2026  Codex_Genesis_Operator_Ladder.pdf
+-rwxrwx---  1 10183 1023    42879 Aug 25 09:23 'Codex_Genesis_ReEmergence (1).pdf'
+-rw-rw----  1 10183 1023    42879 May 22  2026 'Codex_Genesis_ReEmergence(1).pdf'
+-rw-rw----  1 10183 1023    42879 May 22  2026  Codex_Genesis_ReEmergence.pdf
+-rw-rw----  1 10183 1023    42299 May 22  2026  Codex_Genesis_Reconstitution.pdf
+-rw-rw----  1 10183 1023    51897 May 22  2026  Codex_Genesis_Vol_XCI.pdf
+-rw-rw----  1 10183 1023    49121 May 22  2026  Codex_Unity_and_Post_Unity_U07.pdf
+-rwxrwx---  1 10183 1023     4046 Oct  6 11:20 'Colegio San Caio Book Software Manual.tex'
+-rw-rw----  1 10183 1023  1311288 Sep 23 08:55  Combined_Diplomurkunde.pdf
+-rw-rw----  1 10183 1023  2789205 Sep 13 21:20  Combined_Documents.pdf
+-rw-rw----  1 10183 1023     4136 May 18  2026  Combined_Physics_and_Algebra_Spec.pdf
+-rwxrwx---  1 10183 1023  5053997 Dec 13  2024  Comparison_Guide_EN.pdf
+-rw-rw----  1 10183 1023    15325 Jul  1 16:46  Comprehensive_Technical_Mathematical_Summary.pdf
+-rw-rw----  1 10183 1023   261108 Jul 25 07:38  Contractor_Vendor_Guide_Finding_My_CAGE_Code_SAM_July2021_4_e5678c0491.pdf
+drwxrws---  2 10183 1023    20480 Sep 25 12:58 'Copilot Images'
+-rwxrwx---  1 10183 1023    56154 Feb 21  2025 'Copy of PL Zoom Privacy Notice (1).pdf'
+-rwxrwx---  1 10183 1023   110299 Oct  4 17:45 'Curl and Checksum Verification Reference.pdf'
+-rw-rw----  1 10183 1023   110299 Oct  5 00:05  Curl_and_Checksum_Verification_Reference.pdf
+-rwxrwx---  1 10183 1023    77956 Dec 18  2024  D108e0721-Ahead-KETF-35x228-PMD062-RWMS.pdf
+-rw-rw----  1 10183 1023     1548 Oct  9 20:12  DBA_Affidavit_FINAL_ONE_EYE.pdf
+-rw-rw----  1 10183 1023      705 Oct  9 20:12  DBA_Affidavit_FINAL_ONE_EYE.txt
+-rwxrwx---  1 10183 1023   769161 Oct 30 09:14  DIY+DOS+.zip
+-rwxrwx---  1 10183 1023  2525822 Oct 13 08:46 'DIY_DOS_MOSFETQ_Master_Manuscript.pdf at main '$'\302\267'' clevjhon_DIY_DOS'
+-rw-rw----  1 10183 1023     3135 Oct 13 07:15  DIY_DOS_pre-release.pdf
+-rw-rw----  1 10183 1023    14780 Sep 10 13:06  DNB_Record_1419015524_Breakdown.pdf
+-rwxrwx---  1 10183 1023   667350 Oct 26  2024  DO01_773047_48.pdf
+-rw-rw----  1 10183 1023    24370 Nov  9  2025 'DOC-20250903-WA0005.(1).pdf'
+-rw-rw----  1 10183 1023    24370 Oct 24  2025  DOC-20250903-WA0005..pdf
+-rw-rw----  1 10183 1023    25122 Nov  9  2025  DOC-20250903-WA0019..pdf
+-rw-rw----  1 10183 1023     9883 Nov 20 22:04  DOC-20260501-WA0000..pdf
+-rw-rw----  1 10183 1023   173049 Oct  5 00:09  DOC-20261005-WA0055.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  DOSoeneyeNT
+-rw-rw----  1 10183 1023  3273985 Mar  6  2025 'DS11_Complete(1).pdf'
+-rwxrwx---  1 10183 1023  3273985 Mar  6  2025  DS11_Complete.pdf
+-rw-rw----  1 10183 1023  3560754 Jul 22 10:47  Daragon1.docx
+-rw-rw----  1 10183 1023     3680 Oct 25  2025  Dashboard.pdf
+-rw-rw----  1 10183 1023   199997 May 19  2026 'DataSheet_PHY_Dynamics_on_Surfaces_Formular(1).pdf'
+-rw-rw----  1 10183 1023   237166 May 19  2026  DataSheet_PHY_Dynamics_on_Surfaces_Formular.pdf
+-rw-rw----  1 10183 1023    98444 Aug  1  2025 'Deine Bewerbung f'$'\303\274''r das Parlamentarische Patenschafts-Programm (PPP) 2026_2027.pdf'
+-rw-rw----  1 10183 1023   164202 Sep 28  2024 'Diplom-Aufnahmeschreiben-Ketelhut-Kai-Olaf (1)(1).pdf'
+-rwxrwx---  1 10183 1023   164202 Sep 28  2024 'Diplom-Aufnahmeschreiben-Ketelhut-Kai-Olaf (1).pdf'
+-rwxrwx---  1 10183 1023   164202 Sep 27  2024  Diplom-Aufnahmeschreiben-Ketelhut-Kai-Olaf.pdf
+-rwxrwx---  1 10183 1023  1293651 Mar 14  2025 'Diplomurkunde (1).pdf'
+-rwxrwx---  1 10183 1023  1293651 May 28  2025 'Diplomurkunde (2).pdf'
+-rwxrwx---  1 10183 1023  1293651 Aug 27  2025 'Diplomurkunde (3).pdf'
+-rwxrwx---  1 10183 1023  1293651 Aug 27  2025 'Diplomurkunde (4).pdf'
+-rw-rw----  1 10183 1023  1293651 Sep 23  2024  Diplomurkunde.pdf
+-rw-rw----  1 10183 1023    15753 Sep 16 09:04  Diplomurkunde_Translation_Transcript.pdf
+-rw-rw----  1 10183 1023   459861 Feb 13  2026 'Diplomzeugnis - Kopie-konvertiert.pdf'
+-rw-rw----  1 10183 1023    13260 Aug 14 08:03  Dissertation_Title_Page.pdf
+-rw-rw----  1 10183 1023    21319 May 22  2026  Dissolution_Axiom_Theory_Kai_KETELHUT.pdf
+-rw-rw----  1 10183 1023    35501 May 22  2026  Dissolution_Axiom_Theory_Kai_KETELHUT_Revised.pdf
+-rwxrwx---  1 10183 1023    31268 Aug 21 08:13 'Dj3_vs_jd3_D5_Manifold (1).pdf'
+-rw-rw----  1 10183 1023    31268 May 13  2026  Dj3_vs_jd3_D5_Manifold.pdf
+-rw-rw----  1 10183 1023   158308 Jan 31  2026 'Document (1)(1).pdf'
+-rw-rw----  1 10183 1023   178031 Jan 31  2026 'Document (1).docx'
+-rw-rw----  1 10183 1023   158299 Jan 31  2026 'Document (1).pdf'
+-rw-rw----  1 10183 1023   121850 Mar  2  2026  Document.pdf
+-rw-rw----  1 10183 1023   102602 Jul 22 22:00  DocumentAliGmilitia.docx
+-rwxrwx---  1 10183 1023  1883206 Oct  8  2024  Documentation.pdf
+-rwxrwx---  1 10183 1023  1832566 Oct  8  2024 'Dokumentation (1).pdf'
+-rwxrwx---  1 10183 1023  3283123 Oct  8  2024 'Dokumentation (2).pdf'
+-rwxrwx---  1 10183 1023  2973487 Oct  8  2024 'Dokumentation (3).pdf'
+-rwxrwx---  1 10183 1023  7869783 Feb  4  2026 'Dokumentation-7440 Andeer - Schweiz.pdf'
+-rwxrwx---  1 10183 1023  9188791 Oct  6  2024  Dokumentation.pdf
+-rwxrwx---  1 10183 1023  1221013 Nov 27 16:56 'DownloadFILE (1).pdf'
+-rw-rw----  1 10183 1023  1221013 Nov 27 16:54  DownloadFILE.pdf
+drwxrws---  2 10183 1023     3452 Mar  7  2025  DuckDuckGo
+-rwxrwx---  1 10183 1023 24299012 Feb  6  2025 'ECCv9 (1).pdf'
+-rwxrwx---  1 10183 1023 24299012 Feb  6  2025  ECCv9.pdf
+-rwxrwx---  1 10183 1023  2169250 Nov  7  2024 'ELEA 2025 Webinars.pdf'
+-rwxrwx---  1 10183 1023  4035162 Feb 21  2025  ELEA-2025-Course-Pack.pdf
+-rwxrwx---  1 10183 1023  8867642 Feb 21  2025 'ELEA25 Webinar 2 Slides.pdf'
+-rwxrwx---  1 10183 1023 19219776 Dec 17  2024 'EMG-HCAMP B2C Brochure.pdf'
+-rwxrwx---  1 10183 1023   200147 Oct  9  2024  EP11767907NWB1.pdf
+-rw-rw----  1 10183 1023    24387 Jun 27 13:20  Elliptic_Erratum_22_7.pdf
+-rw-rw----  1 10183 1023    37095 May 22  2026  Erratum_Cubic_Matrix_Transition_v1.pdf
+-rwxrwx---  1 10183 1023    25395 May 16  2026 'Erratum_Full_Line_Triangle (1).pdf'
+-rw-rw----  1 10183 1023    25395 May 15  2026  Erratum_Full_Line_Triangle.pdf
+-rw-rw----  1 10183 1023    27442 May 15  2026  Erratum_MIC_Full_Line.pdf
+-rw-rw----  1 10183 1023    36712 May 22  2026  Erratum_Radius0_SizeT_Mapping.pdf
+-rw-rw----  1 10183 1023    37224 May 22  2026 'Erratum_Sixth_Cycle_Python_Notation(1).pdf'
+-rw-rw----  1 10183 1023    37224 May 22  2026  Erratum_Sixth_Cycle_Python_Notation.pdf
+-rw-rw----  1 10183 1023    36586 May 22  2026  Erratum_Sixth_Cycle_SizeT_i.pdf
+-rw-rw----  1 10183 1023    40272 May 22  2026  Erratum_Vol_2026_05_C_Integrated.pdf
+-rw-rw----  1 10183 1023    43486 May 22  2026  Erratum_Vol_2026_05_F_Codex_Final.pdf
+-rw-rw----  1 10183 1023    36659 May 22  2026  Erratum_k_pi_Interface_v1.pdf
+-rw-rw----  1 10183 1023    25074 May 13  2026  Executive_Summary_Bohr_Refinement.pdf
+-rw-rw----  1 10183 1023    20407 May 19  2026  Executive_Summary_Radius0.pdf
+-rw-rw----  1 10183 1023    13147 Aug 20 23:18  Explanatory_Lobbying_Documentation_LQC.pdf
+-rwxrwx---  1 10183 1023 16587342 Apr 14  2026 'Expos'$'\303\251''-W-02SP7K-Deutsch (Deutschland).pdf'
+-rwxrwx---  1 10183 1023   759626 Apr 25  2025 'Expos'$'\303\251''-W-02ZAG1-English (United Kingdom).pdf'
+-rwxrwx---  1 10183 1023  6939353 Feb 10  2026 'Expos'$'\303\251''-W-046LOQ-Deutsch.pdf'
+-rwxrwx---  1 10183 1023  1777373 Jan 21  2026 'Expos'$'\303\251''-W-047W51-English.pdf'
+drwxrws---  3 10183 1023     3452 Oct 17 18:11  Extracted_marketplace
+drwxrws---  3 10183 1023     3452 Oct 17 20:42  Extracted_productions
+-rwxrwx---  1 10183 1023 12569951 Oct 26 20:24  F-Droid.apk
+-rw-rw----  1 10183 1023    19077 Sep 18 09:42  F0KGW_Ticket_Queue_Audit_Manual.pdf
+-rw-rw----  1 10183 1023     9347 Sep 19 13:34  FAT77_Kernel_Architecture.pdf
+-rwxrwx---  1 10183 1023    27469 Mar 28  2025  FCC-2109140000-CERN_FCCMoUTemplate_V0200.pdf
+-rwxrwx---  1 10183 1023    50780 Mar 28  2025  FCC-2112150000-Feasibity_Institute-Addendum-template_V0700.docx
+-rwxrwx---  1 10183 1023    47977 Mar 28  2025  FCC-220811-JGU-template-Feasibility_RD_Agreement.docx
+-rw-rw----  1 10183 1023      285 Oct  9 19:44  FINAL_CHECKSUM_9_42PM.txt
+-rw-rw----  1 10183 1023      285 Oct  9 19:48  FINAL_CHECKSUM_AUTO.txt
+-rw-rw----  1 10183 1023      385 Oct  9 19:50  FINAL_CHECKSUM_FUZZ_2150.txt
+-rw-rw----  1 10183 1023    17355 May  4  2026  FMEA_Scrum_Manuscript.pdf
+-rw-rw----  1 10183 1023   136469 Nov  2 15:38 'FPCA_Kai_KETELHUT(1).pdf'
+-rw-rw----  1 10183 1023   139266 Nov  2 15:40 'FPCA_Kai_KETELHUT(2).pdf'
+-rw-rw----  1 10183 1023   136469 Nov  2 15:38  FPCA_Kai_KETELHUT.pdf
+-rwxrwx---  1 10183 1023   507749 Jan  8  2025  Fall-2025_RegistrarsCertificationForm.pdf
+-rwxrwx---  1 10183 1023   282750 Jul  2  2025  FalseFictitiousFilings.csv
+-rwxrwx---  1 10183 1023   110001 Mar  2  2026  Faqs_Arztregister__Kassenarztliche_Vereinigung_Berlin.pdf
+-rwxrwx---  1 10183 1023   102478 Mar  2  2026  Faqs_Stammdaten__Kassenarztliche_Vereinigung_Berlin.pdf
+-rwxrwx---  1 10183 1023    22056 Aug 28 19:27 'Fibonacci_Magnetism_Manifold (1).pdf'
+-rw-rw----  1 10183 1023    22056 Jul 10 11:24  Fibonacci_Magnetism_Manifold.pdf
+-rw-rw----  1 10183 1023    29915 May 11  2026  Fine_Structure_Operator_Physics.pdf
+-rw-rw----  1 10183 1023    11359 Jul 16 07:13  Forge26_Session_Submission_Overview.pdf
+-rw-rw----  1 10183 1023    19529 Jul 16 09:08  Forge26_Speech_Outline.pdf
+-rwxrwx---  1 10183 1023  2560053 Oct 26  2024  Formelsammlung.pdf
+-rwxrwx---  1 10183 1023 13414092 Oct  8  2024 'Fotos Schnabelsberg 5.pdf'
+-rw-rw----  1 10183 1023    23167 May 13  2026  Fujitsu_STARv3_radq_Letter.pdf
+drwxrws---  2 10183 1023     3452 Sep  5  2025  GARANT_dokumente_645536_6457479
+drwxrws---  2 10183 1023     3452 Mar  6  2025 'GMX Cloud'
+-rw-rw----  1 10183 1023      450 Oct 17 19:40  GNUoeneyeALPINEunix.img.gnd
+-rw-rw----  1 10183 1023   358506 Mar  3  2026 'Gemeinsames_Rundschreiben_IK_2020-06(1).pdf'
+-rwxrwx---  1 10183 1023   358506 Nov 21  2024  Gemeinsames_Rundschreiben_IK_2020-06.pdf
+-rw-rw----  1 10183 1023   110946 Aug 28 20:48 'Gmail - Re_'$'\302\240''Fwd_ edx Rhetoric free ed-op draft speech(1)(1).pdf'
+-rw-rw----  1 10183 1023   110946 Aug 28 20:46 'Gmail - Re_'$'\302\240''Fwd_ edx Rhetoric free ed-op draft speech(1).pdf'
+-rw-rw----  1 10183 1023   110946 Aug 28  2025 'Gmail - Re_'$'\302\240''Fwd_ edx Rhetoric free ed-op draft speech.pdf'
+-rw-rw----  1 10183 1023    65740 Sep 23 07:10 'Gmail - Registrierung f'$'\303\274''r Bibliotheken.pdf'
+-rw-rw----  1 10183 1023    83082 Oct 22 17:25 'Gmail - UEI VQE1VLLCX2N4 CAGE CNNN3 - Action Required with NSPA or SAM Data (1).pdf'
+-rw-rw----  1 10183 1023    83082 Oct 19 07:16 'Gmail - UEI VQE1VLLCX2N4 CAGE CNNN3 - Action Required with NSPA or SAM Data.pdf'
+-rw-rw----  1 10183 1023   110946 Nov 22  2025 'Gmail - edx Rhetoric free ed-op draft speech.pdf'
+-rwxrwx---  1 10183 1023   816534 Aug 27  2025 'Golden ratio and Graphene Quantumthermostatic (1).pdf'
+-rwxrwx---  1 10183 1023   816534 Aug 27  2025 'Golden ratio and Graphene Quantumthermostatic (2).pdf'
+-rwxrwx---  1 10183 1023   816534 Aug 27  2025 'Golden ratio and Graphene Quantumthermostatic (3).pdf'
+-rw-rw----  1 10183 1023   617330 May 28  2025 'Golden ratio and Graphene Quantumthermostatic.docx'
+-rw-rw----  1 10183 1023   816534 Aug 27  2025 'Golden ratio and Graphene Quantumthermostatic.pdf'
+-rwxrwx---  1 10183 1023   462606 Aug 22 14:27 'Golden-ratio-and-Graphene-Quantumthermostatic-_3_ (1).epub'
+-rwxrwx---  1 10183 1023   462606 Aug 22 14:16  Golden-ratio-and-Graphene-Quantumthermostatic-_3_.epub
+-rw-rw----  1 10183 1023   816534 Nov 22  2025 'Graphene Quantumthermostatic (1).pdf'
+-rwxrwx---  1 10183 1023    27885 Aug 25 07:17 'Graphene_Spin_Prediction_Epsilon(1) (1).pdf'
+-rw-rw----  1 10183 1023    27885 May 12  2026 'Graphene_Spin_Prediction_Epsilon(1).pdf'
+-rw-rw----  1 10183 1023    27885 May 12  2026  Graphene_Spin_Prediction_Epsilon.pdf
+-rwxrwx---  1 10183 1023   705219 Apr  3  2025  GrondwetUK.pdf
+-rwxrwx---  1 10183 1023   769396 Apr 15  2025  HILR-Catalogue_Fall_2024_Public_web-FINAL.pdf
+-rwxrwx---  1 10183 1023    83538 Dec 18  2024  HO2.pdf
+-rwxrwx---  1 10183 1023   136094 May 11  2025 'HOT_Les masters en h'$'\303\264''tellerie-restauration.pdf'
+-rwxrwx---  1 10183 1023   135183 May 11  2025 'HOT_Les '$'\303\251''coles sp'$'\303\251''cialis'$'\303\251''es en h'$'\303\264''tellerie-restauration.pdf'
+-rwxrwx---  1 10183 1023  1038284 Nov 10  2024 'HSG - Uni SG - Open Faculty Positions'
+-rwxrwx---  1 10183 1023 11561566 Aug  4  2025 'HelloAgile Scrum Poster (1).pdf'
+-rwxrwx---  1 10183 1023 11561566 Aug  4  2025 'HelloAgile Scrum Poster.pdf'
+-rwxrwx---  1 10183 1023 13655399 Aug  4  2025  HelloAgile_Scrum_Poster_Print.pdf
+-rw-rw----  1 10183 1023    21184 Sep 21 09:33  IANA_Media_Type_Form_Input_Draft.pdf
+-rw-rw----  1 10183 1023    18907 Sep 21 09:33  IANA_Media_Type_Form_Input_Draft_Part2.pdf
+-rw-rw----  1 10183 1023    16541 Sep 21 09:32  IANA_Media_Type_Form_Input_Draft_Part3.pdf
+-rw-rw----  1 10183 1023    21453 Sep 21 09:32  IANA_Media_Type_Form_Input_Draft_Part4.pdf
+-rw-rw----  1 10183 1023    20819 Sep 15 15:46  IBM_A500_PunchCard_Spec.pdf
+-rw-rw----  1 10183 1023   396009 Feb 26  2026 'ICTGC-IP Statement & Affidavit of Eligibility-1213(1).pdf'
+-rw-rw----  1 10183 1023   395927 Feb 26  2026 'ICTGC-IP Statement & Affidavit of Eligibility-1213.pdf'
+-rw-rw----  1 10183 1023   121855 Mar  2  2026  IK200608776.pdf
+-rwxrwx---  1 10183 1023  1839963 Dec 12  2024  IMD_Board_Diplomas_Brochure.pdf
+-rwxrwx---  1 10183 1023    25122 Sep  3  2025 'INV-DF-DEU-2106733-61838-1 (1).pdf'
+-rwxrwx---  1 10183 1023    25122 Sep  3  2025  INV-DF-DEU-2106733-61838-1.pdf
+-rwxrwx---  1 10183 1023    24348 Oct 24  2025 'INV-PREVIEW-ACC-DF-8811004-39931-95 (1).pdf'
+-rwxrwx---  1 10183 1023    24330 Dec  3  2025 'INV-PREVIEW-ACC-DF-8811004-39931-95 (2).pdf'
+-rwxrwx---  1 10183 1023    24348 Oct 24  2025  INV-PREVIEW-ACC-DF-8811004-39931-95.pdf
+-rw-rw----  1 10183 1023   120879 Sep 14 14:24 'ISSN Applicant Submitted Data - ISSN App.pdf'
+-rwxrwx---  1 10183 1023   124462 Dec  1  2025 'ISSN Shipping Label - ISSN App (1).pdf'
+-rw-rw----  1 10183 1023   124462 Dec  1  2025 'ISSN Shipping Label - ISSN App.pdf'
+-rw-rw----  1 10183 1023    18177 Sep 17 13:34 'Industrial_Control_Systems_DDC_35Digit_Regenerated(1).pdf'
+-rw-rw----  1 10183 1023    18177 Sep  5 19:30  Industrial_Control_Systems_DDC_35Digit_Regenerated.pdf
+-rw-rw----  1 10183 1023    21870 Sep 18 09:04  Inertia_Binary_Bypass_Spec.pdf
+-rw-rw----  1 10183 1023    23611 Aug 30 20:49  Inertia_Distance_Specification.pdf
+-rw-rw----  1 10183 1023   141713 Jul  5 13:17  Infopflichten_Bewerbungen_dt_engl.pdf
+-rw-rw----  1 10183 1023 12508650 Dec  9  2025  InstGuide.pdf
+-rwxrwx---  1 10183 1023   539422 Feb 10  2025  InstagramFrame2.jpg
+-rw-rw----  1 10183 1023    26705 Jun 24  2025 'Invoice 1093 (Updated).pdf'
+-rw-rw----  1 10183 1023    17497 Jul 18 12:41  Iota_Inclusion_Operator_Formalization.pdf
+-rwxrwx---  1 10183 1023     2830 Oct  8 10:29 'JC Theta Function Assumptions and Sigma Framework.tex'
+-rwxrwx---  1 10183 1023   186629 May 26  2025 'Justificatif_CFP-20250425-RFK8_155901696 (1).pdf'
+-rwxrwx---  1 10183 1023   186629 May 26  2025  Justificatif_CFP-20250425-RFK8_155901696.pdf
+-rwxrwx---  1 10183 1023     1687 Oct 22 18:06 'KDP Hardcover Layout.md'
+-rwxrwx---  1 10183 1023   166703 Apr 16  2026  KETELHUT_Kai_Last_Will_and_Testament.pdf
+-rwxrwx---  1 10183 1023    12813 Dec 30  2025 'KK-143_-_Invoice_SI532209_20251207-X189192 (1).pdf'
+-rwxrwx---  1 10183 1023    12813 Dec 30  2025 'KK-143_-_Invoice_SI532209_20251207-X189192 (2).pdf'
+-rwxrwx---  1 10183 1023    12813 Dec 30  2025  KK-143_-_Invoice_SI532209_20251207-X189192.pdf
+-rw-rw----  1 10183 1023        0 Oct  9 20:28  Kai
+-rw-rw----  1 10183 1023    34831 Oct 12 11:29 "Kai KETELHUT's devices (1).pdf"
+-rw-rw----  1 10183 1023    34828 Oct 12 11:35 "Kai KETELHUT's devices (2).pdf"
+-rw-rw----  1 10183 1023    34821 Oct 12 11:05 "Kai KETELHUT's devices.pdf"
+-rw-rw----  1 10183 1023     6970 Dec 16  2024 'Kai Ketelhut.docx'
+-rw-rw----  1 10183 1023    70382 May  6  2026 'Kai Ketelhut_Offer Letter_jhu-aihc-intl.pdf'
+-rw-rw----  1 10183 1023    36599 Oct 19  2025 'Kai-Ketelhut Lebenslauf.pdf'
+drwxrws---  2 10183 1023     3452 Nov 20 14:44  KdpSuite-msix
+drwxrws---  2 10183 1023     3452 Nov 21 20:08 'KdpSuite-msix (1)'
+-rwxrwx---  1 10183 1023    18662 Nov 21 20:08 'KdpSuite-msix (1).zip'
+drwxrws---  2 10183 1023     3452 Nov 22 07:22 'KdpSuite-msix (2)'
+-rwxrwx---  1 10183 1023    18685 Nov 22 07:22 'KdpSuite-msix (2).zip'
+drwxrws---  2 10183 1023     3452 Nov 22 17:16 'KdpSuite-msix (3)'
+-rwxrwx---  1 10183 1023    18664 Nov 22 17:16 'KdpSuite-msix (3).zip'
+drwxrws---  2 10183 1023     3452 Nov 22 17:23 'KdpSuite-msix (4)'
+-rwxrwx---  1 10183 1023    18705 Nov 22 17:23 'KdpSuite-msix (4).zip'
+-rwxrwx---  1 10183 1023    18658 Nov 20 14:40  KdpSuite-msix.zip
+-rw-rw----  1 10183 1023    19743 May  4  2026  Kemet_Triad_Equilibrium_Final.pdf
+-rw-rw----  1 10183 1023    17314 May  4  2026 'Kemet_Triad_Gap_Analysis_Draft(1).pdf'
+-rw-rw----  1 10183 1023    17314 May  4  2026  Kemet_Triad_Gap_Analysis_Draft.pdf
+-rw-rw----  1 10183 1023   141368 Oct 17  2024 'Ketelhut Absage.pdf'
+-rw-rw----  1 10183 1023   228607 Mar  7  2026  Key_features_of_Fujitsu_QARP.pdf
+drwxrws---  2 10183 1023     3452 Nov  5 10:40  Klaisur
+-rwxrwx---  1 10183 1023    20376 May 28  2025  KlausurMaschinenenelementeOrGFT.docx
+-rwxrwx---  1 10183 1023   111302 Mar  6  2026  Kontaktcenter_3od2l5xqd1k.pdf
+-rwxrwx---  1 10183 1023   111302 Mar  6  2026  Kontaktcenter_iy2p4sx4rue.pdf
+-rwxrwx---  1 10183 1023   111302 Mar  6  2026  Kontaktcenter_mxw0errmg2h.pdf
+-rwxrwx---  1 10183 1023   111302 Mar  6  2026  Kontaktcenter_sde5q1kbgej.pdf
+-rw-rw----  1 10183 1023    20069 May  4  2026  Kwanzaa_Bot_Operational_Manuscript.pdf
+-rw-rw----  1 10183 1023   258017 Mar 23  2026 'LN2026-24981 - Antrag_20260323125512(1).pdf'
+-rwxrwx---  1 10183 1023   258017 Mar 23  2026 'LN2026-24981 - Antrag_20260323125512.pdf'
+-rwxrwx---  1 10183 1023   139192 Mar 23  2026 'LN2026_24981-F-1 (1).pdf'
+-rwxrwx---  1 10183 1023   139192 Mar 23  2026  LN2026_24981-F-1.pdf
+-rw-rw----  1 10183 1023    25990 Sep 15 15:15  Laplacian_Postulate_D5.pdf
+-rwxrwx---  1 10183 1023  2289076 Dec 15  2024  Laureate-Overview-Presentation-October-2024-Final.pdf
+-rwxrwx---  1 10183 1023 13904857 Feb 10  2025  Livro-FBM_2021_Livebook.pdf
+-rwxrwx---  1 10183 1023   155334 Aug 27  2025 'LoWA - Ketelhut.pdf'
+-rw-rw----  1 10183 1023    19641 Nov 22 15:54  MAIN-1.MSIX
+-rwxrwx---  1 10183 1023   120307 Nov  7 12:41 'MAIN.FNT Proposal Presentation.pptx'
+-rwxrwx---  1 10183 1023      382 Nov  5 14:29  MAIN.LIB
+-rw-rw----  1 10183 1023    19641 Nov 22 15:51  MAIN.msix
+-rwxrwx---  1 10183 1023   439568 Dec  7  2024  MCC.pdf
+-rwxrwx---  1 10183 1023    10278 Mar 26  2026 'ME 102B Concept'
+-rwxrwx---  1 10183 1023    81167 Oct 19  2024  ME-102B.pdf
+-rw-rw----  1 10183 1023    15853 Jun 27 13:41  MIDI_Biological_Interface.pdf
+drwxrws---  3 10183 1023     3452 Jan 16  2026  ML_Self_Assessments
+drwxrws---  3 10183 1023     3452 Jan 16  2026 'ML_Self_Assessments (1)'
+drwxrws---  3 10183 1023     3452 Jan 16  2026 'ML_Self_Assessments (1) (1)'
+-rwxrwx---  1 10183 1023   275007 Mar 11  2025  MOD.149_domanda_di_ammissione-borse-di-studio.pdf
+-rwxrwx---  1 10183 1023   361854 Oct 22 18:21 'MOSFETQ 24-Page English Monograph.pdf'
+-rwxrwx---  1 10183 1023   116352 Oct 29 20:28 'MOSFETQ 24-Page Public Domain Edition (1) (1).pdf'
+-rw-rw----  1 10183 1023   116352 Oct 25 05:15 'MOSFETQ 24-Page Public Domain Edition (1).pdf'
+-rw-rw----  1 10183 1023   116352 Oct 24 11:36 'MOSFETQ 24-Page Public Domain Edition.pdf'
+-rwxrwx---  1 10183 1023   313864 Oct 22 18:17 'MOSFETQ Complete Consolidated Monograph.pdf'
+-rw-rw----  1 10183 1023  1302923 Nov  6 12:28 'MOSFETQ '$'\342\200\223'' Whitepaper + Floppy Max + QEMU Clone + emu_dos.py.pdf'
+-rw-rw----  1 10183 1023   165574 Nov  6 18:19 'MOSFETQ-Gesamt-2026-0812-CNNN3-BK01(1).pdf'
+-rwxrwx---  1 10183 1023   165574 Nov  6 18:16  MOSFETQ-Gesamt-2026-0812-CNNN3-BK01.pdf
+-rw-rw----  1 10183 1023  1445404 Nov  6 18:38 'MOSFETQ-Gesamt-V2-2026-0812-CNNN3-BK01 (1).pdf'
+-rwxrwx---  1 10183 1023  1480778 Nov  6 18:37  MOSFETQ-Gesamt-V2-2026-0812-CNNN3-BK01.pdf
+-rw-rw----  1 10183 1023  1476628 Nov  6 18:51 'MOSFETQ-Gesamt-V2.1-2026-0812-CNNN3-BK01(1).pdf'
+-rwxrwx---  1 10183 1023  1476628 Nov  6 18:50  MOSFETQ-Gesamt-V2.1-2026-0812-CNNN3-BK01.pdf
+-rw-rw----  1 10183 1023   456733 Nov  6 19:35  MOSFETQ-Gesamt-V2.2-2026-0812-CNNN3-BK01.pdf
+-rw-rw----  1 10183 1023   457389 Nov  6 19:34  MOSFETQ-Gesamt-V2.2-OENEYE-2026-0812-CNNN3-BK01.pdf
+-rw-rw----  1 10183 1023    41832 Sep 17 11:48  MOSFETQ_Bilingual_DualTheme_Monograph.pdf
+-rw-rw----  1 10183 1023    30173 Sep 17 11:22  MOSFETQ_Catalog_and_Manual_v4.pdf
+-rw-rw----  1 10183 1023    22188 Sep 14 18:21  MOSFETQ_Complete_Advertisement.pdf
+-rw-rw----  1 10183 1023    61740 Sep 13 13:36  MOSFETQ_Complete_Final_Package.pdf
+-rw-rw----  1 10183 1023    80889 Sep 13 13:39  MOSFETQ_Complete_Master_Package.pdf
+-rw-rw----  1 10183 1023    34787 Sep 17 11:40  MOSFETQ_Comprehensive_Master_Monograph.pdf
+-rw-rw----  1 10183 1023     3813 Sep 14 10:17  MOSFETQ_Conceptual_DOS_Guide.pdf
+drwxrws---  8 10183 1023     3452 Oct 17 16:59  MOSFETQ_DOS
+-rw-rw----  1 10183 1023    24025 Sep 21 08:54  MOSFETQ_DOS_Registration_Documentation.pdf
+-rw-rw----  1 10183 1023    17866 Sep 13 13:34  MOSFETQ_English_Merchandise.pdf
+-rw-rw----  1 10183 1023    45739 Sep 14 12:51  MOSFETQ_First_Steps_Manual-1.pdf
+-rw-rw----  1 10183 1023    21905 Sep 13 13:28  MOSFETQ_Leseprobe_Vollstaendig.pdf
+-rwxrwx---  1 10183 1023     2382 Oct 13 08:50 'MOSFETQ_Master_Manuscript (1).pdf'
+-rw-rw----  1 10183 1023   153671 Oct 17 12:28 'MOSFETQ_Master_Manuscript(1).pdf'
+-rwxrwx---  1 10183 1023   152050 Oct 17 16:30  MOSFETQ_Master_Manuscript.pdf
+-rw-rw----  1 10183 1023    96423 Sep 13 13:43  MOSFETQ_Masterarbeit_Complete_Dossier.pdf
+-rw-rw----  1 10183 1023    30406 Sep 17 11:16  MOSFETQ_Merchandise_Catalog.pdf
+-rw-rw----  1 10183 1023    22862 Sep 13 13:25  MOSFETQ_Merchandise_Data.pdf
+-rw-rw----  1 10183 1023  1836465 Sep 17 11:35  MOSFETQ_Merchandise_Logic_Combined_v1.pdf
+-rw-rw----  1 10183 1023    40220 Sep 24 17:00 'MOSFETQ_Merchandise_Materials-1(1).pdf'
+-rw-rw----  1 10183 1023    40220 Sep 24 16:54  MOSFETQ_Merchandise_Materials-1.pdf
+-rw-rw----  1 10183 1023    36426 Sep 24 17:02  MOSFETQ_Merchandise_Materials.pdf
+-rw-rw----  1 10183 1023    15996 Sep 13 13:31  MOSFETQ_Textanalyse_Uebersicht.pdf
+-rw-rw----  1 10183 1023  1490176 Sep 17 11:06  MOSFETQ_manual.pdf
+-rw-rw----  1 10183 1023    29785 Sep 17 11:11  MOSFETQ_manual_compiled.pdf
+-rw-rw----  1 10183 1023    32441 Sep 17 11:37  MOSFETQ_oeneyeOS_Technical_Monograph.pdf
+-rwxrwx---  1 10183 1023     1482 Nov  6 12:07  MOSFETQismsOENEYE-ISMS-audit-1793966820587.txt
+-rwxrwx---  1 10183 1023     1993 Nov  6 12:22  MOSFETQismsOENEYE-ISMS-audit-1793967776221.txt
+-rwxrwx---  1 10183 1023  1511937 Nov  7  2024 'MSc Logic.pdf'
+-rwxrwx---  1 10183 1023  1878593 Jul 27 12:44 'Mada Innovation Award'
+-rw-rw----  1 10183 1023    21593 Aug 30 20:21 'Mahalanobis Distance Coupled with Structural Inertia.pdf'
+-rw-rw----  1 10183 1023    26648 May 21  2026  Manifold_Annihilation_Axiom_Synthesis.pdf
+-rw-rw----  1 10183 1023    24207 May  4  2026  Manuscript_AVOR_Work_Preparation.pdf
+-rw-rw----  1 10183 1023    17309 May  4  2026  Manuscript_BOM_Framework_5S.pdf
+-rw-rw----  1 10183 1023    22631 May  4  2026  Manuscript_Genocide_DIY_Framework.pdf
+-rwxrwx---  1 10183 1023  1450225 Dec  4  2024  Mareterra-Brochure-Caroline-Olds.pdf
+-rw-rw----  1 10183 1023  1488357 Oct  4 13:57  Master_Combined_Documents.pdf
+-rwxrwx---  1 10183 1023  1782007 Jan 27  2025 'Meldebogen (1).pdf'
+-rwxrwx---  1 10183 1023  1782177 Nov 27  2024  Meldebogen.pdf
+-rw-rw----  1 10183 1023    19532 May 13  2026  Minus_G_Vortex_Carbon_Production.pdf
+-rw-rw----  1 10183 1023    53400 May 13  2026  Minus_G_Vortex_Research_Synthesis.pdf
+-rwxrwx---  1 10183 1023   690493 Jul 14  2025  Mitteilung_zum_Stand_des_Berufungsverfahrens_Dr.Kai-Ketelhut.pdf
+-rw-rw----  1 10183 1023    97028 May 13  2025  Mod_Ammissione_ENG.pdf
+-rw-rw----  1 10183 1023    19951 Sep 13 10:15  Mosfetq_Book_Advertisement.pdf
+-rw-rw----  1 10183 1023    19311 Sep 13 10:18  Mosfetq_Book_Advertisement_EN.pdf
+-rwxrwx---  1 10183 1023    49850 Nov  4  2024  Motivationsschreiben.pdf
+-rwxrwx---  1 10183 1023  5754434 Feb 25  2025 'Mount Pleasant House Sales Details 20.01.2025.pdf'
+-rw-rw----  1 10183 1023    27376 Aug 30 20:16 'Multivariable Matrix State Transitions and Offset Probability Distributions.pdf'
+-rwxrwx---  1 10183 1023  1172795 Aug 14 04:31 'NCAGE Details'
+-rwxrwx---  1 10183 1023  1172795 Aug 14 04:31 'NCAGE Details (1)'
+-rwxrwx---  1 10183 1023  1172795 Aug 14 04:31 'NCAGE Details (2)'
+-rwxrwx---  1 10183 1023   621055 Aug 27  2025 'NDA+TERMS (1).pdf'
+-rw-rw----  1 10183 1023   638417 Aug 27  2025 'NDA+TERMS(1).pdf'
+-rw-rw----  1 10183 1023   638314 Aug 27  2025  NDA+TERMS.pdf
+-rwxrwx---  1 10183 1023    56394 Oct 24  2025  NICEFramework_proposedWRApr2023.xlsx
+-rw-rw----  1 10183 1023    19403 Aug  8 11:00  NPU_Accelerated_Presentation_Engine_Draft.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  NTOeneye
+-rwxrwx---  1 10183 1023  9242462 Jan  3  2025  NVM01_0718N01.epub
+drwxrws---  2 10183 1023     3452 Jun  8  2024 'Nearby Share'
+-rwxrwx---  1 10183 1023    74249 Dec  6  2025 'NewAccountOpening-367409 (1).pdf'
+-rwxrwx---  1 10183 1023    74249 Dec  6  2025  NewAccountOpening-367409.pdf
+-rwxrwx---  1 10183 1023   112688 Jan  7  2025  None
+-rwxrwx---  1 10183 1023   579013 Sep 28 20:13  Notenspiegel.doc
+-rw-rw----  1 10183 1023   577507 Oct 19  2025 'Notenspiegel.doc(1).pdf'
+-rwxrwx---  1 10183 1023   577507 Oct 19  2025  Notenspiegel.doc.pdf
+-rwxrwx---  1 10183 1023   254011 Aug 22 14:07  Notenspiegel.epub
+-rw-rw----  1 10183 1023   462761 Mar  6  2025  Notenspiegel.pdf
+-rwxrwx---  1 10183 1023      537 Sep 13  2025  OE1103652379928.md
+-rwxrwx---  1 10183 1023      413 Sep 14  2025  OE1103656162640.md
+-rwxrwx---  1 10183 1023      394 Sep 14  2025  OE1103656193977.md
+-rwxrwx---  1 10183 1023      486 Sep 14  2025  OE1103656268743.md
+-rwxrwx---  1 10183 1023      371 Sep 14  2025  OE110365635782.md
+-rwxrwx---  1 10183 1023      438 Sep 14  2025  OE1103656644994.md
+-rwxrwx---  1 10183 1023      327 Sep 14  2025  OE1103656671523.md
+-rwxrwx---  1 10183 1023      286 Sep  3  2025  OE110372173567.md
+-rwxrwx---  1 10183 1023      396 Oct 30 16:42  OE11044120974094.md
+-rw-rw----  1 10183 1023   847823 Sep 16 15:33  OENEYE_Comprehensive_Concept_Specification.pdf
+-rw-rw----  1 10183 1023   116484 Sep 26 14:16 'OENEYE_EULA (1)-1.pdf'
+-rw-rw----  1 10183 1023   116484 Sep 26 13:31 'OENEYE_EULA (1).pdf'
+-rw-rw----  1 10183 1023   105998 Sep 26 14:22 'OENEYE_EULA (2).pdf'
+-rw-rw----  1 10183 1023     5122 Sep 26 13:31  OENEYE_EULA-1.md
+-rw-rw----  1 10183 1023     3987 Sep 26 14:22  OENEYE_EULA-2.md
+-rw-rw----  1 10183 1023     4638 Sep 26 13:07  OENEYE_EULA.md
+-rw-rw----  1 10183 1023   102923 Sep 26 13:07  OENEYE_EULA.pdf
+-rw-rw----  1 10183 1023    37073 Sep 16 15:28  OENEYE_Keyboard_DLL_Specification.pdf
+-rw-rw----  1 10183 1023    18905 Sep 16 15:20 'OENEYE_Text_Brand_Tokens(1).pdf'
+-rwxrwx---  1 10183 1023    18905 Sep 16 15:20  OENEYE_Text_Brand_Tokens.pdf
+-rw-rw----  1 10183 1023     4082 Sep 16 15:24  OENEYE_Text_Brand_Tokens_Updated.pdf
+-rw-rw----  1 10183 1023    29640 Sep 21 08:59  OENEYEbluh_Hosted_AGI_Specification.pdf
+-rw-rw----  1 10183 1023    26928 Oct  8 20:13  OMQ-1.ttf
+-rw-rw----  1 10183 1023     1840 Oct  9 20:25  OMQ.FNT
+-rw-rw----  1 10183 1023    26716 Oct  9 20:20  OMQ.ttf
+-rw-rw----  1 10183 1023     3888 Oct  8 20:13  OMQ_test.pdf
+-rwxrwx---  1 10183 1023    56312 Oct 24 16:00  OMQpreview.ximg
+-rwxrwx---  1 10183 1023  1974694 Sep 30 17:22 'OQM_file.bin at main '$'\302\267'' clevjhon_OQM'
+-rw-rw----  1 10183 1023    23194 May 15  2026  Oak_Wood_Material_Postulate.pdf
+-rw-rw----  1 10183 1023    21947 Jul 29 14:41  Obsidian_Brain_Mainframe_Declaration.pdf
+-rw-rw----  1 10183 1023     4699 Sep 27 10:11  OeneyeClock.m
+-rw-rw----  1 10183 1023    36901 Aug 24 18:31  OeneyeOS_Mishua_Format.pdf
+-rw-rw----  1 10183 1023    22850 May 13  2026  Operator_Grammar_Addendum_May_2026.pdf
+-rw-rw----  1 10183 1023    26702 May 13  2026  Origin_Note_Epsilon_Identity.pdf
+-rwxrwx---  1 10183 1023 99097772 Apr  4  2025 'Original-Microsoft-Source-Code (1).pdf'
+-rwxrwx---  1 10183 1023 99097772 Apr  4  2025  Original-Microsoft-Source-Code.pdf
+-rw-rw----  1 10183 1023    20688 Aug 25 18:41  Ostpreussen_Russe_Gakushujo_Infinite_Loop_Monograph.pdf
+-rw-rw----  1 10183 1023    24129 Aug 25 18:32  Ostpreussen_Russe_Gakushujo_Supplementary_Statutes.pdf
+-rw-rw----  1 10183 1023    24079 Aug 25 00:10  Ostpreussen_Russe_Gakushujo_Tenure_Monograph.pdf
+-rwxrwx---  1 10183 1023   103065 Sep  4 10:12 'PGCertQts-1 (1).pdf'
+-rw-rw----  1 10183 1023   103065 May 17  2026 'PGCertQts-1(1).pdf'
+-rw-rw----  1 10183 1023   103065 May 17  2026  PGCertQts-1.pdf
+-rwxrwx---  1 10183 1023   122219 Jan  7  2025  PO_Diplom_BWL.pdf
+-rw-rw----  1 10183 1023       80 Oct  9 20:12  PUSH_HASH.txt
+-rw-rw----  1 10183 1023    15936 May 22  2026  P_vs_NP_Overview.pdf
+-rw-rw----  1 10183 1023     1876 Aug 11 18:08  Pascal_Implementation_Context.pdf
+-rwxrwx---  1 10183 1023    17363 Sep 23 11:47 'Pasted Text-82bddb85-6c5c-48af-aced-20f1b8cfcbf8.txt'
+-rwxrwx---  1 10183 1023     2236 Sep 28 11:02 'Pasted Text-8af12568-11cb-41be-bc19-42709d20937d.txt'
+-rwxrwx---  1 10183 1023   120425 Nov  3  2024 'PhD in Archaeology.pdf'
+-rwxrwx---  1 10183 1023   119123 Oct 30  2024  Postdoc-ad-Simons.pdf
+-rwxrwx---  1 10183 1023  1151132 Jul 10  2025 'Preisverzeichnis und Bedingungen PAYBACK Visa Kreditkarte.pdf'
+-rw-rw----  1 10183 1023    15039 Aug 14 08:08  Premise_Limitations_Imaginary_Unit.pdf
+-rwxrwx---  1 10183 1023   208601 Aug 27 18:45 'Preview-WS01746226-W911NF21S0009 (1).pdf'
+-rwxrwx---  1 10183 1023   149143 Aug 20 22:55  Preview-WS01746226-W911NF21S0009.pdf
+-rw-rw----  1 10183 1023    35829 Sep  2 07:34  Professional_Context_Enhanced_Customers.pdf
+-rw-rw----  1 10183 1023    16148 Sep  2 07:36 'Professional_Context_Ketelhut(1).pdf'
+-rw-rw----  1 10183 1023    19477 May  7  2026  Professional_Context_Ketelhut.pdf
+-rwxrwx---  1 10183 1023    57994 Feb 26  2025  Profile.pdf
+-rw-rw----  1 10183 1023    15821 Aug 20 19:14  Project_Abstract_LQC.pdf
+-rw-rw----  1 10183 1023    16650 Aug 20 23:16  Project_Narrative_LQC.pdf
+-rw-rw----  1 10183 1023     3924 Sep 14 12:29  Protected_Mode_Kernel_Manual.pdf
+-rwxrwx---  1 10183 1023      135 Nov  8  2025 'PyPI-Recovery-Codes-gand-2025-11-08T10_27_43.607130 (1).txt'
+-rwxrwx---  1 10183 1023      135 Nov  8  2025  PyPI-Recovery-Codes-gand-2025-11-08T10_27_43.607130.txt
+-rwxrwx---  1 10183 1023      135 Nov  8  2025  PyPI-Recovery-Codes-gand-2025-11-08T10_28_10.262401.txt
+-rw-rw----  1 10183 1023    31107 Aug 24 18:31  Python_in_my_OS.pdf
+-rw-rw----  1 10183 1023    27728 May 22  2026  Quad_Field_Axiom_Kai_KETELHUT.pdf
+-rw-rw----  1 10183 1023    15270 May  4  2026  Quanzabot_Operational_Logic_v1.pdf
+-rw-rw----  1 10183 1023   222209 Jun 16  2025  Quotation_Ketelhut__Publication_Support_PaperPublicationUK.pdf
+-rw-rw----  1 10183 1023     2440 Sep 24 22:22  README-1.txt
+-rw-rw----  1 10183 1023     3055 Sep 24 22:23  README-2.txt
+-rw-rw----  1 10183 1023      748 Oct 17 23:34  README.md
+-rw-rw----  1 10183 1023    88925 Sep 29 04:04  README.pdf
+-rw-rw----  1 10183 1023     4048 Sep 21 06:43  README.txt
+-rwxrwx---  1 10183 1023   475140 Nov  5  2024 'REG Sign.pdf'
+-rw-rw----  1 10183 1023   938237 Sep  2 17:43  RFQ-WEWALK-2026-001.pdf
+-rw-rw----  1 10183 1023  3006463 Jan 31  2026 'ROHM Webinar Back to Basics_ Resistor Design Essentials(1).pdf'
+-rwxrwx---  1 10183 1023  3006463 Jan 31  2026 'ROHM Webinar Back to Basics_ Resistor Design Essentials.pdf'
+-rwxrwx---  1 10183 1023  5527304 Jan 31  2026 'ROHM Webinar Introduction to DC-DC Converters.pdf'
+-rwxrwx---  1 10183 1023  1223739 Jan 31  2026 'ROHM Webinar Practical Introduction to EEPROM.pdf'
+-rw-rw----  1 10183 1023    23092 Jul 21 19:27  Radiation_Postulate_Mechanical_Consequence.pdf
+-rw-rw----  1 10183 1023    27599 May 13  2026  Radius-0_May2026_Submission_Certified_Final.pdf
+-rw-rw----  1 10183 1023    26721 May 13  2026  Radius-0_May2026_Submission_Final.pdf
+-rw-rw----  1 10183 1023    27008 May 13  2026  Radius0_Epsilon_Postulate_Combo.pdf
+-rwxrwx---  1 10183 1023    29221 May 13  2026 'Radius0_FTP_Presentation_Deck (1).pdf'
+-rw-rw----  1 10183 1023    29221 May 13  2026  Radius0_FTP_Presentation_Deck.pdf
+-rw-rw----  1 10183 1023    33938 May 13  2026  Radius0_Final_Closure_Summary.pdf
+-rw-rw----  1 10183 1023    27480 May 13  2026  Radius0_Final_Fulfillment_Summary.pdf
+-rw-rw----  1 10183 1023    14981 May 19  2026  Radius0_Fulcrum_Coupling.pdf
+-rw-rw----  1 10183 1023    32523 May 13  2026  Radius0_Fulfillment_Annex_IV.pdf
+-rw-rw----  1 10183 1023    21518 May 13  2026  Radius0_Labyrinth_Manifest.pdf
+-rw-rw----  1 10183 1023    22228 May 13  2026  Radius0_Quaternion_Synopsis.pdf
+-rw-rw----  1 10183 1023    31710 May 13  2026  Radius0_StandardModel_Fulfillment.pdf
+-rw-rw----  1 10183 1023    21707 May 15  2026  Radius0_Structural_Blueprint.pdf
+-rw-rw----  1 10183 1023    16377 May 22  2026  Radius_0_Final_Archive_Statement.pdf
+-rw-rw----  1 10183 1023    25666 May 19  2026  Radius_0_Invariance_Postulate-1.pdf
+-rw-rw----  1 10183 1023    28423 May 19  2026  Radius_0_Invariance_Postulate.pdf
+-rw-rw----  1 10183 1023    26498 May 19  2026  Radius_0_Variance_Theory.pdf
+-rw-rw----  1 10183 1023    18041 May 22  2026  Radius_0_a_Void_Anti_Erratum.pdf
+-rw-rw----  1 10183 1023    21321 May 22  2026  Radius_0_a_Void_Anti_Erratum_lim0.pdf
+-rw-rw----  1 10183 1023    25618 May 22  2026  Radius_0_b_Firewall_Specification.pdf
+-rw-rw----  1 10183 1023    17672 May 22  2026  Radius_0_d_Solid_State_Erratum.pdf
+-rw-rw----  1 10183 1023    18218 May 22  2026  Radius_0_e_HiFi_Manifestation.pdf
+-rw-rw----  1 10183 1023    21690 May 22  2026  Radius_0_g_Conjunction_Specification.pdf
+-rw-rw----  1 10183 1023    19554 May 22  2026  Radius_0_h_Energy_Consumption_Vector_Erratum.pdf
+-rw-rw----  1 10183 1023    17277 May 22  2026  Radius_0_i_Elasticity_Modulus_Erratum.pdf
+-rw-rw----  1 10183 1023    18847 May 22  2026  Radius_0_l_Theory_of_Invariance.pdf
+-rw-rw----  1 10183 1023    18906 May 22  2026  Radius_0_m_Variance_o_Offset_Errata.pdf
+-rw-rw----  1 10183 1023    18893 May 22  2026  Radius_0_p_Manifold_Mapping.pdf
+-rw-rw----  1 10183 1023    18693 May 22  2026  Radius_0_z_Zero_Point_Equilibrium.pdf
+-rw-rw----  1 10183 1023    65356 Jul 29 18:35 'Rechnung 71795531(1).pdf'
+-rwxrwx---  1 10183 1023    65356 Jul 29 18:35 'Rechnung 71795531.pdf'
+-rw-rw----  1 10183 1023    12655 Aug 21 12:02  Rechnung_36883.pdf
+-rw-rw----  1 10183 1023    48207 Dec  9  2025 'Research Plan(1).pdf'
+-rw-rw----  1 10183 1023    48207 Sep  9 15:12 'Research Plan(2).pdf'
+-rwxrwx---  1 10183 1023    48207 Nov  4  2024 'Research Plan.pdf'
+-rw-rw----  1 10183 1023    26598 May  4  2026  Research_Manuscript_Framework.pdf
+-rw-rw----  1 10183 1023    22612 May 13  2026  Response_to_Technical_Critique.pdf
+-rwxrwx---  1 10183 1023  1497921 Nov 20 21:46  SAM.gov
+-rw-rw----  1 10183 1023      104 Oct  9 20:12  SAM_COMMENT.txt
+-rw-rw----  1 10183 1023      633 Oct  9 20:15  SAM_FINAL_COMMENT.txt
+-rwxrwx---  1 10183 1023  1024752 Dec 13  2024 'SMU YPHSL JD Brochure - Jan 2022.pdf'
+-rw-rw----  1 10183 1023    24547 May 19  2026  STARv3_Stabilizer_Protocol.pdf
+-rw-rw----  1 10183 1023    18216 Sep  2 21:21  Sanu_Moto_Declaracion_Economica_ES.pdf
+-rw-rw----  1 10183 1023   523286 Aug 30 05:04  Sanu_Moto_Economy_Letter.pdf
+-rw-rw----  1 10183 1023   122411 Feb 16  2026  Schnitzery_Kreuzberg_2026-02-16_13_57_27.762_6993224866b0d8adebf6f3e8.pdf
+-rw-rw----  1 10183 1023    25739 May  1  2026  Scopus_WoS_Manuscript_PGCert_Conglomerate.pdf
+-rwxrwx---  1 10183 1023    81395 Oct  9  2025 'Screenshot_20251009-201136 (1).pdf'
+-rwxrwx---  1 10183 1023    81395 Oct  9  2025  Screenshot_20251009-201136.pdf
+-rw-rw----  1 10183 1023    16949 Jun 27 13:30  Semiconductor_Terminology_Clarification.pdf
+-rw-rw----  1 10183 1023   122288 Feb 17  2026 'Shop_By_B'$'\303\244''rlin_2026-02-17_10_44_00.528_69944670e2eb4cc22b6d1c35.pdf'
+-rw-rw----  1 10183 1023   122705 Feb 17  2026 'Shop_By_B'$'\303\244''rlin_2026-02-17_10_44_00.528_69944670e2eb4cc22b6d1c37.pdf'
+-rwxrwx---  1 10183 1023   122705 Feb 17  2026 'Shop_By_B'$'\303\244''rlin_2026-02-17_10_44_00.528_69944670e2eb4cc22b6d1c37.pdf (1)'
+-rw-rw----  1 10183 1023    34736 May 21  2026  Sixth_Cycle_Full_Thesis_Outline_v1.pdf
+-rw-rw----  1 10183 1023    34742 May 21  2026  Sixth_Cycle_Thesis_Full_v1-1.pdf
+-rw-rw----  1 10183 1023    34743 May 21  2026  Sixth_Cycle_Thesis_Full_v1.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  Solid
+-rwxrwx---  1 10183 1023   725188 Jun 19  2025 'Sort Code to Branch Name v1.01.xlsx'
+-rwxrwx---  1 10183 1023  4257399 Oct 27  2024  Space_Construction_Innovation_Project_2023.pdf
+-rw-rw----  1 10183 1023     3658 Sep 14 12:28  Stage2_Bootloader_Manual.pdf
+-rw-rw----  1 10183 1023     3153 Sep 14 12:30  Stage4_IDT_Keyboard_Manual.pdf
+-rw-rw----  1 10183 1023    24808 Jul 21 19:23  Standard_Model_Lagrangian_D5_Mapping.pdf
+-rwxrwx---  1 10183 1023     2452 Oct  5 16:02 'Stankin Tenure Review Dossier Main (1).tex'
+-rwxrwx---  1 10183 1023     2452 Oct  5 16:02 'Stankin Tenure Review Dossier Main.tex'
+-rw-rw----  1 10183 1023    21484 May 31  2026  Statement_of_Purpose_Ketelhut.pdf
+-rw-rw----  1 10183 1023    37230 May 22  2026  String_Material_Protocol_Radius0.pdf
+-rw-rw----  1 10183 1023    27157 May 13  2026  Structural_Epsilon_Bohr_Fixed.pdf
+-rw-rw----  1 10183 1023    28880 May 13  2026  Structural_Epsilon_Postulate.pdf
+-rw-rw----  1 10183 1023    26719 May 12  2026  Structural_Epsilon_Postulate_Consolidated.pdf
+-rw-rw----  1 10183 1023    32490 May 12  2026  Structural_Epsilon_Postulate_Final_Refined.pdf
+-rw-rw----  1 10183 1023    34668 May 12  2026  Structural_Epsilon_Postulate_Ketelhut.pdf
+-rw-rw----  1 10183 1023    28051 May 13  2026  Structural_Epsilon_Public_With_Projection.pdf
+-rw-rw----  1 10183 1023    27947 May 13  2026  Structural_Grammar_Addendum_02_May_2026.pdf
+-rwxrwx---  1 10183 1023    99995 Jan 13  2025 'Studienspezifische Aufgabenstellung.pdf'
+-rwxrwx---  1 10183 1023    39699 Nov  4  2024  Support_LetterATTC2025.docx
+-rwxrwx---  1 10183 1023    92780 Jan 15  2025  Supporterform-en-v6.pdf
+-rw-rw----  1 10183 1023    19013 Sep 10 12:53  Swedish_Literary_31Digit_Specification.pdf
+-rw-rw----  1 10183 1023    12297 Jul 18 12:22  Synopsis_DRD5_Axiomatic.pdf
+-rw-rw----  1 10183 1023     9274 Jul 18 12:23  Synopsis_Geometric_D5_Axiomatic.pdf
+-rwxrwx---  1 10183 1023    16690 Jun 30 06:44 'System_Documentation_Package (1).pdf'
+-rw-rw----  1 10183 1023    16690 Jun 27 13:58  System_Documentation_Package.pdf
+-rw-rw----  1 10183 1023   173049 Oct  5 00:06  THESIS_COMPLETE.pdf
+-rw-rw----  1 10183 1023    15058 Aug 17 18:58  TPU_HDMI_Interface_Spec.pdf
+-rw-rw----  1 10183 1023    19841 Mar  2  2026  TU_Template_akademisches_Alter.xlsx
+-rw-rw----  1 10183 1023    19946 May 13  2026  Technical_Synthesis_May_2026.pdf
+-rw-rw----  1 10183 1023    14581 Jul  1 16:45  Technical_and_Mathematical_Summary.pdf
+-rwxrwx---  1 10183 1023    16167 Aug 29 15:27 'Technical_and_Mathematical_Summary_v2 (1).pdf'
+-rw-rw----  1 10183 1023    16167 Jul  1 16:45  Technical_and_Mathematical_Summary_v2.pdf
+-rwxrwx---  1 10183 1023 74849307 Nov 12  2024  Telegram.apk
+-rwxrwx---  1 10183 1023   136345 Oct  4 17:46 'Termux Restoration Workflow & Verification Comprehensive Summary.pdf'
+-rwxrwx---  1 10183 1023   134642 Oct  4 17:35 'Termux Restoration and Entropy Verification Summary.pdf'
+-rw-rw----  1 10183 1023       93 Oct  5 00:05  Termux_Restoration_Summary.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 17:02  Testing_and_Misc
+-rw-rw----  1 10183 1023    36618 Nov 16  2025  Testvorlesung.pptx
+-rw-rw----  1 10183 1023        0 Oct  9 20:27  Thank
+-rw-rw----  1 10183 1023        0 Oct  9 20:28 'Thank you Kai'
+-rwxrwx---  1 10183 1023      817 Oct  9 21:07 'ThankYouKai_Book_v6.2_95c1dcec (1).txt'
+-rwxrwx---  1 10183 1023      817 Oct  9 21:02  ThankYouKai_Book_v6.2_95c1dcec.txt
+-rwxrwx---  1 10183 1023   166738 Mar  9  2026  Thema_elektronische_Bekanntgabe__Kassenarztliche_Vereinigung_Berlin.pdf
+-rw-rw----  1 10183 1023    28178 Apr 30  2026  Theoretical_Suite_Radius0_Origin.pdf
+-rw-rw----  1 10183 1023    28632 May 13  2026  Therapy_Operator_T-hat_Formalization.pdf
+-rw-rw----  1 10183 1023    23157 May 21  2026  Thesis_Summary_Sixth_Cycle_v1.pdf
+-rwxrwx---  1 10183 1023  2368298 Mar 18  2025 'TicketsAndBadges (1).pdf'
+-rwxrwx---  1 10183 1023  2368298 Mar 18  2025  TicketsAndBadges.pdf
+-rw-rw----  1 10183 1023    28365 May 22  2026 'U07_Operational_Specification_Sheet(1).pdf'
+-rw-rw----  1 10183 1023    28365 May 22  2026 'U07_Operational_Specification_Sheet(2).pdf'
+-rw-rw----  1 10183 1023    28365 May 22  2026  U07_Operational_Specification_Sheet.pdf
+-rwxrwx---  1 10183 1023  3119619 Nov 20 14:41  US55027026-IGT.pdf
+-rw-rw----  1 10183 1023   670111 Apr  4  2026  US9528806.pdf
+-rw-rw----  1 10183 1023    36099 May 22  2026  U_Infinity_Meta_Operator_Synthesis.pdf
+-rwxrwx---  1 10183 1023     8579 Oct 12 19:09  UbuntuCodeofConduct-2.0.txt
+-rw-rw----  1 10183 1023  1344766 Oct  9  2025 'Unbenanntes Dokument.pdf'
+-rwxrwx---  1 10183 1023    27151 Sep 26 19:46 'Unified Master Framework oeneye and Inertia Probability (1).pdf'
+-rw-rw----  1 10183 1023    27151 Aug 30 20:23 'Unified Master Framework oeneye and Inertia Probability.pdf'
+-rw-rw----  1 10183 1023    32640 Aug 30 20:30  Unified_Oeneye_Framework.pdf
+-rw-rw----  1 10183 1023    36154 May 22  2026  Unified_Operator_Map_Cycle_07_1.pdf
+-rw-rw----  1 10183 1023    25863 May 19  2026  Unified_Radius0_Manifold_Tier.pdf
+-rw-rw----  1 10183 1023    30641 May 19  2026  Unified_Radius_0_Theory.pdf
+-rw-rw----  1 10183 1023   182267 Feb 11  2026 'Untitled document (1)(1).pdf'
+-rw-rw----  1 10183 1023   180862 Feb 11  2026 'Untitled document (1).docx'
+-rw-rw----  1 10183 1023   182279 Feb 11  2026 'Untitled document (1).pdf'
+-rw-rw----  1 10183 1023   567651 Feb 11  2026 'Untitled document.docx'
+-rw-rw----  1 10183 1023    31429 May 12  2026  V-Level_Executive_Summary_Ketelhut.pdf
+-rw-rw----  1 10183 1023   173049 Oct  5 00:17  VERIFIED_DNB_1421249545.pdf
+-rwxrwx---  1 10183 1023  8963878 Oct  8  2024 'Verkaufsdoku 1.pdf'
+-rw-rw----  1 10183 1023  2036540 Jun  2  2025  Vorkurs_Mathematik.pdf
+-rw-rw----  1 10183 1023   126342 May 10  2025  VorlesungsskriptAxiomicOrGTGZ.pdf
+-rwxrwx---  1 10183 1023    89906 May 28  2025  VorlesungsskriptMaschinenelementeToolelementsRobotikOrGTZWX.pptx
+-rwxrwx---  1 10183 1023  3488403 Mar  5  2025 'Vorstudie Neu.pdf'
+-rwxrwx---  1 10183 1023    99449 Jun  7 13:49  W2+Mathematische+Optimierung.pdf
+-rwxrwx---  1 10183 1023   100131 May  7  2026  W3+Mikrostrukturanalytik.pdf
+-rwxrwx---  1 10183 1023   272767 Oct 24  2024  W3_Politikwissenschaft_und_ihre_Didaktik__Okt_2024.pdf
+-rwxrwx---  1 10183 1023   305822 Aug 20 22:47  WS01746226-AttachmentForm_1_2-V1.2.pdf
+-rwxrwx---  1 10183 1023   360790 Aug 20 22:49  WS01746226-RR_SF424_5_0-V5.0.pdf
+-rwxrwx---  1 10183 1023   305972 Nov 24 10:36  WS01787881-PerformanceSite_4_0-V4.0.pdf
+-rw-rw----  1 10183 1023     6561 Mar 21  2026 "What's their probation #LEI .docx"
+-rw-rw----  1 10183 1023   225338 Dec  8  2024 'Widerruf_Formular(1).pdf'
+-rwxrwx---  1 10183 1023   225338 Dec  8  2024  Widerruf_Formular.pdf
+-rwxrwx---  1 10183 1023   174011 Dec  3  2024  ZHFRUG_GBl-2008_S._435-462.pdf
+-rw-rw----  1 10183 1023  1114408 Nov 18  2024 'Zeugnis zur Studienabschlussarbeit.pdf'
+-rw-rw----  1 10183 1023   269825 Sep 24  2025  Zwischenzeugnis.pdf
+drwxrws---  2 10183 1023     3452 Feb 15  2026  _.admaster
+drwxrws---  2 10183 1023     3452 Oct 17 20:42  __pycache__
+drwxrws---  4 10183 1023     3452 Oct 27 10:58  aab
+drwxrws---  4 10183 1023     3452 Oct 27 15:01 'aab (1)'
+-rwxrwx---  1 10183 1023 36706673 Oct 27 15:00  aab.zip
+-rwxrwx---  1 10183 1023   130396 Dec  7  2024  ab132017.pdf
+-rwxrwx---  1 10183 1023   179864 Dec  7  2024  ab402020.pdf
+-rw-rw----  1 10183 1023    18076 Sep 14 18:18  advertisement_layout-v2.pdf
+-rw-rw----  1 10183 1023    16123 Aug 18 17:06  ai_bribery_game_poc.pdf
+-rw-rw----  1 10183 1023    19154 Jul 23 14:31  ankh_single_sett_summary.pdf
+-rw-rw----  1 10183 1023    22587 Oct  1 18:42 'architectural_transfer_agreement(1).pdf'
+-rw-rw----  1 10183 1023    22587 Oct  1 18:25  architectural_transfer_agreement.pdf
+-rwxrwx---  1 10183 1023   516000 Dec 17  2024  artikelvo_strlsch_tabelle_1_bf.pdf
+-rw-rw----  1 10183 1023    43536 Sep 27 09:58  artwork_combined.pdf
+-rwxrwx---  1 10183 1023   792326 Mar  2  2026  arztregisterantrag-arzt-pp-kjp-2025-10-13.pdf
+-rw-rw----  1 10183 1023    21044 Sep 25 14:10  asmOeneye.c
+-rw-rw----  1 10183 1023    20860 Aug  1 15:53  assessment_report.pdf
+-rwxrwx---  1 10183 1023   153821 Feb 25  2026  assistant-wechat-code.ab23028a06c5de0348cf.jpg
+-rw-rw----  1 10183 1023      562 Oct  9 19:51  auto_push.sh
+-rw-rw----  1 10183 1023    30534 Sep 12 09:59  avogadro_radiation_postulate.pdf
+-rw-rw----  1 10183 1023      470 Oct 17 19:40  avor_release.log
+-rw-rw----  1 10183 1023     5534 Oct 17 17:40  bas.BAS
+-rwxrwx---  1 10183 1023   385354 Jan 20  2025  birth-certificate-long-form.pdf
+-rwxrwx---  1 10183 1023    96683 Mar 25  2026 'bno_eingaben (1).pdf'
+-rwxrwx---  1 10183 1023    93504 Mar 25  2026 'bno_eingaben (10).pdf'
+-rwxrwx---  1 10183 1023    92784 Mar 26  2026 'bno_eingaben (11).pdf'
+-rwxrwx---  1 10183 1023    95151 Apr 10  2026 'bno_eingaben (12).pdf'
+-rwxrwx---  1 10183 1023    96683 Mar 25  2026 'bno_eingaben (2).pdf'
+-rwxrwx---  1 10183 1023    94177 Mar 25  2026 'bno_eingaben (3).pdf'
+-rwxrwx---  1 10183 1023    93772 Mar 25  2026 'bno_eingaben (4).pdf'
+-rwxrwx---  1 10183 1023    96881 Mar 25  2026 'bno_eingaben (5).pdf'
+-rwxrwx---  1 10183 1023    96881 Mar 25  2026 'bno_eingaben (6).pdf'
+-rwxrwx---  1 10183 1023    93970 Mar 25  2026 'bno_eingaben (7).pdf'
+-rwxrwx---  1 10183 1023    93327 Mar 25  2026 'bno_eingaben (8).pdf'
+-rwxrwx---  1 10183 1023    94058 Mar 25  2026 'bno_eingaben (9).pdf'
+-rwxrwx---  1 10183 1023    93253 Mar  2  2026  bno_eingaben.pdf
+-rw-rw----  1 10183 1023    11683 Sep 19 12:39 'build (1).pdf'
+-rw-rw----  1 10183 1023    19803 Sep 24 10:32  build-oeneyeDongle-linux-cd.pdf
+-rw-rw----  1 10183 1023     2521 Sep 24 10:32  build-oeneyeDongle-linux-cd.sh
+-rw-rw----  1 10183 1023    22767 Sep 24 08:25  build-oeneyeDongle-linux.pdf
+-rw-rw----  1 10183 1023     3919 Sep 24 08:24  build-oeneyeDongle-linux.sh
+-rw-rw----  1 10183 1023    27726 Sep 24 22:22 'build-oeneyeLinux (1).pdf'
+-rw-rw----  1 10183 1023     6689 Sep 24 22:22  build-oeneyeLinux-1.sh
+-rw-rw----  1 10183 1023    25466 Sep 24 16:33  build-oeneyeLinux.pdf
+-rw-rw----  1 10183 1023     5198 Sep 24 16:33  build-oeneyeLinux.sh
+-rw-rw----  1 10183 1023    12884 Sep 19 12:34  build.pdf
+-rw-rw----  1 10183 1023      247 Sep 19 12:43  build.sh
+-rw-rw----  1 10183 1023     1727 Oct  9 20:25  build_omq_font.py
+-rw-rw----  1 10183 1023     3260 Oct  9 20:21  build_omq_font_old.py
+-rw-rw----  1 10183 1023    67402 Apr 16  2026  bunq-invoice-38382647.pdf
+-rw-rw----  1 10183 1023   153799 Sep 12 12:13  bunq-terms-conditions-bunq-me-payer-en.pdf
+-rw-rw----  1 10183 1023     3748 Oct  4 21:42  cURLoeneyeOMQ_All_Links-1.md
+-rw-rw----  1 10183 1023     3748 Oct  4 21:41  cURLoeneyeOMQ_All_Links.md
+-rw-rw----  1 10183 1023     5338 Oct  4 21:40  cURLoeneyeOMQ_All_Links.pdf
+-rw-rw----  1 10183 1023   110098 Oct 18 14:54  catalog.html
+-rw-rw----  1 10183 1023     2601 Oct 17 23:35  categorizer.py
+-rwxrwx---  1 10183 1023      748 Nov 13  2025 'cert (1).pem'
+-rwxrwx---  1 10183 1023      748 Nov 13  2025  cert.pem
+-rw-rw----  1 10183 1023    29365 Sep 27 07:16 'chaosnet_codec (1).pdf'
+-rw-rw----  1 10183 1023    29365 Sep 27 05:41  chaosnet_codec.pdf
+-rw-rw----  1 10183 1023     8023 Sep 27 07:16  chaosnet_codec.py
+-rw-rw----  1 10183 1023     5209 Sep 30 10:43  chapter_architecture.pdf
+-rw-rw----  1 10183 1023     4435 Oct  8 20:13  chapter_architecture_OMQ.pdf
+-rw-rw----  1 10183 1023     1811 Oct  8 20:13  chapter_architecture_OMQ.tex
+-rwxrwx---  1 10183 1023    15171 Nov 22  2025  chat-transcript.pdf
+-rwxrwx---  1 10183 1023      154 Oct  6 20:37  checksum.sha256
+-rw-rw----  1 10183 1023      945 Oct  5 00:18  citation.bib
+-rwxrwx---  1 10183 1023    14351 Oct  8 19:29 'clevjhon_fashion_manifest (1).pdf'
+-rw-rw----  1 10183 1023     1202 Oct  8 19:49 'clevjhon_fashion_manifest(1).pdf'
+-rwxrwx---  1 10183 1023     4441 Oct  8 19:24  clevjhon_fashion_manifest.pdf
+-rw-rw----  1 10183 1023   191954 Jul 15 10:57  clevjhon_master_spec.pdf
+-rw-rw----  1 10183 1023   188453 Jul 15 10:58  clevjhon_spindle_spec.pdf
+-rw-rw----  1 10183 1023   193641 Jul 15 10:58  clevjhon_tartan_final_spec.pdf
+-rw-rw----  1 10183 1023     7944 Nov 30 14:16  clienv-src.zip
+-rwxrwx---  1 10183 1023   125930 Dec 19  2024  coltrane-circle-new-768x1023.jpg
+-rw-rw----  1 10183 1023   950296 Oct 22 16:14 'com.google.android.apps.photos.Image (1).pdf'
+-rw-rw----  1 10183 1023   112125 Oct 22 16:01  com.google.android.apps.photos.Image.pdf
+-rw-rw----  1 10183 1023   114831 Aug 14 19:22  combined_documentation_2026.pdf
+drwxrws---  2 10183 1023     3452 Mar 22  2026 'commentFileId-6dc9a605c80cee0a9c2fb5dfa3a325097198c89283d206ecfe2307f29330595e (1)'
+-rwxrwx---  1 10183 1023   118659 Jan  7  2025  competency_sdaia.pdf
+-rw-rw----  1 10183 1023    24147 Aug 17 06:58  compiling_nasa_nastran.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  composer
+-rwxrwx---  1 10183 1023       60 Oct  6  2025  composer-2025-10-06_12-33.qasm.txt
+-rw-rw----  1 10183 1023      521 Oct  9 19:37  cookies.txt
+-rw-rw----  1 10183 1023  1238995 Nov  3  2025  copilot_image_1762195666291.jpeg
+-rw-rw----  1 10183 1023  1809645 Nov  7  2025  copilot_image_1762529357042.jpeg
+-rw-rw----  1 10183 1023  1601714 Nov  7  2025  copilot_image_1762529815946.jpeg
+-rw-rw----  1 10183 1023  1604940 Nov  7  2025  copilot_image_1762529882787.jpeg
+-rw-rw----  1 10183 1023  1830434 Nov  7  2025  copilot_image_1762533360777.jpeg
+-rw-rw----  1 10183 1023  1601714 Nov  7  2025  copilot_image_1762533417846.jpeg
+-rw-rw----  1 10183 1023  2813926 Nov  7  2025  copilot_image_1762533427370.jpeg
+-rw-rw----  1 10183 1023  1830434 Nov  7  2025  copilot_image_1762533716044.jpeg
+-rw-rw----  1 10183 1023   863170 Nov  7  2025  copilot_image_1762533915373.jpeg
+-rw-rw----  1 10183 1023  1376395 Nov  7  2025  copilot_image_1762534073706.jpeg
+-rw-rw----  1 10183 1023   794501 Nov  7  2025  copilot_image_1762534620970.jpeg
+-rw-rw----  1 10183 1023  1644809 Nov  7  2025  copilot_image_1762535047215.jpeg
+-rw-rw----  1 10183 1023  1733205 Nov  7  2025  copilot_image_1762535049452.jpeg
+-rw-rw----  1 10183 1023  1632439 Nov  7  2025  copilot_image_1762535169605.jpeg
+-rw-rw----  1 10183 1023  1613249 Nov  7  2025  copilot_image_1762535171525.jpeg
+-rw-rw----  1 10183 1023   279862 Mar  6  2026  copilot_image_1772801520112.jpeg
+-rw-rw----  1 10183 1023   664041 Mar  6  2026  copilot_image_1772804717738.jpeg
+-rw-rw----  1 10183 1023   693851 Mar  6  2026  copilot_image_1772808038128.jpeg
+-rw-rw----  1 10183 1023   675776 Mar  6  2026  copilot_image_1772808108461.jpeg
+-rw-rw----  1 10183 1023   808820 Mar  7  2026  copilot_image_1772884235348.jpeg
+-rw-rw----  1 10183 1023   806161 Mar 23  2026  copilot_image_1774291630147.jpeg
+-rw-rw----  1 10183 1023   517897 Mar 23  2026  copilot_image_1774292185773.jpeg
+-rw-rw----  1 10183 1023  1587098 Mar 24  2026  copilot_image_1774343677547.jpeg
+-rw-rw----  1 10183 1023   544721 Mar 24  2026  copilot_image_1774344236816.jpeg
+-rwxrwx---  1 10183 1023   126778 Mar 24  2026  copilot_image_1774344236816~2.jpeg
+-rw-rw----  1 10183 1023   783196 Mar 24  2026  copilot_image_1774344287034.jpeg
+-rwxrwx---  1 10183 1023   143036 Mar 24  2026  copilot_image_1774344287034~2.jpeg
+-rw-rw----  1 10183 1023  3882862 Mar 24  2026  copilot_image_1774375353907.jpeg
+-rw-rw----  1 10183 1023  3794875 Mar 24  2026  copilot_image_1774375568101.jpeg
+-rw-rw----  1 10183 1023  3616622 Mar 24  2026  copilot_image_1774375935035.jpeg
+-rw-rw----  1 10183 1023  3554236 Mar 24  2026  copilot_image_1774376653179.jpeg
+-rw-rw----  1 10183 1023    56083 Oct 24 13:15  cover-negative-transparent.png
+-rw-rw----  1 10183 1023    48602 Oct 24 13:15  cover-transparent.png
+-rw-rw----  1 10183 1023   109090 Oct 24 13:12  cover.png
+-rw-rw----  1 10183 1023    32480 Sep  7 13:05  dagger_filtration_analysis.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  data
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  date
+-rw-rw----  1 10183 1023      414 Oct 17 19:39  date.img.gnd
+-rw-rw----  1 10183 1023  1951686 Jul 23 06:53  dictator.docx
+-rw-rw----  1 10183 1023    22822 Sep  7 17:20  dnb_catalog_record.pdf
+-rw-rw----  1 10183 1023   134523 Sep 14 21:01 'document(1).pdf'
+-rw-rw----  1 10183 1023    17938 Aug  6 08:38  domain_evaluation.pdf
+-rw-rw----  1 10183 1023    24499 Jul 17 07:44  donkey_protocol.pdf
+-rw-rw----  1 10183 1023    29927 Sep 11 12:07  doppler_elasticity_axiom_monograph.pdf
+-rw-rw----  1 10183 1023  1092236 Apr 22  2026  draft_MOSFETQ.docx
+-rw-rw----  1 10183 1023    19002 Jul 11 21:38  draft_MOSFETQ.pdf
+-rwxrwx---  1 10183 1023  2230718 Aug 22 10:27 'draft_MOSFETQ_manusscript_dnb (1).pdf'
+-rw-rw----  1 10183 1023  1089202 Aug 22 09:52  draft_MOSFETQ_manusscript_dnb.docx
+-rwxrwx---  1 10183 1023  2230718 Aug 22 10:27  draft_MOSFETQ_manusscript_dnb.pdf
+-rw-rw----  1 10183 1023    22320 Jul 27 12:58  dyscalculia_clinical_protocol_v2.pdf
+-rw-rw----  1 10183 1023    22767 Sep 18 09:06  e6_Governor_FCKGW_Specification.pdf
+-rwxrwx---  1 10183 1023     1675 Oct  2 17:14  emu-glyph-sync.2026-10-02.private-key.pem
+-rw-rw----  1 10183 1023    34233 Sep 19 12:40  emu.pdf
+-rw-rw----  1 10183 1023    19979 Sep 28 10:34  emu.py
+-rwxrwx---  1 10183 1023     4669 Oct  7 06:17  emu_dos.py
+-rw-rw----  1 10183 1023    19979 Sep 28 10:39 'emu_py (1).txt'
+-rw-rw----  1 10183 1023    19979 Sep 28 10:38  emu_py.txt
+-rwxrwx---  1 10183 1023     1531 Mar 26  2026 'entityDetails-lastUserSearch (1).pdf'
+-rwxrwx---  1 10183 1023     1591 Sep 26 17:18 'entityDetails-lastUserSearch (10).pdf'
+-rwxrwx---  1 10183 1023     1581 Oct  5 21:32 'entityDetails-lastUserSearch (11).pdf'
+-rwxrwx---  1 10183 1023     2677 Oct  8 18:18 'entityDetails-lastUserSearch (12).pdf'
+-rwxrwx---  1 10183 1023     9445 Apr  7  2026 'entityDetails-lastUserSearch (2).pdf'
+-rwxrwx---  1 10183 1023     1551 Apr 11  2026 'entityDetails-lastUserSearch (3).pdf'
+-rwxrwx---  1 10183 1023     9445 Apr 17  2026 'entityDetails-lastUserSearch (4).pdf'
+-rwxrwx---  1 10183 1023     1569 Apr 28  2026 'entityDetails-lastUserSearch (5).pdf'
+-rwxrwx---  1 10183 1023     1553 May 22  2026 'entityDetails-lastUserSearch (6).pdf'
+-rwxrwx---  1 10183 1023     1554 Jun  4 21:00 'entityDetails-lastUserSearch (7).pdf'
+-rwxrwx---  1 10183 1023     1584 Sep 17 16:22 'entityDetails-lastUserSearch (8).pdf'
+-rwxrwx---  1 10183 1023     1591 Sep 17 20:25 'entityDetails-lastUserSearch (9).pdf'
+-rw-rw----  1 10183 1023    13240 Mar 16  2026 'entityDetails-lastUserSearch(1).pdf'
+-rwxrwx---  1 10183 1023    13240 Mar 16  2026  entityDetails-lastUserSearch.pdf
+-rw-rw----  1 10183 1023   211035 Jan  6  2026 'erfassungsbeleg(1)(1).pdf'
+-rw-rw----  1 10183 1023   220517 Jan 25  2026 'erfassungsbeleg(1)(2)(1)-1.pdf'
+-rw-rw----  1 10183 1023   220517 Jan 25  2026 'erfassungsbeleg(1)(2)(1).pdf'
+-rw-rw----  1 10183 1023   219330 Jan 25  2026 'erfassungsbeleg(1)(2).pdf'
+-rw-rw----  1 10183 1023   219330 Jan 25  2026 'erfassungsbeleg(1).pdf'
+-rwxrwx---  1 10183 1023   154182 Nov 21  2024  erfassungsbeleg.pdf
+-rw-rw----  1 10183 1023    12757 Jul 17 07:53  erratum_br7.pdf
+-rw-rw----  1 10183 1023      609 Oct  4 20:11  example.com
+-rw-rw----  1 10183 1023      603 Oct  4 20:11  example.omq
+-rw-rw----  1 10183 1023    66695 Oct  9 12:48  example.pdf
+-rwxrwx---  1 10183 1023  1198097 Feb  2  2026 'expos'$'\303\251''_w-02malw_de-en.pdf'
+-rw-rw----  1 10183 1023      693 Oct 18 00:02  extracted_contents.txt
+drwxrws---  2 10183 1023     3452 Oct 18 09:34  extractions
+-rw-rw----  1 10183 1023    28214 May 22  2026  f_F_Finality_Flux_Mapping.pdf
+-rw-rw----  1 10183 1023    20513 Sep 22 18:45  fatcheck.pdf
+-rw-rw----  1 10183 1023     3544 Sep 22 18:46  fatcheck.py
+drwxrws---  3 10183 1023     3452 Oct  9 20:00  fieldberry_dba_push
+-rw-rw----  1 10183 1023  1344766 Oct 27 18:20  filer.pdf
+-rw-rw----  1 10183 1023    29581 Aug  6 17:47  filtration_dagger_report.pdf
+-rw-rw----  1 10183 1023    24918 Aug  6 17:46  filtration_guide.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  fily
+-rw-rw----  1 10183 1023    22688 Jul  2 17:47  fraktur_infinity.pdf
+-rw-rw----  1 10183 1023    26477 Jul  2 17:48  fraktur_infinity_final_synthesis.pdf
+-rw-rw----  1 10183 1023    27138 Jul  2 17:47  fraktur_infinity_lemniscate.pdf
+-rw-rw----  1 10183 1023    17210 Jul  2 17:50  fraktur_infinity_symbol.pdf
+-rw-rw----  1 10183 1023    31452 May 22  2026  fraktur_iota_Manifestation_Operator.pdf
+-rw-rw----  1 10183 1023    38218 May 22  2026  fraktur_iota_Manifestation_Protocol.pdf
+-rw-rw----  1 10183 1023    26269 May 22  2026  fraktur_r_Radial_Minimality.pdf
+-rw-rw----  1 10183 1023     2678 Sep 16 14:57  freecad_summary.pdf
+-rw-rw----  1 10183 1023    16864 Aug 17 06:59  gemini_deletion_incident.pdf
+drwxrws---  2 10183 1023     3452 Oct 27 15:23  github-pages
+-rwxrwx---  1 10183 1023  1193909 Oct 27 15:23  github-pages.zip
+-rwxrwx---  1 10183 1023      206 Oct  5 21:27 'github-recovery-codes (1).txt'
+-rwxrwx---  1 10183 1023      206 Nov 14  2025  github-recovery-codes.txt
+-rw-rw----  1 10183 1023    33362 Jun  5  2025  gokurhea.pptx
+-rwxrwx---  1 10183 1023       53 Nov  7 15:37  googlec54d0adb234ff2fb.html
+-rwxrwx---  1 10183 1023   200581 Feb 26  2025 'gov-constitutiond (1).pdf'
+-rwxrwx---  1 10183 1023   200581 Feb 26  2025  gov-constitutiond.pdf
+-rw-rw----  1 10183 1023   316612 Sep 23 09:51  grok_1790157064624.jpg
+-rw-rw----  1 10183 1023   305153 Sep 23 09:51  grok_1790157092732.jpg
+-rw-rw----  1 10183 1023    71233 Nov  7  2025  grok_image_1jkad6.jpg
+-rw-rw----  1 10183 1023    68211 Nov  7  2025  grok_image_2e17t8.jpg
+-rw-rw----  1 10183 1023    99224 Nov  7  2025  grok_image_8iii6k.jpg
+-rw-rw----  1 10183 1023   142399 Nov  7  2025  grok_image_8zi6d9.jpg
+-rw-rw----  1 10183 1023   326470 Nov  7  2025  grok_image_b94nlk.jpg
+-rw-rw----  1 10183 1023   116684 Nov 22  2025  grok_image_hi9of.jpg
+-rw-rw----  1 10183 1023   148020 Nov  7  2025  grok_image_rqvegs.jpg
+-rw-rw----  1 10183 1023    90849 Nov  7  2025  grok_image_x9a1qnd-1.jpg
+-rw-rw----  1 10183 1023    90849 Nov  7  2025  grok_image_x9a1qnd.jpg
+-rwxrwx---  1 10183 1023  2532567 Nov  7  2025  grok_video_2025-11-07-18-24-53.mp4
+-rwxrwx---  1 10183 1023  1681799 Mar  5  2025 'grundstuck_chur_4780677_swisslife (8).pdf'
+-rw-rw----  1 10183 1023      646 Sep 25 11:55  guest_ping.asm
+-rw-rw----  1 10183 1023      545 Sep 25 11:55  guest_pong.asm
+-rwxrwx---  1 10183 1023   309776 Dec 18  2025 'gutschein unterschrieben (1).pdf'
+-rw-rw----  1 10183 1023   309776 Dec 18  2025 'gutschein unterschrieben.pdf'
+-rw-rw----  1 10183 1023   294085 Dec 18  2025 'gutschein(1).pdf'
+-rwxrwx---  1 10183 1023   309799 Dec 18  2025  gutschein.pdf
+-rwxrwx---  1 10183 1023  2313578 Apr  7  2025  handreichung_5pk.pdf
+-rwxrwx---  1 10183 1023     5482 Nov  8  2025 'hello_wallet (1).json'
+-rwxrwx---  1 10183 1023     5482 Nov  8  2025 'hello_wallet (2).json'
+-rwxrwx---  1 10183 1023     5482 Nov  8  2025  hello_wallet.json
+-rw-rw----  1 10183 1023    40813 Sep 15 13:58  hexdiff_architectural_lineage.pdf
+-rw-rw----  1 10183 1023    33695 Sep 15 13:30  hexdiff_unix_specification.pdf
+-rw-rw----  1 10183 1023   220627 Sep 10 13:42  holla_legal_macro_monograph.pdf
+-rwxrwx---  1 10183 1023      432 Oct 16 09:29  holla_proxy.py
+-rwxrwx---  1 10183 1023  1434966 May  7  2026  ik200608776-major-tan-interocitor.flx
+-rwxrwx---  1 10183 1023   469388 Mar 22  2026  ik200608776-remote-turquoise-wall-e.flx
+-rw-rw----  1 10183 1023    62305 Mar 23  2026  image-1.jpg
+-rw-rw----  1 10183 1023   144644 May 17  2026  image-2.jpg
+-rw-rw----  1 10183 1023    63353 Mar 23  2026  image.jpg
+-rw-rw----  1 10183 1023   643657 Nov  7  2025  image_1762534348234.jpeg
+-rw-rw----  1 10183 1023   422408 Nov  7  2025  image_1762534862960.jpeg
+-rw-rw----  1 10183 1023   463200 Nov  7  2025  image_1762534924571.jpeg
+-rw-rw----  1 10183 1023   145792 Feb 28  2026  image_1772277476807.jpeg
+-rw-rw----  1 10183 1023   453723 Mar  5  2026  image_1772679420797.jpeg
+-rw-rw----  1 10183 1023   403262 Mar  5  2026  image_1772743053593.jpeg
+-rw-rw----  1 10183 1023   237365 Mar  6  2026  image_1772808274684.jpeg
+-rwxrwx---  1 10183 1023   233052 May 13  2026 'image_1776850763250 (1).jpeg'
+-rwxrwx---  1 10183 1023   233052 Apr 22  2026  image_1776850763250.jpeg
+-rwxrwx---  1 10183 1023   656269 Apr 26  2026  image_1777236444069.jpeg
+-rwxrwx---  1 10183 1023   226883 Apr 26  2026  image_1777244994856.jpeg
+-rwxrwx---  1 10183 1023   620582 Apr 27  2026  image_1777286653511.jpeg
+-rwxrwx---  1 10183 1023   620582 Apr 27  2026  image_1777286655870.jpeg
+-rwxrwx---  1 10183 1023    36778 May 29  2026  image_1780059878203.jpeg
+-rwxrwx---  1 10183 1023   309030 Jul 14 15:03  image_1784041386150.jpeg
+-rwxrwx---  1 10183 1023   721548 Jul 21 17:09  image_1784653773849.jpeg
+-rwxrwx---  1 10183 1023   750860 Jul 22 10:19  image_1784715596292.jpeg
+-rwxrwx---  1 10183 1023   689122 Jul 22 10:23  image_1784715788605.jpeg
+-rwxrwx---  1 10183 1023   517456 Jul 23 10:23  image_1784802212116.jpeg
+-rwxrwx---  1 10183 1023   667950 Jul 23 10:26  image_1784802408453.jpeg
+-rwxrwx---  1 10183 1023   744434 Jul 23 10:28  image_1784802511910.jpeg
+-rwxrwx---  1 10183 1023   710543 Jul 23 10:37  image_1784803039338.jpeg
+-rwxrwx---  1 10183 1023   420879 Jul 25 11:46  image_1784980000486.jpeg
+-rwxrwx---  1 10183 1023   370097 Aug  6 19:42  image_1786045343502.jpeg
+-rwxrwx---  1 10183 1023   294028 Aug 13 12:06  image_1786622781602.jpeg
+-rwxrwx---  1 10183 1023   532685 Aug 14 17:14  image_1786727669279.jpeg
+-rwxrwx---  1 10183 1023   324443 Aug 30 06:57  image_1788073065291.jpeg
+-rwxrwx---  1 10183 1023   636673 Aug 31 19:21  image_1788204065899.jpeg
+-rwxrwx---  1 10183 1023   376519 Sep 13 11:05  image_1789297522680.jpeg
+-rwxrwx---  1 10183 1023   188138 Sep 23 07:45  image_1790149539448.jpeg
+drwxrws---  2 10183 1023     3452 Oct 22 19:12  image_tiff
+-rw-rw----  1 10183 1023   221705 May  8  2026  inertia_operator_physics.pdf
+-rwxrwx---  1 10183 1023   158241 Sep 28  2024  ingenieure.pdf
+-rw-rw----  1 10183 1023    29613 Sep 12 09:06  inner_energy_postulate.pdf
+-rw-rw----  1 10183 1023    19183 Sep 24 22:27  install.pdf
+-rw-rw----  1 10183 1023     2409 Sep 24 22:27  install.sh
+-rwxrwx---  1 10183 1023    12288 Sep 13 17:05  invoice_database.db
+-rwxrwx---  1 10183 1023      774 Sep 13 17:03  invoice_receipt.md
+-rwxrwx---  1 10183 1023    42758 Feb 14  2026  isin-application-grant-of-authority-template.docx
+-rw-rw----  1 10183 1023     1413 Oct  8 12:16 'jc_sigma(1).pdf'
+-rw-rw----  1 10183 1023     1413 Oct  8 12:15  jc_sigma.pdf
+-rw-rw----  1 10183 1023  2304217 Nov 17  2025 'kai-ketelhut-isni-certificate(1).pdf'
+-rwxrwx---  1 10183 1023  2299771 Nov 17  2025  kai-ketelhut-isni-certificate.pdf
+-rwxrwx---  1 10183 1023     3533 Oct 22 07:02  kaiolafketelhut-kaiolafketelhut-attestation-58479121.sigstore.json
+-rwxrwx---  1 10183 1023     4181 Nov 13  2025  kaleidoerc20.swagger.json
+-rwxrwx---  1 10183 1023      161 Nov  1 14:43  kdp.ximg
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  kernel
+-rwxrwx---  1 10183 1023    95280 Nov 22  2024  kv351_p.pdf
+-rwxrwx---  1 10183 1023    57991 Jan 23  2025  lageplan-data.pdf
+-rwxrwx---  1 10183 1023    24496 Nov 22 17:46 'listingData-9N5JM8JSK64R-1152921505702469457 (1).csv'
+-rwxrwx---  1 10183 1023    25610 Nov 22 17:59 'listingData-9N5JM8JSK64R-1152921505702469457 (2).csv'
+-rwxrwx---  1 10183 1023    24496 Nov 22 17:45  listingData-9N5JM8JSK64R-1152921505702469457.csv
+-rwxrwx---  1 10183 1023    25324 Nov 25 15:35 'listingData-9NLJGLF9ZJ7K-1152921505702496304 (1).csv'
+-rwxrwx---  1 10183 1023    25324 Nov 26 22:13 'listingData-9NLJGLF9ZJ7K-1152921505702496304 (2).csv'
+-rwxrwx---  1 10183 1023    23565 Nov 25 13:31  listingData-9NLJGLF9ZJ7K-1152921505702496304.csv
+-rwxrwx---  1 10183 1023    24051 Nov 25 14:18  listingData-9PFH4QQ0CPPP-1152921505702505367.csv
+-rw-rw----  1 10183 1023  1133469 Sep 17 11:07  logical_row_oeneye_artifact_collection.pdf
+-rw-rw----  1 10183 1023    21544 Jul 27 12:57  mada_submission_summary.pdf
+-rw-rw----  1 10183 1023    14626 Oct  1 15:36  make_oeneye.pdf
+-rw-rw----  1 10183 1023      905 Oct  1 15:36  make_oeneye.py
+-rw-rw----  1 10183 1023     2450 Sep 28 10:47  make_oeneye_refs.bat
+-rwxrwx---  1 10183 1023   351460 Jan 23  2025  map.pdf
+-rwxrwx---  1 10183 1023   506840 Apr 11  2025  mdecfirmefilingregistration.pdf
+-rw-rw----  1 10183 1023    14340 Jul 17 06:54  metaquantum_llm_foundation.pdf
+-rwxrwx---  1 10183 1023   311374 Mar 26  2025  metodika-drhc.pdf
+-rw-rw----  1 10183 1023    22171 Sep 19 12:40  mkimage.pdf
+-rw-rw----  1 10183 1023     4262 Sep 19 12:43  mkimage.py
+-rw-rw----  1 10183 1023   107749 Oct  4 23:56  monograph-1.pdf
+-rw-rw----  1 10183 1023   107749 Oct  5 00:05  monograph.pdf
+drwxrws---  3 10183 1023     3452 Sep 19 12:53  mosfetq-dos-0.3-source
+-rw-rw----  1 10183 1023    36818 Sep 19 18:57  mosfetq-dos-0.5.s
+-rw-rw----  1 10183 1023    48334 Sep 20 04:17  mosfetq-dos-0.6.s
+-rw-rw----  1 10183 1023    16785 Sep 19 12:39  mosfetq-dos-1.s
+-rw-rw----  1 10183 1023    24637 Sep 19 12:53  mosfetq-dos-2.s
+-rw-rw----  1 10183 1023  1228800 Sep 21 06:43  mosfetq-dos-gold-1.0.0.0.1-5.25in-1.2M.ximg
+-rw-rw----  1 10183 1023     7824 Sep 23 11:29  mosfetq-dos-reconstructed.s
+-rw-rw----  1 10183 1023     8021 Sep 19 12:33  mosfetq-dos.s
+-rw-rw----  1 10183 1023    29501 Oct  6 19:21  mosfetq-preview.jpg
+-rw-rw----  1 10183 1023    14356 Oct  8 18:34 'mosfetq_compliance_attestation(1).pdf'
+-rwxrwx---  1 10183 1023    14356 Oct  8 18:31  mosfetq_compliance_attestation.pdf
+-rw-rw----  1 10183 1023    20988 Sep 24 11:06  mosfetq_dos_docs.pdf
+-rw-rw----  1 10183 1023    23732 Sep 21 07:25  mosfetq_dos_mime_draft.pdf
+-rw-rw----  1 10183 1023    20341 Sep 19 13:04  mosfetq_dos_report.pdf
+-rw-rw----  1 10183 1023    26600 Sep 19 13:07  mosfetq_dos_report_combined.pdf
+-rw-rw----  1 10183 1023    24927 Sep 22 10:28  mosfetq_gold_report.pdf
+drwxrws---  2 10183 1023     3452 Nov 30 21:17  msix-packages-suite
+-rwxrwx---  1 10183 1023    15662 Nov 30 21:17  msix-packages-suite.zip
+-rw-rw----  1 10183 1023   251795 Aug 30 19:56  multivariable_offset_report.pdf
+-rw-rw----  1 10183 1023    20274 Aug 30 20:07  multivariable_offset_report_focus.pdf
+-rw-rw----  1 10183 1023    33233 Aug 24 09:11  music_score_cropped-1.pdf
+-rwxrwx---  1 10183 1023  6294295 Mar 17  2025  nmhuprovost_profile.pdf
+-rwxrwx---  1 10183 1023    48340 Apr 12  2025  nr028862.pdf
+-rw-rw----  1 10183 1023    42167 Sep 15 12:56  ns_HOLLA_Collection.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  oeneye
+-rw-rw----  1 10183 1023       84 Oct 21 21:00  oeneye-SHA256SUMS.txt
+-rw-rw----  1 10183 1023 17776345 Oct 27 15:08  oeneye-disk-tools.aab
+-rw-rw----  1 10183 1023  8388608 Sep 28 11:46  oeneye-refs-1.vhdx
+-rw-rw----  1 10183 1023     6656 Sep 28 11:52  oeneye-refs.vhd
+-rw-rw----  1 10183 1023  8388608 Sep 28 11:16  oeneye-refs.vhdx
+-rw-rw----  1 10183 1023    30043 Sep 15 10:57  oeneyeAndroid_Blueprint.pdf
+-rw-rw----  1 10183 1023    18611 Aug 18 07:53  oeneyeCompiler_Spec.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  oeneyeDongle
+-rw-rw----  1 10183 1023     9993 Sep 25 09:27  oeneyeFAT12.cpp
+-rw-rw----  1 10183 1023    40960 Sep 24 22:23  oeneyeLinuxKernel-1.tar
+-rw-rw----  1 10183 1023    30720 Sep 24 22:22  oeneyeLinuxKernel.tar
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  oeneyeOS
+-rw-rw----  1 10183 1023    34922 May 22  2026  oeneyeOS_Consolidated_Terminal_Package.pdf
+-rw-rw----  1 10183 1023    11098 May 22  2026  oeneyeOS_Full_System_Backup_PL36883.pdf
+-rw-rw----  1 10183 1023    22775 May 22  2026  oeneyeOS_Master_Codex_PL36883.pdf
+drwxrws---  2 10183 1023     3452 Oct 18 14:35  oeneyeOS_Outputs
+-rw-rw----  1 10183 1023    18885 Aug 21 02:28  oeneyeOS_Poster.pdf
+-rw-rw----  1 10183 1023    25655 Aug 22 18:09  oeneyeOS_TRON_Specification.pdf
+-rw-rw----  1 10183 1023    43292 May 22  2026  oeneyeOS_Terminal_Consolidation_PL36883.pdf
+-rw-rw----  1 10183 1023    30096 May 22  2026  oeneyeOS_Terminal_Tier_Synthesis_PL36883.pdf
+-rw-rw----  1 10183 1023      470 Oct  9 20:32  oeneyeOS_boot_test.c
+-rw-rw----  1 10183 1023     7832 Oct  9 20:22  oeneyeOS_init
+-rw-rw----  1 10183 1023     1546 Oct  9 20:22  oeneyeOS_init.c
+-rw-rw----  1 10183 1023    47000 Sep 16 13:53  oeneyeOffice_Manual_Draft.pdf
+-rw-rw----  1 10183 1023    26348 Sep 15 16:24  oeneyeOffice_PunchCard_Template.pdf
+-rw-rw----  1 10183 1023    30441 Sep 15 16:26  oeneyeOffice_PunchCard_Template_Complete.pdf
+-rw-rw----  1 10183 1023    18556 Sep 18 16:17  oeneyePaint_Technical_Assessment.pdf
+-rw-rw----  1 10183 1023    28409 Sep 22 21:27  oeneyePhraser_System_Specification.pdf
+-rw-rw----  1 10183 1023     6865 Sep 25 09:27  oeneyeSUDO.cpp
+-rw-rw----  1 10183 1023    43746 Sep 23 11:29  oeneyeVMx86.pdf
+-rw-rw----  1 10183 1023    20561 Sep 23 11:28  oeneyeVMx86.py
+-rw-rw----  1 10183 1023    41922 Sep 24 16:33 'oeneyeVirtualLab (1).pdf'
+-rw-rw----  1 10183 1023    41922 Sep 24 16:33  oeneyeVirtualLab.pdf
+-rw-rw----  1 10183 1023    16338 Sep 24 16:33  oeneyeVirtualLab.py
+-rw-rw----  1 10183 1023    17777 Aug 21 02:28  oeneye_DOS_Poster.pdf
+-rw-rw----  1 10183 1023    41102 May 22  2026  oeneye_PQC_Submission_Draft.pdf
+-rw-rw----  1 10183 1023    35446 Sep 14 13:16  oeneye_author_cheat_sheet.pdf
+drwxrws---  2 10183 1023     3452 Sep 28 23:16  oeneye_backup
+-rw-rw----  1 10183 1023    13577 Sep 22 10:17  oeneye_combined-1.pdf
+-rw-rw----  1 10183 1023    14787 Sep 22 10:21  oeneye_combined-2.pdf
+-rw-rw----  1 10183 1023     6380 Sep 22 10:09  oeneye_combined.pdf
+-rw-rw----  1 10183 1023    24319 Sep 22 09:57  oeneye_complete_summary.pdf
+-rw-rw----  1 10183 1023    17425 Sep 14 13:20  oeneye_customer_manifest.pdf
+-rw-rw----  1 10183 1023    24271 Sep 20 20:40  oeneye_emulator_trafo_bios.pdf
+-rw-rw----  1 10183 1023    29283 Sep 25 11:53  oeneye_exe.pdf
+-rw-rw----  1 10183 1023     8376 Sep 25 11:53  oeneye_exe.py
+-rw-rw----  1 10183 1023    25337 Aug 30 20:06  oeneye_executive_summary.pdf
+-rw-rw----  1 10183 1023    15914 Aug 18 15:46  oeneye_kernel_patch.pdf
+-rwxrwx---  1 10183 1023    16741 Jun 24 10:29 'oeneye_linux_root_arch (1).pdf'
+-rw-rw----  1 10183 1023    16741 Jun 24 10:23  oeneye_linux_root_arch.pdf
+-rw-rw----  1 10183 1023    93080 Oct  5 00:01 'oeneye_monograph(1).pdf'
+-rw-rw----  1 10183 1023    49002 Oct  5 00:05  oeneye_monograph.pdf
+-rw-rw----  1 10183 1023    18384 Aug 18 16:57  oeneye_nested_scope.pdf
+-rw-rw----  1 10183 1023     3819 Sep 25 06:11  oeneye_peripherals.cpp
+-rw-rw----  1 10183 1023    17656 Sep 25 06:11  oeneye_peripherals_daemon.pdf
+-rw-rw----  1 10183 1023     2264 Sep 25 06:11  oeneye_peripherals_daemon.py
+-rw-rw----  1 10183 1023    41104 Sep 14 13:12  oeneye_project_identity.pdf
+-rw-rw----  1 10183 1023    25314 Sep 21 07:51  oeneye_sdk_readme.pdf
+-rw-rw----  1 10183 1023    27099 Sep 24 08:21  oeneye_spec.pdf
+-rw-rw----  1 10183 1023     3046 Sep 25 14:21 'oeneye_specification(1).pdf'
+-rw-rw----  1 10183 1023     3046 Sep 25 14:16  oeneye_specification.pdf
+-rw-rw----  1 10183 1023    55996 Sep 22 12:06  oeneye_technical_reference.pdf
+-rw-rw----  1 10183 1023     6376 Sep 25 06:19  oeneyeaccounts.c
+-rwxrwx---  1 10183 1023    22061 Sep 25 12:17 'oeneyeasm(1) (1).pdf'
+-rw-rw----  1 10183 1023    22061 Sep 25 12:05 'oeneyeasm(1).pdf'
+-rw-rw----  1 10183 1023    32870 Sep 25 11:53  oeneyeasm.pdf
+-rw-rw----  1 10183 1023    10375 Sep 25 11:53  oeneyeasm.py
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  oeneyec
+-rw-rw----  1 10183 1023    18375 Sep 22 18:45  oeneyec-test.ximg
+-rw-rw----  1 10183 1023    27265 Sep 22 18:42  oeneyec.c
+-rw-rw----  1 10183 1023    22545 Sep 23 18:03  oeneyecomposer.pdf
+-rw-rw----  1 10183 1023     4496 Sep 23 18:02  oeneyecomposer.py
+-rwxrwx---  1 10183 1023     1646 Oct 13 21:53  oeneyecuda-1.0-1.0-rc1.rdf
+-rw-rw----  1 10183 1023      870 Oct 13 21:03  oeneyecuda-1.0-rc1.tar.gz.asc
+-rwxrwx---  1 10183 1023      870 Oct 13 21:21 'oeneyecuda-1.0-rc1.tar.gz.asc (1).pgp'
+-rwxrwx---  1 10183 1023      870 Oct 13 21:19  oeneyecuda-1.0-rc1.tar.gz.asc.pgp
+-rw-rw----  1 10183 1023     3607 Sep 25 06:16  oeneyekde-1.c
+-rw-rw----  1 10183 1023     7759 Sep 25 06:19  oeneyekde-2.c
+-rw-rw----  1 10183 1023     3056 Sep 25 06:11  oeneyekde.c
+-rw-rw----  1 10183 1023     6429 Sep 25 06:11  oeneyeorganizer.c
+-rwxrwx---  1 10183 1023     1684 Oct 20 08:00 'oeneyeos_1.04_all (1).deb'
+-rwxrwx---  1 10183 1023     1684 Oct 20 08:00  oeneyeos_1.04_all.deb
+-rwxrwx---  1 10183 1023     1224 Oct 20 10:51  oeneyeos_1.05_all.deb
+-rw-rw----  1 10183 1023     6034 Sep 25 06:19  oeneyepartmgr.c
+-rw-rw----  1 10183 1023    15941 Sep 21 11:39  oeneyepdf-1.c
+-rw-rw----  1 10183 1023    17335 Sep 21 11:39 'oeneyepdf-test(1).pdf'
+-rw-rw----  1 10183 1023    17335 Sep 21 11:39  oeneyepdf-test.pdf
+-rw-rw----  1 10183 1023     9837 Sep 21 11:39  oeneyepdf-test.txt
+-rw-rw----  1 10183 1023    15941 Sep 21 11:39  oeneyepdf.c
+-rw-rw----  1 10183 1023    21480 Sep 21 12:17  oeneyepdf.pdf
+-rw-rw----  1 10183 1023    28578 Sep 22 12:21  oeneyepdf_document.pdf
+-rw-rw----  1 10183 1023    21613 Sep 22 23:43  oeneyephraser.pdf
+-rw-rw----  1 10183 1023     4435 Sep 22 23:43  oeneyephraser.ts
+-rw-rw----  1 10183 1023    26124 Sep 20 18:45  oeneyesdk_lfn_erratum.pdf
+-rw-rw----  1 10183 1023    83125 Oct 24 13:17  og-cover.png
+-rw-rw----  1 10183 1023    68235 Sep 30 15:34  omq_all_256_glyphs.pdf
+-rw-rw----  1 10183 1023      469 Oct  9 20:25  omq_init.h
+-rw-rw----  1 10183 1023     7888 Oct  9 20:28  omq_name_parser
+-rw-rw----  1 10183 1023     2121 Oct  9 20:28  omq_name_parser.c
+-rw-rw----  1 10183 1023     5787 Sep 30 15:27 'omq_vector_as_8x16 (1).pdf'
+-rw-rw----  1 10183 1023     5787 Sep 30 15:27  omq_vector_as_8x16.pdf
+-rw-rw----  1 10183 1023    14599 Sep 30 15:25  omq_vector_as_8x16.svg
+-rw-rw----  1 10183 1023    42557 Oct  4 20:11  omqclang.pdf
+-rw-rw----  1 10183 1023    18229 Oct  4 20:11  omqclang.py
+-rw-rw----  1 10183 1023     1471 Sep 22 12:50  oneeyepdf_m3.pdf
+-rw-rw----  1 10183 1023     1233 Sep 22 12:37  oneeyepdf_spec.pdf
+-rw-rw----  1 10183 1023    51479 Aug 30 20:26  operator_diagram.pdf
+-rw-rw----  1 10183 1023   131620 Oct 17 21:40  orchestrator.ddc
+-rw-rw----  1 10183 1023     1549 Oct 17 18:31  orchestrator.gnd
+-rw-rw----  1 10183 1023     9920 Oct 17 21:40  orchestrator.log
+-rw-rw----  1 10183 1023    18376 Aug  7 14:14  orcid_application_summary.pdf
+-rw-rw----  1 10183 1023    22729 Aug  7 14:10  orcid_developer_config.pdf
+-rwxrwx---  1 10183 1023      511 Dec  3  2025  order-LE0850102.csv
+-rwxrwx---  1 10183 1023     5276 Oct 16 14:05 'organization_security_overview_alerts_Colegio-San-Caio_2026-10-16T14h03m38s (1).csv'
+-rwxrwx---  1 10183 1023     5276 Oct 16 14:03  organization_security_overview_alerts_Colegio-San-Caio_2026-10-16T14h03m38s.csv
+-rw-rw----  1 10183 1023    19746 Jul 17 07:25  para0_tachyonic_condensation.pdf
+-rw-rw----  1 10183 1023     1407 Oct  9 20:31  patch_oeneyeOS.py
+-rw-rw----  1 10183 1023    16575 Jul 27 13:10  patient_action_protocol.pdf
+-rwxrwx---  1 10183 1023     1751 May 16  2025  personalData-2025-05-16.csv
+-rwxrwx---  1 10183 1023    59167 May 16  2025  personalData-2025-05-16.pdf
+-rwxrwx---  1 10183 1023    28384 Mar 17  2026  phia_2026_03_17_215473519724448.txt
+-rwxrwx---  1 10183 1023      505 Oct  1 04:00  phia_2026_10_01_215476183476108.txt
+-rw-rw----  1 10183 1023    12604 Aug 16 15:25  placebo_research_proposal.pdf
+-rw-rw----  1 10183 1023    23901 Sep  7 16:42  planck_dagger_mapping.pdf
+-rwxrwx---  1 10183 1023   313783 Jan  7  2025  po-informatik.pdf
+-rwxrwx---  1 10183 1023  2871017 Nov 22 17:58 'potential-octo-garbanzo_listing-filled.csv at main '$'\302\267'' Colegio-San-Caio_potential-octo-garbanzo'
+-rwxrwx---  1 10183 1023  2871459 Nov 22 17:58 'potential-octo-garbanzo_listing.csv at main '$'\302\267'' Colegio-San-Caio_potential-octo-garbanzo'
+-rwxrwx---  1 10183 1023  2889563 Nov 24 17:38 'potential-octo-garbanzo_qxd.msix at main '$'\302\267'' Colegio-San-Caio_potential-octo-garbanzo'
+-rwxrwx---  1 10183 1023    19232 Jan  5  2025 'preview (1).pdf'
+-rwxrwx---  1 10183 1023    18931 May 28  2025 'preview (2).pdf'
+-rwxrwx---  1 10183 1023    66499 Dec 11  2024  preview.pdf
+-rwxrwx---  1 10183 1023   201048 Mar 26  2025 'prihlaska-drhc-en (1).docx'
+-rwxrwx---  1 10183 1023   201048 Mar 26  2025  prihlaska-drhc-en.docx
+-rw-rw----  1 10183 1023    16502 Aug 17 10:14  prime_filtration_program.pdf
+-rwxrwx---  1 10183 1023      943 Oct 17  2025  profile.json
+-rw-rw----  1 10183 1023   179273 Sep 16 16:50  proposal.pdf
+-rwxrwx---  1 10183 1023 18044757 Oct 27 14:57  qemu-arm64.zip
+-rwxrwx---  1 10183 1023     9723 Oct 23 19:51  qemu-clone-qr.png
+-rwxrwx---  1 10183 1023     9761 Oct 23 19:51  qemu-clone-qr.svg
+-rwxrwx---  1 10183 1023      557 May 20  2025  qs-abuze-app-sbom.yaml
+-rw-rw----  1 10183 1023    24444 Sep  7 17:05  quadruple_postulate_heisenberg.pdf
+-rw-rw----  1 10183 1023    17231 Jul 27 13:05  quantumthermostatic_3month_plan.pdf
+-rw-rw----  1 10183 1023    29579 Jul 27 12:54  quantumthermostatic_invention_profile.pdf
+-rwxrwx---  1 10183 1023     4731 Nov 24 17:51 'qxd (1).msix'
+-rwxrwx---  1 10183 1023     4731 Nov 25 14:05 'qxd (2).msix'
+-rw-rw----  1 10183 1023  1474560 Nov 26 12:59  qxd-boot.img
+-rw-rw----  1 10183 1023  1546240 Nov 26 12:59  qxd-boot.iso
+-rw-rw----  1 10183 1023    67584 Nov 26 13:01  qxd-cd.bin
+-rw-rw----  1 10183 1023       69 Nov 26 13:01  qxd-cd.cue
+-rw-rw----  1 10183 1023    67584 Nov 26 13:01  qxd-cd.iso
+drwxrws---  2 10183 1023     3452 Nov 25 14:08  qxd-msix
+drwxrws---  2 10183 1023     3452 Nov 25 14:14 'qxd-msix (1)'
+-rwxrwx---  1 10183 1023    20227 Nov 25 14:14 'qxd-msix (1).zip'
+drwxrws---  2 10183 1023     3452 Nov 25 14:56 'qxd-msix (2)'
+-rwxrwx---  1 10183 1023    20212 Nov 25 14:56 'qxd-msix (2).zip'
+-rwxrwx---  1 10183 1023    20222 Nov 25 14:08  qxd-msix.zip
+-rw-rw----  1 10183 1023    67584 Nov 26 12:59  qxd.iso
+-rwxrwx---  1 10183 1023     4731 Nov 24 17:41  qxd.msix
+-rw-rw----  1 10183 1023    55036 Sep 17 11:06  qxd_node_3_4.pdf
+-rw-rw----  1 10183 1023    28568 May 22  2026  r_R_Radial_Minimality_Lock.pdf
+-rw-rw----  1 10183 1023    13445 May 23  2026  radius0_todo_list.pdf
+-rwxrwx---  1 10183 1023     3752 Sep 29 12:24  rc_v04_specification.tex
+-rwxrwx---  1 10183 1023   828623 Feb 25  2025  rcpi-diploma-in-occupational-medicine-brochure.pdf
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  refs
+-rw-rw----  1 10183 1023  8388608 Sep 28 11:21  refs-oeneye.vhdx
+-rw-rw----  1 10183 1023        0 Oct  9 20:26  renders
+-rwxrwx---  1 10183 1023    51470 Oct 19 19:32  repository-open-graph-template.png
+-rw-rw----  1 10183 1023    28606 Sep 16 19:45  runtime_posix_spec.pdf
+-rw-rw----  1 10183 1023        0 Oct 17 22:47  sandbox_box.py
+-rw-rw----  1 10183 1023    26104 Sep  7 16:46  schrodinger_3d_macro.pdf
+-rw-rw----  1 10183 1023    25367 Sep  7 16:44  schrodinger_3d_planck.pdf
+-rwxrwx---  1 10183 1023   220656 Apr  9  2025  se-25-0124.pdf
+-rwxrwx---  1 10183 1023   163135 Apr  9  2025  se-25-0125.pdf
+-rw-rw----  1 10183 1023   140054 May 18  2026  sealed_neutral_algebra.pdf
+-rwxrwx---  1 10183 1023   307560 Oct 23  2024  serafe-576783-en-1712224903.pdf
+-rw-rw----  1 10183 1023        0 Oct  9 20:26  short
+-rw-rw----  1 10183 1023    25339 Aug 17 10:15  sieve_formal_notation.pdf
+-rw-rw----  1 10183 1023    21226 Aug 17 10:14  sieve_pi_report.pdf
+-rw-rw----  1 10183 1023     1860 Oct  8 12:12  sigma_0b_jc.pdf
+drwxrws---  2 10183 1023     3452 Oct 13 22:15  src
+-rwxrwx---  1 10183 1023   142472 Nov 26  2024  ss-5.pdf
+-rwxrwx---  1 10183 1023       15 May 18  2026  standard_model.pdf
+-rw-rw----  1 10183 1023  2115744 Jul 23 10:03  star.docx
+-rw-rw----  1 10183 1023    29924 May 29  2026  statement_of_purpose.pdf
+-rw-rw----  1 10183 1023    24058 Jun  1 12:01  statement_of_purpose_final_v12.pdf
+-rw-rw----  1 10183 1023    25423 May 31  2026  statement_of_purpose_final_v2.pdf
+-rw-rw----  1 10183 1023        0 Oct  9 20:27  styled
+-rwxrwx---  1 10183 1023    18527 Nov 19 22:57 'submission (1).pdf'
+-rw-rw----  1 10183 1023    22094 Nov 22 15:31 'submission (2).pdf'
+-rw-rw----  1 10183 1023    18512 Aug 20 23:20  submission.pdf
+-rw-rw----  1 10183 1023    16641 Sep 22 17:50  sufficient-1.pdf
+-rw-rw----  1 10183 1023    15563 Sep 22 17:48  sufficient.pdf
+-rw-rw----  1 10183 1023    17708 Sep 22 17:57  sufficient_connected.pdf
+-rw-rw----  1 10183 1023     1534 Oct 20 02:59  system_manifest.html
+drwxrws---  3 10183 1023     3452 Oct  1 14:41  terminal_mosfetq_complete_bundle
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  termuxDB
+-rw-rw----  1 10183 1023      344 Oct 10 11:30  test.png
+-rw-rw----  1 10183 1023   196616 Oct 27 10:57  test.qcow2
+-rw-rw----  1 10183 1023    22247 Sep 19 12:40  test_dos.pdf
+-rw-rw----  1 10183 1023     4348 Sep 19 12:40  test_dos.py
+-rw-rw----  1 10183 1023     4052 Oct  5 00:28  test_oeneye.pdf
+-rw-rw----  1 10183 1023    26815 Sep  7 16:52  thermal_planck_mapping.pdf
+-rw-rw----  1 10183 1023    26608 Aug 19 20:16  trex_bribery_app.pdf
+-rwxrwx---  1 10183 1023  1421953 Dec  8  2024  tui04_2004.pdf
+-rwxrwx---  1 10183 1023   116939 Mar 20  2025 'u.s._federal_courts_circuit_map (1).pdf'
+-rwxrwx---  1 10183 1023   116939 Mar 20  2025  u.s._federal_courts_circuit_map.pdf
+-rw-rw----  1 10183 1023    25868 Sep  7 16:47  unified_planck_schrodinger.pdf
+-rw-rw----  1 10183 1023    17746 Aug  6 08:53  utm_guide.pdf
+-rwxrwx---  1 10183 1023   157127 Nov 26  2024  v45n11p29.pdf
+-rw-rw----  1 10183 1023    29065 Aug 24 18:37  vDOS_Specification.pdf
+-rw-rw----  1 10183 1023    20842 Oct  4 19:28  verify_random.pdf
+-rw-rw----  1 10183 1023     3991 Oct  4 19:10  verify_random.py
+-rwxrwx---  1 10183 1023   166102 Jun 26 18:09  vordruck_latinum_greacum_merkblatt_antrag.pdf
+-rw-rw----  1 10183 1023    28974 Sep 11 12:24  wavelength_heisenberg_doppler_tensor.pdf
+-rwxrwx---  1 10183 1023      559 Oct 12 00:58  wiki-mediawiki.sh
+drwxrws---  3 10183 1023     3452 Oct 17 16:59  workshop
+-rw-rw----  1 10183 1023  1474560 Oct 17 23:55  workshop.img
+-rw-rw----  1 10183 1023        0 Oct 18 13:56  workshop_assembled.img
+-rw-rw----  1 10183 1023    22228 Aug 16 22:35  xtitin_framework.pdf
+-rw-rw----  1 10183 1023    22042 Sep  7 16:56  zenodo_deposition_record.pdf
+-rw-rw----  1 10183 1023    21021 Sep  7 17:25  zenodo_final_record.pdf
+-rw-rw----  1 10183 1023    20841 Sep  7 17:09  zenodo_quadruple_record.pdf
+-rw-rw----  1 10183 1023     2756 Sep 25 14:30  zenodo_reference_manifest.pdf
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_58_53 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_58_55 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_58_57 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_58_58 PM (1).pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_58_58 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_59_25 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_59_28 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_59_29 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_59_30 PM.pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_59_31 PM (1).pdf'
+-rwxrwx---  1 10183 1023    11336 Mar 25  2026 'zusammenfassung-3_25_2026_2_59_31 PM.pdf'
+-rwxrwx---  1 10183 1023    10898 Mar 26  2026 'zusammenfassung-3_26_2026_7_30_37 PM.pdf'
+-rwxrwx---  1 10183 1023    10898 Mar 26  2026 'zusammenfassung-3_26_2026_7_30_40 PM.pdf'
+-rwxrwx---  1 10183 1023    10898 Mar 26  2026 'zusammenfassung-3_26_2026_7_30_45 PM.pdf'
+-rwxrwx---  1 10183 1023    10898 Mar 26  2026 'zusammenfassung-3_26_2026_7_30_52 PM.pdf'
+-rwxrwx---  1 10183 1023    10898 Mar 26  2026 'zusammenfassung-3_26_2026_7_31_05 PM.pdf'
+-rwxrwx---  1 10183 1023    10898 Mar 26  2026 'zusammenfassung-3_26_2026_7_31_07 PM.pdf'
+-rwxrwx---  1 10183 1023    13283 Mar  2  2026 'zusammenfassung-3_2_2026_12_29_31 PM.pdf'
+-rwxrwx---  1 10183 1023   229270 Nov 24  2024 ''$'\303\204''ApprO_2002.pdf'
+-rw-rw----  1 10183 1023    57865 Sep 23 06:20 ''$'\342\200\252''Kai KETELHUT'$'\342\200\254'' - '$'\342\200\252''Google Scholar'$'\342\200\254''.pdf'
+Process Group PGID: 24856
+</untrusted_context>

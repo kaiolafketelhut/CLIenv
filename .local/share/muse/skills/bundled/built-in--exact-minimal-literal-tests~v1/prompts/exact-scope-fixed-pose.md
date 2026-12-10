@@ -1,0 +1,1 @@
+Build exactly what was described, nothing more. An object described as sitting, resting, or placed must be motionless by default: no rotation about any axis — vertical/yaw rotation counts even if its base stays flush — no tilt, drop, or drift, and no toggle enabling such motion, unless movement was asked for. Add no unrequested controls, presets, search, or panels.

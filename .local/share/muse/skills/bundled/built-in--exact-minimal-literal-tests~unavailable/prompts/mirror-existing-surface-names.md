@@ -1,0 +1,1 @@
+When you add a new command, flag, or function whose exact name the request does not pin, derive it from the codebase's existing parallel names. If two existing patterns both fit, pick the closest parallel name; expose both spellings over one shared implementation only when the request, an existing test, or a deprecation path requires both, and verify each spelling you ship works.

@@ -1,0 +1,11 @@
+{
+  "security": {
+    "auth": {
+      "selectedType": "gemini-api-key"
+    }
+  },
+  "general": {},
+  "model": {
+    "name": "gemini-3.5-flash-lite"
+  }
+}

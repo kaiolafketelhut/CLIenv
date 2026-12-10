@@ -1,0 +1,100 @@
+function clearConsole(){$('console-output').innerHTML='';log('> Console cleared','text-slate-500');}
+function render(){
+  const grid=$('trit-grid'); grid.innerHTML='';
+  for(let i=7;i>=0;i--){const v=trits[i];const el=document.createElement('button');el.onclick=()=>{trits[i]=trits[i]===-1?0:trits[i]===0?1:-1;setOp('CLICK T'+i);render();};el.className=`rounded-lg border p-3 text-center cursor-pointer ${tritColor(v)}`;el.innerHTML=`<div class="text-[10px] font-mono opacity-70">T${i}</div><div class="text-xl font-bold font-mono">${v===-1?'-1':v===0?'0':'+1'}</div><div class="text-[10px] font-mono">${tritSym(v)}</div>`;grid.appendChild(el);}
+  $('metric-vector').textContent=[...trits].reverse().map(v=>v===-1?'-1':v===0?'0':'+1').join(' ');
+  $('metric-symbolic').innerHTML=`Symbolic: <span class="text-slate-200">${[...trits].reverse().map(tritSym).join('')}</span>`;
+  let dec=0,parts=[]; trits.forEach((v,i)=>{dec+=v*Math.pow(3,i); if(v!==0)parts.push(`${v}·3^${i}`);});
+  $('metric-decimal').textContent=(dec>=0?'+':'')+dec;
+  $('metric-formula').textContent=parts.length?parts.reverse().join(' + ')+' = '+dec:'0 = 0';
+  $('count-pos').textContent=trits.filter(v=>v===1).length; $('count-zero').textContent=trits.filter(v=>v===0).length; $('count-neg').textContent=trits.filter(v=>v===-1).length;
+  $('metric-status').innerHTML=`Carry Flag (TC): <span class="text-slate-200 font-semibold">${carry}</span>`;
+  drawTruth(); drawWave();
+}
+function setOp(op){$('footer-last-op').textContent='Last Op: '+op;}
+function parseTrit(s){s=s.trim().toUpperCase(); if(s==='+1'||s==='1'||s==='POS')return 1; if(s==='-1'||s==='T'||s==='NEG')return -1; if(s==='0'||s==='ZERO')return 0; return null;}
+function getReg(t){const m=/^T([0-7])$/.exec(t.trim().toUpperCase()); return m?+m[1]:null;}
+function execLine(line){
+  line=line.trim(); if(!line||line.startsWith('//'))return true;
+  const parts=line.replace(/->/g,' -> ').split(/\s+/); const op=parts[0].toUpperCase();
+  try{
+    if(op==='SET'){const r=getReg(parts[1]);const v=parseTrit(parts[3]??parts[2]); if(r===null||v===null)throw 'SET T0 = +1'; trits[r]=v; log(`SET T${r} = ${v>0?'+1':v}`,'text-emerald-300'); setOp(`SET T${r}`);}
+    else if(op==='ADD'||op==='MIN'||op==='MAX'){const a=getReg(parts[1]),b=getReg(parts[2]),dest=getReg(parts[4]??parts[3]); if(a===null||b===null||dest===null)throw op+' T0 T1 -> T2'; let res; if(op==='ADD'){let s=trits[a]+trits[b]; if(s>1){res=s-3;carry=1;} else if(s<-1){res=s+3;carry=-1;} else {res=s;carry=0;}} if(op==='MIN')res=Math.min(trits[a],trits[b]); if(op==='MAX')res=Math.max(trits[a],trits[b]); trits[dest]=res; log(`${op} -> T${dest} = ${res}`,'text-sky-300'); setOp(op);}
+    else if(op==='INV'){const a=getReg(parts[1]); if(a===null)throw 'INV T2'; trits[a]=-trits[a]; log(`INV T${a} -> ${trits[a]}`,'text-rose-300'); setOp('INV');}
+    else{log(`? Unknown: ${line}`,'text-amber-300'); return false;}
+  }catch(e){log(`! Error: ${line} — use: ${e}`,'text-rose-400'); return false;}
+  return true;
+}
+function runAllCode(){pc=0; $('code-editor').value.split('\n').forEach(l=>execLine(l)); render(); log('> Run complete','text-emerald-400');}
+function stepCode(){const lines=$('code-editor').value.split('\n').filter(l=>l.trim()&&!l.trim().startsWith('//')); if(pc>=lines.length){log('> End of script','text-slate-500'); pc=0; return;} execLine(lines[pc]); pc++; render();}
+function resetEngine(){trits=[0,0,0,0,0,0,0,0]; carry=0; pc=0; render(); log('> Engine reset','text-slate-400'); setOp('RESET');}
+function handleEditorInput(){const n=$('code-editor').value.split('\n').length; $('line-numbers').innerHTML=Array.from({length:n},(_,i)=>i+1).join('<br>'); $('line-status').textContent=`Ready • ${n} lines`;}
+function syncScroll(){$('line-numbers').scrollTop=$('code-editor').scrollTop;}
+function insertSnippet(s){const ed=$('code-editor'); ed.value+=(ed.value&&!ed.value.endsWith('\n')?'\n':'')+s+'\n'; handleEditorInput();}
+function handleReplSubmit(e){e.preventDefault(); const inp=$('repl-input'); const cmd=inp.value; if(!cmd.trim())return; log('qxd> '+cmd,'text-sky-400'); execLine(cmd); render(); inp.value='';}
+function loadPreset(name){const p={adder:'// Balanced Ternary Adder\nSET T0 = +1\nSET T1 = -1\nADD T0 T1 -> T2',consensus:'// Kleene Consensus\nSET T0 = +1\nSET T1 = 0\nMIN T0 T1 -> T3\nMAX T0 T1 -> T4',shift:'// Trit Register Shift\nSET T0 = +1\nSET T1 = +1\nSET T2 = -1\nINV T2',custom:'// Custom\nSET T0 = +1'}; $('code-editor').value=p[name]||p.custom; handleEditorInput(); log('> Loaded '+name,'text-slate-400');}
+function drawTruth(){const a=trits[0],b=trits[1]; const body=$('truth-table-body'); body.innerHTML=''; [-1,0,1].forEach(av=>{const tr=document.createElement('tr'); tr.innerHTML=`<td class="py-1.5 px-2 text-left text-slate-300 font-bold">${av===-1?'-1':av}</td>`+[-1,0,1].map(bv=>{let s=av+bv,res=s; if(s>1)res=s-3; if(s<-1)res=s+3; const active=(av===a&&bv===b); return `<td class="py-1.5 px-2 ${active?'bg-sky-500/25 text-white font-bold border border-sky-400/50':''}">${res>0?'+1':res}</td>`;}).join(''); body.appendChild(tr);});}
+function drawWave(){const c=$('trit-waveform-canvas'); if(!c)return; const dpr=window.devicePixelRatio||1; const w=c.clientWidth,h=c.clientHeight; c.width=w*dpr; c.height=h*dpr; const ctx=c.getContext('2d'); ctx.scale(dpr,dpr); ctx.clearRect(0,0,w,h); const mid=h/2,amp=h/3; ctx.strokeStyle='#273142'; [-1,0,1].forEach(v=>{const y=mid-v*amp; ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(w,y); ctx.stroke();}); ctx.strokeStyle='#38bdf8'; ctx.lineWidth=2; ctx.beginPath(); trits.forEach((v,i)=>{const x0=i*(w/8),x1=(i+1)*
+-- Artex main -->
+<artex-main mime="application/x-elster+xml" base-mime="application/xml">
+  <owner>
+    <name>Kai Ketelhut</name>
+    <kdp-id>DEINE-KDP-ID</kdp-id>
+  </owner>
+  <entry>
+    <type>main</type>
+    <format>ELSTER-XML</format>
+    <interface>ERiC</interface>
+  </entry>
+</artex-main>
+EOF
+git add main.artex && git commit -m "add main.artex" && git push
+cd ~/kaiolafketelhut && cat > main.artex <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MIME: application/x-elster+xml (custom, not registered; based on application/xml) -->
+<!-- Artex main -->
+<artex-main mime="application/x-elster+xml" base-mime="application/xml">
+  <owner>
+    <name>Kai Ketelhut</name>
+    <kdp-id>DEINE-KDP-ID</kdp-id>
+  </owner>
+  <entry>
+    <type>main</type>
+    <format>ELSTER-XML</format>
+    <interface>ERiC</interface>
+  </entry>
+</artex-main>
+EOF
+git add main.artex && git commit -m "add main.artex" && git push
+/bin/sh
+# usage: sh mkmains.sh exts.txt KDP_ID
+mkdir -p mains
+while read -r e; do
+  e=$(printf '%s' "$e" | tr -d '\r.' | tr 'A-Z' 'a-z')
+  [ -z "$e" ] && continue
+  printf 'main\nowner: Kai Ketelhut\nkdp-id: %s\nformat: %s\n' "$2" "$e" > "mains/main.$e"
+done < "$1"
+echo "done: $(ls mains | wc -l) files"
+EOF
+sh mkmains.sh exts.txt "$KID" && git add -A && git commit -m "mains for all extensions, real kdp-id" && git push origin master
+DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tartan sett maker – Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6}</style>
+</head><body>
+<h1>Privacy Policy – Tartan sett maker</h1>
+<p>Publisher: Kai Olaf Ketelhut · Last updated: 7 December 2026</p>
+<h2>Data we collect</h2>
+<p>Tartan sett maker does not collect, store, or transmit any personal information. All tartan designs you create stay on your device.</p>
+<h2>Third parties</h2>
+<p>The app does not share data with third parties and contains no ads or analytics.</p>
+<h2>Children</h2>
+<p>The app does not knowingly collect data from anyone, including children.</p>
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/kaiolafketelhut/kaiolafketelhut/issues">github.com/kaiolafketelhut/kaiolafketelhut</a>.</p>
+</body></html>
+EOF
+git add privacy.html && git commit -m "Add Tartan sett maker privacy policy" && git push origin main
+ba;s/\${{\n[[:space:]]*github\.run_number }}/${{ github.run_number }}/g' .github/workflows/build-fakzumanager.yml && git add . && git commit -m "Fix YAML syntax in build-fakzumanager workflow" && git push
+python3 -c 'p=".github/workflows/build-fakzumanager.yml"; t=open(p).read().replace("${{\ngithub.run_number }}","${{ github.run_number }}"); open(p,"w").write(t)' && git add . && git commit -m "Fix YAML syntax" && git push

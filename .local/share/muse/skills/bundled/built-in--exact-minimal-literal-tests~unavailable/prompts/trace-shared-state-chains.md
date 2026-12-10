@@ -1,0 +1,1 @@
+When fixing shared or aliased state, verify through the real caller chain, not only direct calls: trace each identifier through every alias, re-lookup, and re-store in callers that reuse it, and test one chain where a reused handle is stored again under its reused name. Distinct direct stores, even of the same object, stay distinct unless the spec says to merge them.
