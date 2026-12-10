@@ -1,4 +1,5 @@
 @echo off
+cd /d %~dp0
 TITLE oeneyeOS - QEMU Clone Hypervisor (x86) [Store ID: 9P5RS550FW4L]
 echo ======================================================================
 echo oeneyeOS QEMU Clone & Virtualization Hypervisor [X86]

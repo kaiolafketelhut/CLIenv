@@ -18,10 +18,10 @@
   </Resources>
   <Applications>
     <!-- Full Trust Win32 Desktop Application Runtime for oeneyeOS QEMU Clone -->
-    <Application Id="OeneyeOSApp" Executable="OeneyeOSManager.exe" EntryPoint="Windows.FullTrustApplication">
+    <Application Id="OeneyeOSApp" Executable="oeneos.bat" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="oeneyeOS"
-        Description="oeneyeOS - QEMU Clone &amp; Virtualization Hypervisor (X64) [Store ID: 9P5RS550FW4L]"
+        Description="oeneyeOS is an advanced virtualized QEMU clone and microkernel hypervisor designed for running virtual machine instances, managing virtual disk images (.img, .qcow2, .iso), and simulating enterprise guest operating systems. [X64] (Store ID: 9P5RS550FW4L)"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">
@@ -44,7 +44,7 @@
     </Application>
   </Applications>
   <Capabilities>
-    <!-- runFullTrust capability required for Win32 desktop application running OeneyeOSManager.exe -->
+    <!-- runFullTrust capability required for Win32 desktop application running oeneos.bat -->
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
 </Package>

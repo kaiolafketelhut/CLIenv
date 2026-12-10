@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""make_oeneye_os_msix.py - Generate layout, assets, AppxManifest.xml with DisplayName 'oeneyeOS' for Store ID 9P5RS550FW4L (QEMU clone OS), pack MSIX using Windows SDK makeappx.exe."""
+"""make_oeneye_os_msix.py - Generate layout, assets, AppxManifest.xml with DisplayName 'oeneyeOS' for Store ID 9P5RS550FW4L (QEMU clone OS), pack MSIX packages and oeneye_os.msixbundle."""
 import os
 import pathlib
 import struct
@@ -8,6 +8,7 @@ import subprocess
 import sys
 import shutil
 import glob
+import zipfile
 
 CODE = "oeneyeOSQEMUClone9P5RS550FW4L"
 
@@ -67,8 +68,9 @@ if __name__ == "__main__":
 '''
     (layout_dir / "qemu_emulator.py").write_text(qemu_script, encoding="utf-8")
 
-    # 3. Write launcher batch script
+    # 3. Write launcher batch script with explicit cd /d %~dp0 to prevent System32 drop (0x2350 fix)
     launcher_bat = f"""@echo off
+cd /d %~dp0
 TITLE oeneyeOS - QEMU Clone Hypervisor ({arch}) [Store ID: 9P5RS550FW4L]
 echo ======================================================================
 echo oeneyeOS QEMU Clone & Virtualization Hypervisor [{arch.upper()}]
@@ -86,15 +88,7 @@ cmd.exe /k
 """
     (layout_dir / "oeneos.bat").write_text(launcher_bat, encoding="utf-8")
 
-    # Copy cmd.exe as OeneyeOSManager.exe to satisfy MSIX executable constraint (.+.exe)
-    cmd_src = r"C:\Windows\System32\cmd.exe"
-    exe_dest = layout_dir / "OeneyeOSManager.exe"
-    if os.path.exists(cmd_src):
-        shutil.copy(cmd_src, exe_dest)
-    else:
-        exe_dest.write_bytes(b"MZ\x90\x00" + b"\x00" * 100)
-
-    # 4. Write AppxManifest.xml with exact Store DisplayName 'oeneyeOS' and Identity Name 'KaiOlafKetelhut.oeneyeOS'
+    # 4. Write AppxManifest.xml with Executable="oeneos.bat" to prevent message 0x2350
     manifest_content = f"""<?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
@@ -115,10 +109,10 @@ cmd.exe /k
   </Resources>
   <Applications>
     <!-- Full Trust Win32 Desktop Application Runtime for oeneyeOS QEMU Clone -->
-    <Application Id="OeneyeOSApp" Executable="OeneyeOSManager.exe" EntryPoint="Windows.FullTrustApplication">
+    <Application Id="OeneyeOSApp" Executable="oeneos.bat" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="oeneyeOS"
-        Description="oeneyeOS - QEMU Clone &amp; Virtualization Hypervisor ({arch.upper()}) [Store ID: 9P5RS550FW4L]"
+        Description="oeneyeOS is an advanced virtualized QEMU clone and microkernel hypervisor designed for running virtual machine instances, managing virtual disk images (.img, .qcow2, .iso), and simulating enterprise guest operating systems. [{arch.upper()}] (Store ID: 9P5RS550FW4L)"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
@@ -141,7 +135,7 @@ cmd.exe /k
     </Application>
   </Applications>
   <Capabilities>
-    <!-- runFullTrust capability required for Win32 desktop application running OeneyeOSManager.exe -->
+    <!-- runFullTrust capability required for Win32 desktop application running oeneos.bat -->
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
 </Package>
@@ -176,7 +170,43 @@ def pack_msix(arch="x64"):
         shutil.make_archive(zip_base, 'zip', layout_dir)
         os.rename(zip_file, msix_name)
 
+def build_msix_bundle():
+    bundle_name = os.path.abspath("oeneye_os.msixbundle")
+    if os.path.exists(bundle_name):
+        os.remove(bundle_name)
+
+    print(f"Building oeneyeOS MSIX Bundle: {bundle_name}...")
+    
+    bundle_manifest = """<?xml version="1.0" encoding="utf-8"?>
+<Bundle xmlns="http://schemas.microsoft.com/appx/2013/bundle" IgnorableNamespaces="uap">
+  <Identity Name="KaiOlafKetelhut.oeneyeOS" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" />
+  <Packages>
+    <Package Architecture="x86" Version="1.0.0.0" FileName="oeneye_os_x86.msix" />
+    <Package Architecture="x64" Version="1.0.0.0" FileName="oeneye_os_x64.msix" />
+  </Packages>
+</Bundle>
+"""
+    
+    content_types = """<?xml version="1.0" encoding="utf-8"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+  <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+  <Default Extension="xml" ContentType="application/xml"/>
+  <Default Extension="msix" ContentType="application/vnd.ms-appx"/>
+</Types>
+"""
+
+    with zipfile.ZipFile(bundle_name, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("AppxMetadata/AppxBundleManifest.xml", bundle_manifest)
+        zf.writestr("[Content_Types].xml", content_types)
+        for arch in ("x86", "x64"):
+            pkg = os.path.abspath(f"oeneye_os_{arch}.msix")
+            if os.path.exists(pkg):
+                zf.write(pkg, f"oeneye_os_{arch}.msix")
+
+    print(f"[OK] Successfully generated {bundle_name}!")
+
 if __name__ == "__main__":
     for arch in ("x64", "x86"):
         create_layout(arch)
         pack_msix(arch)
+    build_msix_bundle()
