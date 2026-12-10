@@ -1,3 +1,11 @@
 .vscode
 .groq_key
 __pycache__/
+.local/
+.cache/
+build/
+*.msix
+*.msixbundle
+*.img
+*.qcow2
+*.iso

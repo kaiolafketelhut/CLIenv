@@ -1,1 +1,0 @@
-When a streaming interface lets the caller omit pacing or count, do not burst back-to-back or require those fields: pace every stream server-side by default at ~20/s (~50 ms apart, first sample promptly) — finite and unbounded, however invoked — and verify with a bare request specifying neither, timing arrivals.
