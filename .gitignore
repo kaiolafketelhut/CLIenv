@@ -9,3 +9,11 @@ build/
 *.img
 *.qcow2
 *.iso
+.local/
+.cache/
+build/
+*.msix
+*.msixbundle
+*.img
+*.qcow2
+*.iso
