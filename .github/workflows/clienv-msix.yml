@@ -1,4 +1,4 @@
-name: CLIenv MSIX Build & Package
+name: CIenv MSIX Build & Package
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  build-clienv-msix:
+  build-cienv-msix:
     runs-on: windows-latest
     steps:
       - name: Checkout repository
@@ -19,17 +19,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build & Pack MSIX with Python and Windows SDK makeappx
+      - name: Build & Pack CIenv MSIX Packages & Bundle
         run: |
-          python make_gemini_cli_msix.py --pack
+          python make_gemini_cli_msix.py
 
       - name: Verify generated MSIX packages
         shell: pwsh
         run: |
-          Get-ChildItem "CLIenv_*.msix" | Format-Table Name, Length, LastWriteTime
+          Get-ChildItem "CIenv_*.msix", "CIenv.msixbundle" | Format-Table Name, Length, LastWriteTime
 
       - name: Upload MSIX Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: CLIenv-MSIX-Packages
-          path: CLIenv_*.msix
+          name: CIenv-MSIX-Packages
+          path: |
+            CIenv_*.msix
+            CIenv.msixbundle
