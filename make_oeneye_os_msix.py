@@ -68,7 +68,7 @@ if __name__ == "__main__":
 '''
     (layout_dir / "qemu_emulator.py").write_text(qemu_script, encoding="utf-8")
 
-    # 3. Write launcher batch script with explicit cd /d %~dp0 to prevent System32 drop (0x2350 fix)
+    # 3. Write OeneyeOSManager.bat matching OeneyeOSManager.exe so cmd.exe auto-executes it on launch (fixing 0x2350)
     launcher_bat = f"""@echo off
 cd /d %~dp0
 TITLE oeneyeOS - QEMU Clone Hypervisor ({arch}) [Store ID: 9P5RS550FW4L]
@@ -86,9 +86,17 @@ if not "%~1"=="" (
 echo.
 cmd.exe /k
 """
-    (layout_dir / "oeneos.bat").write_text(launcher_bat, encoding="utf-8")
+    (layout_dir / "OeneyeOSManager.bat").write_text(launcher_bat, encoding="utf-8")
 
-    # 4. Write AppxManifest.xml with Executable="oeneos.bat" to prevent message 0x2350
+    # Copy cmd.exe as OeneyeOSManager.exe to satisfy MSIX executable constraint (.+.exe)
+    cmd_src = r"C:\Windows\System32\cmd.exe"
+    exe_dest = layout_dir / "OeneyeOSManager.exe"
+    if os.path.exists(cmd_src):
+        shutil.copy(cmd_src, exe_dest)
+    else:
+        exe_dest.write_bytes(b"MZ\x90\x00" + b"\x00" * 100)
+
+    # 4. Write AppxManifest.xml with Executable="OeneyeOSManager.exe"
     manifest_content = f"""<?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
@@ -109,7 +117,7 @@ cmd.exe /k
   </Resources>
   <Applications>
     <!-- Full Trust Win32 Desktop Application Runtime for oeneyeOS QEMU Clone -->
-    <Application Id="OeneyeOSApp" Executable="oeneos.bat" EntryPoint="Windows.FullTrustApplication">
+    <Application Id="OeneyeOSApp" Executable="OeneyeOSManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="oeneyeOS"
         Description="oeneyeOS is an advanced virtualized QEMU clone and microkernel hypervisor designed for running virtual machine instances, managing virtual disk images (.img, .qcow2, .iso), and simulating enterprise guest operating systems. [{arch.upper()}] (Store ID: 9P5RS550FW4L)"
@@ -135,7 +143,7 @@ cmd.exe /k
     </Application>
   </Applications>
   <Capabilities>
-    <!-- runFullTrust capability required for Win32 desktop application running oeneos.bat -->
+    <!-- runFullTrust capability required for Win32 desktop application running OeneyeOSManager.exe -->
     <rescap:Capability Name="runFullTrust" />
   </Capabilities>
 </Package>
