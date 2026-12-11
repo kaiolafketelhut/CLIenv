@@ -1,0 +1,61 @@
+; MAIN.MUI - Multi-Language User Interface (MUI) Resource Descriptor
+; Target Suite: CIenv & Oeneye Kernel Utilities
+; Publisher: Kai Olaf Ketelhut (CN=88544420-228E-4D31-8839-1D4CADF99C43)
+; Store ID: 9PHKHVVS7NHN
+
+[Metadata]
+FormatVersion=1.0.0.0
+DefaultLanguage=en-US
+Author=Kai Olaf Ketelhut
+TargetProduct=CIenv
+GeneratedDate=2026-12-10
+
+[SupportedLanguages]
+en-US=English (United States)
+de-DE=German (Germany)
+fr-FR=French (France)
+es-ES=Spanish (Spain)
+
+[Strings.en-US]
+AppTitle=CIenv 64-bit Boot Box Launcher
+PublisherName=Kai Olaf Ketelhut
+StoreId=9PHKHVVS7NHN
+LauncherPrompt=Select environment to boot:
+Native64Option=[1] Launch 64-bit CLI Environment (x64 Native)
+Compat32Option=[2] Launch 32-bit CLI Environment (x86 Compatibility Box)
+ExitOption=[3] Exit Boot Box
+StatusRunningNative=Running on native 64-bit host with 32/64 app compatibility layer.
+StatusRunning32=Running on 32-bit (x86) host environment.
+
+[Strings.de-DE]
+AppTitle=CIenv 64-Bit Boot-Box-Starter
+PublisherName=Kai Olaf Ketelhut
+StoreId=9PHKHVVS7NHN
+LauncherPrompt=Wählen Sie die zu startende Umgebung:
+Native64Option=[1] 64-Bit CLI-Umgebung starten (x64 Nativ)
+Compat32Option=[2] 32-Bit CLI-Kompatibilitätsbox starten (x86)
+ExitOption=[3] Boot-Box beenden
+StatusRunningNative=Läuft auf nativem 64-Bit-Host mit 32/64-Bit-App-Kompatibilitätsschicht.
+StatusRunning32=Läuft in einer 32-Bit (x86) Host-Umgebung.
+
+[Strings.fr-FR]
+AppTitle=CIenv Lanceur de Boîte de Démarrage 64-bit
+PublisherName=Kai Olaf Ketelhut
+StoreId=9PHKHVVS7NHN
+LauncherPrompt=Sélectionnez l'environnement à démarrer :
+Native64Option=[1] Lancer l'environnement CLI 64-bit (x64 Natif)
+Compat32Option=[2] Lancer la boîte de compatibilité CLI 32-bit (x86)
+ExitOption=[3] Quitter la boîte de démarrage
+StatusRunningNative=Exécution sur hôte natif 64-bit avec couche de compatibilité 32/64.
+StatusRunning32=Exécution dans un environnement hôte 32-bit (x86).
+
+[Strings.es-ES]
+AppTitle=CIenv Lanzador de Caja de Inicio de 64 bits
+PublisherName=Kai Olaf Ketelhut
+StoreId=9PHKHVVS7NHN
+LauncherPrompt=Seleccione el entorno para iniciar:
+Native64Option=[1] Iniciar entorno CLI de 64 bits (x64 Nativo)
+Compat32Option=[2] Iniciar caja de compatibilidad CLI de 32 bits (x86)
+ExitOption=[3] Salir de la caja de inicio
+StatusRunningNative=Ejecutándose en host nativo de 64 bits con capa de compatibilidad 32/64.
+StatusRunning32=Ejecutándose en entorno host de 32 bits (x86).
