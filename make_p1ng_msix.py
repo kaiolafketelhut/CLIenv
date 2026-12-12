@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-make_p1ng_msix.py - Generate x64 and x86 layouts, pack Partner Center-compliant MSIX packages,
+make_p1ng_msix.py - Generate x64 and x86 layouts, pack Partner Center-compliant MSIX packages (v1.1.0.0),
 build unified MSIX Bundle (p1ng.msixbundle), and create an interactive boot box runner for p1ng.
 Store ID: 9N345CMT5TG1
 Publisher: Kai Olaf Ketelhut (CN=88544420-228E-4D31-8839-1D4CADF99C43)
 PFN: KaiOlafKetelhut.p1ng_qj63ffjeq4c9p
+Version: 1.1.0.0
 
 DESCRIPTION & FULL TRUST REMARK:
 - Description: Custom Network Ping Utility (ICMP/TCP) providing high-performance network diagnostics.
@@ -62,9 +63,9 @@ def create_layout(arch="x64"):
 
     # 3. Write launcher batch script
     launcher_bat = f"""@echo off
-TITLE p1ng - Custom Network Ping Utility ({arch}) [Store ID: 9N345CMT5TG1]
+TITLE p1ng - Custom Network Ping Utility ({arch}) [Store ID: 9N345CMT5TG1 v1.1.0.0]
 echo ======================================================================
-echo p1ng - Custom Network Ping Utility Suite [{arch.upper()}]
+echo p1ng - Custom Network Ping Utility Suite [{arch.upper()}] v1.1.0.0
 echo Store ID: 9N345CMT5TG1 ^| Publisher: Kai Olaf Ketelhut
 echo PFN: KaiOlafKetelhut.p1ng_qj63ffjeq4c9p
 echo ======================================================================
@@ -99,7 +100,7 @@ cmd.exe /k
          IgnorableNamespaces="uap rescap">
   <Identity Name="KaiOlafKetelhut.p1ng"
             Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43"
-            Version="1.0.0.0"
+            Version="1.1.0.0"
             ProcessorArchitecture="{arch}" />
   <Properties>
     <DisplayName>p1ng</DisplayName>
@@ -116,7 +117,7 @@ cmd.exe /k
     <Application Id="p1ngApp" Executable="P1ngManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="p1ng"
-        Description="Custom Network Ping Utility (ICMP/TCP) ({arch.upper()}) (Store ID: 9N345CMT5TG1) - Full Trust Network Diagnostic Tool"
+        Description="Custom Network Ping Utility (ICMP/TCP) ({arch.upper()}) (Store ID: 9N345CMT5TG1) - v1.1.0.0 Full Trust"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
@@ -144,7 +145,7 @@ cmd.exe /k
 </Types>
 """
     (layout_dir / "[Content_Types].xml").write_text(content_types, encoding="utf-8")
-    print(f"Successfully generated p1ng layout for {arch}")
+    print(f"Successfully generated p1ng layout v1.1.0.0 for {arch}")
 
 def pack_msix():
     makeappx = None
@@ -178,14 +179,14 @@ def build_msix_bundle():
     if os.path.exists(bundle_name):
         os.remove(bundle_name)
 
-    print(f"Building p1ng MSIX Bundle: {bundle_name}...")
+    print(f"Building p1ng MSIX Bundle v1.1.0.0: {bundle_name}...")
     
     bundle_manifest = """<?xml version="1.0" encoding="utf-8"?>
 <Bundle xmlns="http://schemas.microsoft.com/appx/2013/bundle" IgnorableNamespaces="uap">
-  <Identity Name="KaiOlafKetelhut.p1ng" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" />
+  <Identity Name="KaiOlafKetelhut.p1ng" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.1.0.0" />
   <Packages>
-    <Package Architecture="x86" Version="1.0.0.0" FileName="p1ng_x86.msix" />
-    <Package Architecture="x64" Version="1.0.0.0" FileName="p1ng_x64.msix" />
+    <Package Architecture="x86" Version="1.1.0.0" FileName="p1ng_x86.msix" />
+    <Package Architecture="x64" Version="1.1.0.0" FileName="p1ng_x64.msix" />
   </Packages>
 </Bundle>
 """
@@ -212,9 +213,9 @@ def build_msix_bundle():
 
 def build_bootbox_runner():
     bootbox_bat = """@echo off
-TITLE p1ng — Boot Box Runner for 32/64 Apps [Store ID: 9N345CMT5TG1]
+TITLE p1ng — Boot Box Runner v1.1.0.0 [Store ID: 9N345CMT5TG1]
 echo ================================================================
-echo          p1ng 64-BIT BOOT BOX RUNNER (32/64 APP HOST)
+echo          p1ng 64-BIT BOOT BOX RUNNER (v1.1.0.0)
 echo Store ID: 9N345CMT5TG1 ^| Publisher: Kai Olaf Ketelhut
 echo ================================================================
 echo.
@@ -229,20 +230,20 @@ if errorlevel 1 goto run_x64
 
 :run_x64
 echo.
-echo Starting 64-bit p1ng Boot Box...
+echo Starting 64-bit p1ng v1.1.0.0 Boot Box...
 call p1ng_layout_x64\\p1ng.bat
 goto end
 
 :run_x86
 echo.
-echo Starting 32-bit p1ng Compatibility Box...
+echo Starting 32-bit p1ng v1.1.0.0 Compatibility Box...
 call p1ng_layout_x86\\p1ng.bat
 goto end
 
 :end
 """
     pathlib.Path("p1ng_bootbox.bat").write_text(bootbox_bat, encoding="utf-8")
-    print("Successfully generated boot box runner script: p1ng_bootbox.bat")
+    print("Successfully generated boot box runner script v1.1.0.0: p1ng_bootbox.bat")
 
 def main():
     create_layout("x64")

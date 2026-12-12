@@ -1,7 +1,7 @@
 @echo off
-TITLE p1ng — Boot Box Runner for 32/64 Apps [Store ID: 9N345CMT5TG1]
+TITLE p1ng — Boot Box Runner v1.1.0.0 [Store ID: 9N345CMT5TG1]
 echo ================================================================
-echo          p1ng 64-BIT BOOT BOX RUNNER (32/64 APP HOST)
+echo          p1ng 64-BIT BOOT BOX RUNNER (v1.1.0.0)
 echo Store ID: 9N345CMT5TG1 ^| Publisher: Kai Olaf Ketelhut
 echo ================================================================
 echo.
@@ -16,13 +16,13 @@ if errorlevel 1 goto run_x64
 
 :run_x64
 echo.
-echo Starting 64-bit p1ng Boot Box...
+echo Starting 64-bit p1ng v1.1.0.0 Boot Box...
 call p1ng_layout_x64\p1ng.bat
 goto end
 
 :run_x86
 echo.
-echo Starting 32-bit p1ng Compatibility Box...
+echo Starting 32-bit p1ng v1.1.0.0 Compatibility Box...
 call p1ng_layout_x86\p1ng.bat
 goto end
 
