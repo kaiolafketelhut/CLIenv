@@ -1,0 +1,35 @@
+name: Build 0x2350x64_86 MSIX
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate 0x2350x64_86 Layout & MSIX Bundle via Python
+        shell: pwsh
+        run: |
+          python make_0x2350x64_86_msix.py
+
+      - name: Check manifest matches Store ID 9NWVXLGV8DVC
+        shell: pwsh
+        run: |
+          Get-Content 0x2350x64_86_layout_x64\AppxManifest.xml | Select-String "Identity Name|DisplayName|Publisher"
+
+      - name: Upload MSIX Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: 0x2350x64_86-MSIX-Packages
+          path: |
+            0x2350x64_86_*.msix
+            0x2350x64_86.msixbundle
