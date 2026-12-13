@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-make_0x2350x64_86_msix.py - Generate x64 and x86 layouts, pack MSIX packages,
-build unified MSIX Bundle (0x2350x64_86.msixbundle), and boot box runner for 0x2350x64_86.
+make_0x2350x64_86_msix.py - Generate x64 and x86 layouts, pack MSIX packages using Windows SDK makeappx.exe,
+build Partner Center-compliant MSIX Bundle (0x2350x64_86.msixbundle) via makeappx bundle.
 Store ID: 9NWVXLGV8DVC
 Publisher: Kai Olaf Ketelhut (CN=88544420-228E-4D31-8839-1D4CADF99C43)
 PFN: KaiOlafKetelhut.0x2350x6486_qj63ffjeq4c9p
@@ -141,29 +141,68 @@ cmd.exe /k
     (layout_dir / "[Content_Types].xml").write_text(content_types, encoding="utf-8")
     print(f"Successfully generated 0x2350x64_86 layout for {arch}")
 
+def find_makeappx():
+    sw = shutil.which("makeappx")
+    if sw:
+        return sw
+    patterns = [
+        r"C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe",
+        r"C:\Program Files\Windows Kits\10\bin\*\x64\makeappx.exe",
+        r"C:\Program Files (x86)\Windows Kits\10\bin\*\x86\makeappx.exe",
+    ]
+    for pat in patterns:
+        matches = glob.glob(pat)
+        if matches:
+            matches.sort()
+            return matches[-1]
+    return None
+
 def pack_msix():
+    makeappx = find_makeappx()
     for arch in ["x64", "x86"]:
-        layout_dir = f"0x2350x64_86_layout_{arch}"
-        output_msix = f"0x2350x64_86_{arch}.msix"
-        print(f"Packing {output_msix} via zip archive fallback...")
-        with zipfile.ZipFile(output_msix, "w", zipfile.ZIP_DEFLATED) as zf:
-            for root, dirs, files in os.walk(layout_dir):
-                for file in files:
-                    full_path = os.path.join(root, file)
-                    arcname = os.path.relpath(full_path, layout_dir)
-                    zf.write(full_path, arcname)
-        print(f"Successfully packed {output_msix}")
+        layout_dir = os.path.abspath(f"0x2350x64_86_layout_{arch}")
+        output_msix = os.path.abspath(f"0x2350x64_86_{arch}.msix")
+        if os.path.exists(output_msix):
+            os.remove(output_msix)
+            
+        if makeappx:
+            print(f"Packing {output_msix} via Windows SDK makeappx.exe...")
+            subprocess.run([makeappx, "pack", "/v", "/h", "SHA256", "/d", layout_dir, "/p", output_msix, "/o"], check=True)
+        else:
+            print(f"Packing {output_msix} via zip archive fallback...")
+            with zipfile.ZipFile(output_msix, "w", zipfile.ZIP_DEFLATED) as zf:
+                for root, dirs, files in os.walk(layout_dir):
+                    for file in files:
+                        full_path = os.path.join(root, file)
+                        arcname = os.path.relpath(full_path, layout_dir)
+                        zf.write(full_path, arcname)
 
-    build_msix_bundle()
+    build_msix_bundle(makeappx)
 
-def build_msix_bundle():
+def build_msix_bundle(makeappx):
     bundle_name = os.path.abspath("0x2350x64_86.msixbundle")
     if os.path.exists(bundle_name):
         os.remove(bundle_name)
 
     print(f"Building MSIX Bundle: {bundle_name}...")
     
-    bundle_manifest = """<?xml version="1.0" encoding="utf-8"?>
+    if makeappx:
+        # Use makeappx bundle command
+        # Create temporary staging directory for bundling
+        stage_dir = os.path.abspath("0x2350x64_86_bundle_stage")
+        os.makedirs(stage_dir, exist_ok=True)
+        for arch in ["x86", "x64"]:
+            src = os.path.abspath(f"0x2350x64_86_{arch}.msix")
+            if os.path.exists(src):
+                shutil.copy(src, stage_dir)
+                
+        cmd = [makeappx, "bundle", "/v", "/h", "SHA256", "/d", stage_dir, "/p", bundle_name, "/o"]
+        print(f"Running: {' '.join(cmd)}")
+        subprocess.run(cmd, check=True)
+        print(f"Successfully generated {bundle_name} via makeappx bundle!")
+    else:
+        # Fallback zip bundle
+        bundle_manifest = """<?xml version="1.0" encoding="utf-8"?>
 <Bundle xmlns="http://schemas.microsoft.com/appx/2013/bundle" IgnorableNamespaces="uap">
   <Identity Name="KaiOlafKetelhut.0x2350x6486" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" />
   <Packages>
@@ -172,24 +211,21 @@ def build_msix_bundle():
   </Packages>
 </Bundle>
 """
-    
-    content_types = """<?xml version="1.0" encoding="utf-8"?>
+        content_types = """<?xml version="1.0" encoding="utf-8"?>
 <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
   <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
   <Default Extension="xml" ContentType="application/xml"/>
   <Default Extension="msix" ContentType="application/vnd.ms-appx"/>
 </Types>
 """
-
-    with zipfile.ZipFile(bundle_name, "w", zipfile.ZIP_DEFLATED) as zf:
-        zf.writestr("AppxMetadata/AppxBundleManifest.xml", bundle_manifest)
-        zf.writestr("[Content_Types].xml", content_types)
-        for arch in ["x86", "x64"]:
-            p = os.path.abspath(f"0x2350x64_86_{arch}.msix")
-            if os.path.exists(p):
-                zf.write(p, f"0x2350x64_86_{arch}.msix")
-
-    print(f"Successfully generated {bundle_name}!")
+        with zipfile.ZipFile(bundle_name, "w", zipfile.ZIP_DEFLATED) as zf:
+            zf.writestr("AppxMetadata/AppxBundleManifest.xml", bundle_manifest)
+            zf.writestr("[Content_Types].xml", content_types)
+            for arch in ["x86", "x64"]:
+                p = os.path.abspath(f"0x2350x64_86_{arch}.msix")
+                if os.path.exists(p):
+                    zf.write(p, f"0x2350x64_86_{arch}.msix")
+        print(f"Successfully generated {bundle_name} (Fallback)!")
 
 def main():
     create_layout("x64")
