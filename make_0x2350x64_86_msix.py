@@ -187,8 +187,7 @@ def build_msix_bundle(makeappx):
     print(f"Building MSIX Bundle: {bundle_name}...")
     
     if makeappx:
-        # Use makeappx bundle command
-        # Create temporary staging directory for bundling
+        # Use makeappx bundle command (without unsupported /h SHA256)
         stage_dir = os.path.abspath("0x2350x64_86_bundle_stage")
         os.makedirs(stage_dir, exist_ok=True)
         for arch in ["x86", "x64"]:
@@ -196,7 +195,7 @@ def build_msix_bundle(makeappx):
             if os.path.exists(src):
                 shutil.copy(src, stage_dir)
                 
-        cmd = [makeappx, "bundle", "/v", "/h", "SHA256", "/d", stage_dir, "/p", bundle_name, "/o"]
+        cmd = [makeappx, "bundle", "/v", "/d", stage_dir, "/p", bundle_name, "/o"]
         print(f"Running: {' '.join(cmd)}")
         subprocess.run(cmd, check=True)
         print(f"Successfully generated {bundle_name} via makeappx bundle!")
