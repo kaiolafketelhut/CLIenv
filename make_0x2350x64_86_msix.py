@@ -86,7 +86,7 @@ cmd.exe /k
     else:
         exe_dest.write_bytes(b"MZ\x90\x00" + b"\x00" * 100)
 
-    # 4. Write AppxManifest.xml
+    # 4. Write AppxManifest.xml (identical Description across all arches for bundle compliance)
     manifest_content = f"""<?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
@@ -111,7 +111,7 @@ cmd.exe /k
     <Application Id="DataApp" Executable="DataManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="0x2350x64_86"
-        Description="0x2350x64_86 - Put or Find Data Utility ({arch.upper()}) (Store ID: 9NWVXLGV8DVC) © Kai Olaf Ketelhut &amp; Gemini AI Assistant"
+        Description="0x2350x64_86 - Put or Find Data Utility (Store ID: 9NWVXLGV8DVC) © Kai Olaf Ketelhut &amp; Gemini AI Assistant"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
@@ -187,7 +187,6 @@ def build_msix_bundle(makeappx):
     print(f"Building MSIX Bundle: {bundle_name}...")
     
     if makeappx:
-        # Use makeappx bundle command (without unsupported /h SHA256)
         stage_dir = os.path.abspath("0x2350x64_86_bundle_stage")
         os.makedirs(stage_dir, exist_ok=True)
         for arch in ["x86", "x64"]:
@@ -200,7 +199,6 @@ def build_msix_bundle(makeappx):
         subprocess.run(cmd, check=True)
         print(f"Successfully generated {bundle_name} via makeappx bundle!")
     else:
-        # Fallback zip bundle
         bundle_manifest = """<?xml version="1.0" encoding="utf-8"?>
 <Bundle xmlns="http://schemas.microsoft.com/appx/2013/bundle" IgnorableNamespaces="uap">
   <Identity Name="KaiOlafKetelhut.0x2350x6486" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" />
