@@ -116,7 +116,7 @@ cmd.exe /k
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
   <!-- Product Identity: KaiOlafKetelhut.OENEYEdefrag (Store ID: 9PB13BMNJ52H) -->
-  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.0.0" ProcessorArchitecture="{arch}" />
+  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.1.0" ProcessorArchitecture="{arch}" />
   <Properties>
     <DisplayName>OENEYEdefrag</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
