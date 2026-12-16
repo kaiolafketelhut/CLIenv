@@ -1,4 +1,4 @@
-name: Build OENEYEdefrag v2.0.0.1 MSIX
+name: Build OENEYEdefrag v2.0.0.0 MSIX
 
 on:
   push:
@@ -16,12 +16,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate OENEYEdefrag v2.0.0.1 Layout & GUI Dashboard via Python
+      - name: Generate OENEYEdefrag v2.0.0.0 Layout & GUI Dashboard via Python
         shell: pwsh
         run: |
           python make_oeneye_defrag_msix.py
 
-      - name: Check manifest matches Store ID 9PB13BMNJ52H & Version 2.0.0.1
+      - name: Check manifest matches Store ID 9PB13BMNJ52H & Version 2.0.0.0
         shell: pwsh
         run: |
           Get-Content oeneye_defrag_layout_x64\AppxManifest.xml | Select-String "Identity Name|DisplayName|Publisher|Version"
@@ -37,5 +37,5 @@ jobs:
       - name: Upload MSIX Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: OENEYEdefrag-v2.0.0.1-MSIX-Packages
+          name: OENEYEdefrag-v2.0.0.0-MSIX-Packages
           path: oeneye_defrag_*.msix

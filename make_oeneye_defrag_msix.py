@@ -57,9 +57,9 @@ def create_layout(arch="x64"):
 
     # 3. Write launcher batch script to launch GUI dashboard (resolves 0x2350 error)
     launcher_bat = f"""@echo off
-TITLE OENEYEdefrag v2.0.0.1 — Graphene GUI Dashboard ({arch}) [Store ID: 9PB13BMNJ52H]
+TITLE OENEYEdefrag v2.0.0.0 — Graphene GUI Dashboard ({arch}) [Store ID: 9PB13BMNJ52H]
 echo ======================================================================
-echo OENEYEdefrag v2.0.0.1 - GUI Dashboard & Graphene Fixpoint Engine [{arch.upper()}]
+echo OENEYEdefrag v2.0.0.0 - GUI Dashboard & Graphene Fixpoint Engine [{arch.upper()}]
 echo Store ID: 9PB13BMNJ52H ^| Publisher: Kai Olaf Ketelhut
 echo ======================================================================
 echo Launching Interactive GUI Dashboard (Error 0x2350 Eliminated)...
@@ -84,7 +84,7 @@ cmd.exe /k
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
   <!-- Product Identity: KaiOlafKetelhut.OENEYEdefrag (Store ID: 9PB13BMNJ52H) -->
-  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="2.0.0.1" ProcessorArchitecture="{arch}" />
+  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="2.0.0.0" ProcessorArchitecture="{arch}" />
   <Properties>
     <DisplayName>OENEYEdefrag</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
@@ -101,7 +101,7 @@ cmd.exe /k
     <Application Id="OeneyeDefragApp" Executable="OeneyeDefragManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="OENEYEdefrag"
-        Description="OENEYEdefrag - Graphene Fixpoint Model v2.0.0.1 ({arch.upper()}) [Store ID: 9PB13BMNJ52H] - Interactive GUI Dashboard (Error 0x2350 Resolved)"
+        Description="OENEYEdefrag - Graphene Fixpoint Model v2.0.0.0 ({arch.upper()}) [Store ID: 9PB13BMNJ52H] - Interactive GUI Dashboard (Error 0x2350 Resolved)"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
