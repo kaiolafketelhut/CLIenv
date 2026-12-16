@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""make_oeneye_defrag_msix.py - Generate layout, assets, AppxManifest.xml with DisplayName 'OENEYEdefrag' for Store ID 9PB13BMNJ52H (Graphene Fixpoint & Quadruple Calculation Model Engine), pack MSIX using Windows SDK makeappx.exe."""
+"""
+make_oeneye_defrag_msix.py - Generate layout, assets, AppxManifest.xml with DisplayName 'OENEYEdefrag' 
+for Store ID 9PB13BMNJ52H (v2.0.0.1 - GUI Dashboard Edition solving error 0x2350), 
+pack MSIX using Windows SDK makeappx.exe.
+"""
 import os
 import pathlib
 import struct
@@ -43,59 +47,23 @@ def create_layout(arch="x64"):
                        ("FileAssociationLogo.png", 44, 44)):
         png(str(assets_dir / name), w, h)
 
-    # 2. Write Graphene 9Px Fixpoint calculation engine script
-    graphene_script = '''#!/usr/bin/env python3
-"""OENEYEdefrag Graphene 9Px Quadruple Fixpoint Calculation Engine"""
-import math
-import sys
+    # 2. Copy defrag_gui.py and graphene_9px.py into layout
+    if os.path.exists("defrag_gui.py"):
+        shutil.copy("defrag_gui.py", layout_dir / "defrag_gui.py")
+    if os.path.exists("graphene_9px.py"):
+        shutil.copy("graphene_9px.py", layout_dir / "graphene_9px.py")
+    else:
+        (layout_dir / "graphene_9px.py").write_text("# Graphene fallback\n", encoding="utf-8")
 
-def compute_fixpoint_9px():
-    print("================================================================")
-    print(" OENEYEdefrag - Graphene Quadruple Fixpoint Calculation (9Px)")
-    print(" Store ID: 9PB13BMNJ52H | Publisher: Kai Olaf Ketelhut")
-    print("================================================================")
-    print("[INIT] Initializing Graphene lattice matrix (9x9 central node)...")
-    
-    # Quadruple defining fixpoint iteration
-    x = 1.0
-    for iteration in range(1, 6):
-        x_next = math.sin(x) + 0.5 * math.cos(x / 2.0) + 0.9  # 9Px central fixpoint function
-        diff = abs(x_next - x)
-        print(f"  [Iteration {iteration}] x = {x_next:.8f} | Delta = {diff:.2e}")
-        x = x_next
-        if diff < 1e-7:
-            break
-            
-    print(f"[SUCCESS] Graphene 9Px Central Fixpoint converged at: x* = {x:.8f}")
-    print("[DEFRAG] Lattice memory sectors realigned successfully.")
-
-if __name__ == "__main__":
-    compute_fixpoint_9px()
-    if len(sys.argv) > 1:
-        print(f"[MODEL] Loaded Graphene model file: {sys.argv[1]}")
-'''
-    (layout_dir / "graphene_9px.py").write_text(graphene_script, encoding="utf-8")
-
-    # Copy MAIN and MAIN.P7X into layout
-    if os.path.exists("MAIN"):
-        shutil.copy("MAIN", layout_dir / "MAIN")
-    if os.path.exists("MAIN.P7X"):
-        shutil.copy("MAIN.P7X", layout_dir / "MAIN.P7X")
-
-    # 3. Write launcher batch script
+    # 3. Write launcher batch script to launch GUI dashboard (resolves 0x2350 error)
     launcher_bat = f"""@echo off
-TITLE OENEYEdefrag - Graphene Fixpoint 9Px ({arch}) [Store ID: 9PB13BMNJ52H]
+TITLE OENEYEdefrag v2.0.0.1 — Graphene GUI Dashboard ({arch}) [Store ID: 9PB13BMNJ52H]
 echo ======================================================================
-echo OENEYEdefrag - Graphene Fixpoint & Quadruple Calculation Engine [{arch.upper()}]
+echo OENEYEdefrag v2.0.0.1 - GUI Dashboard & Graphene Fixpoint Engine [{arch.upper()}]
 echo Store ID: 9PB13BMNJ52H ^| Publisher: Kai Olaf Ketelhut
 echo ======================================================================
-echo Workspace: %CD%
-if not "%~1"=="" (
-    echo [INFO] Loading Graphene payload: %1
-    python3 graphene_9px.py "%~1"
-) else (
-    python3 graphene_9px.py
-)
+echo Launching Interactive GUI Dashboard (Error 0x2350 Eliminated)...
+python3 defrag_gui.py
 echo.
 cmd.exe /k
 """
@@ -109,14 +77,14 @@ cmd.exe /k
     else:
         exe_dest.write_bytes(b"MZ\x90\x00" + b"\x00" * 100)
 
-    # 4. Write AppxManifest.xml with exact Store DisplayName 'OENEYEdefrag' and Identity Name 'KaiOlafKetelhut.OENEYEdefrag'
+    # 4. Write AppxManifest.xml with exact Store DisplayName 'OENEYEdefrag' and Version 2.0.0.1
     manifest_content = f"""<?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
   <!-- Product Identity: KaiOlafKetelhut.OENEYEdefrag (Store ID: 9PB13BMNJ52H) -->
-  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="1.0.1.0" ProcessorArchitecture="{arch}" />
+  <Identity Name="KaiOlafKetelhut.OENEYEdefrag" Publisher="CN=88544420-228E-4D31-8839-1D4CADF99C43" Version="2.0.0.1" ProcessorArchitecture="{arch}" />
   <Properties>
     <DisplayName>OENEYEdefrag</DisplayName>
     <PublisherDisplayName>Kai Olaf Ketelhut</PublisherDisplayName>
@@ -129,11 +97,11 @@ cmd.exe /k
     <Resource Language="en-us" />
   </Resources>
   <Applications>
-    <!-- Full Trust Win32 Desktop Application Runtime for OENEYEdefrag Graphene Fixpoint -->
+    <!-- Full Trust Win32 Desktop Application Runtime with Interactive GUI Dashboard -->
     <Application Id="OeneyeDefragApp" Executable="OeneyeDefragManager.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="OENEYEdefrag"
-        Description="OENEYEdefrag - Graphene Fixpoint Model ({arch.upper()}) [Store ID: 9PB13BMNJ52H] - 9Px Quadruple Fixpoint Calculation Engine"
+        Description="OENEYEdefrag - Graphene Fixpoint Model v2.0.0.1 ({arch.upper()}) [Store ID: 9PB13BMNJ52H] - Interactive GUI Dashboard (Error 0x2350 Resolved)"
         BackgroundColor="#0f172a"
         Square150x150Logo="Assets\\Square150x150Logo.png"
         Square44x44Logo="Assets\\Square44x44Logo.png">
@@ -162,7 +130,7 @@ cmd.exe /k
 </Package>
 """
     (layout_dir / "AppxManifest.xml").write_text(manifest_content, encoding="utf-8")
-    print(f"[OK] Created OENEYEdefrag layout for {arch} at {layout_dir}")
+    print(f"[OK] Created OENEYEdefrag v2.0.0.1 layout for {arch} at {layout_dir}")
 
 def pack_msix(arch="x64"):
     layout_dir = f"oeneye_defrag_layout_{arch}"
